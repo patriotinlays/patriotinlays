@@ -43,9 +43,9 @@ t("Same Name lastmod is 2026-11-19 (t184 named locator links) and About is 2026-
   lastmodFor("/guides/same-name/") === "2026-11-19" && lastmodFor("/about/") === "2026-11-19",
   `same-name=${mods["/guides/same-name/"]} about=${mods["/about/"]}`);
 
-t("widow-pension-checker and lineage-matrix lastmod are 2026-11-19 (t184 items 6 and 7); FAQ is 2026-11-19 (t182 eligibility and family-tree lines)",
-  lastmodFor("/tools/widow-pension-checker/") === "2026-11-19" && lastmodFor("/tools/lineage-matrix/") === "2026-11-19"
-  && lastmodFor("/faq/") === "2026-11-19",
+t("widow-pension-checker lastmod is 2026-11-19 (t184); lineage-matrix and FAQ lastmod are 2026-12-02 (14 DAR uses restored)",
+  lastmodFor("/tools/widow-pension-checker/") === "2026-11-19" && lastmodFor("/tools/lineage-matrix/") === "2026-12-02"
+  && lastmodFor("/faq/") === "2026-12-02",
   `widow=${mods["/tools/widow-pension-checker/"]} matrix=${mods["/tools/lineage-matrix/"]} faq=${mods["/faq/"]}`);
 
 t("chicagoDate converts a UTC instant to the America/Chicago calendar date",

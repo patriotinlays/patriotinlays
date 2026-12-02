@@ -1,7 +1,7 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Wed Dec 02 2026 06:36:32 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 02 2026 07:15:16 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -120,8 +120,8 @@
       "unmarked": 0
     },
     "src/partials/limits-matrix.md": {
-      "units": 6,
-      "marked": 0,
+      "units": 7,
+      "marked": 1,
       "unmarked": 0
     },
     "src/partials/limits-widow.md": {
@@ -145,10 +145,10 @@
       "unmarked": 0
     }
   },
-  "sentences": 1074,
-  "markedSentences": 522,
-  "manifestClaims": 447,
-  "referencedClaims": 447,
+  "sentences": 1075,
+  "markedSentences": 523,
+  "manifestClaims": 445,
+  "referencedClaims": 445,
   "links": [
     {
       "url": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
@@ -323,7 +323,7 @@
     {
       "url": "https://nscdasnc.memberclicks.net/assets/membership/Standards%20of%20Proof%202025.pdf",
       "status": 200,
-      "quotesFound": 21,
+      "quotesFound": 19,
       "quotesMissing": 0
     },
     {
@@ -714,107 +714,7 @@
     }
   ],
   "heldBack": {
-    "restored": [
-      {
-        "id": "t128-01 tool-b birth.recent",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-02 tool-b birth.older",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-usually-acceptable"
-        ]
-      },
-      {
-        "id": "t128-03 tool-b death.older",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources",
-          "dar-usually-acceptable"
-        ]
-      },
-      {
-        "id": "t128-04 tool-b marriage.older",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-usually-acceptable"
-        ]
-      },
-      {
-        "id": "t128-05 tool-b parentage.recent",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-06 tool-b parentage.older",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-07 tool-b residence.recent",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-08 tool-b residence.older",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-09 tool-b BIRTH_SUBSTITUTES baptism",
-        "file": "src/tools/tool-b.js",
-        "claims": [
-          "dar-usually-acceptable"
-        ]
-      },
-      {
-        "id": "t128-10 substitute-evidence church row",
-        "file": "src/content/substitute-evidence.md",
-        "claims": [
-          "dar-usually-acceptable"
-        ]
-      },
-      {
-        "id": "t128-11 substitute-evidence wills row",
-        "file": "src/content/substitute-evidence.md",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t128-12 census-bridge step 5",
-        "file": "src/content/census-bridge.md",
-        "claims": [
-          "dar-lineage-sources"
-        ]
-      },
-      {
-        "id": "t129-01 FAQ What records will I need?",
-        "file": "src/pages/faq.md",
-        "claims": [
-          "dar-each-relationship"
-        ]
-      },
-      {
-        "id": "t129-02 limits-matrix What it doesn't do",
-        "file": "src/partials/limits-matrix.md",
-        "claims": [
-          "dar-review-staff"
-        ]
-      }
-    ],
+    "restored": [],
     "waiting": [],
     "problems": []
   },
@@ -827,7 +727,7 @@
     "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2021/02/26/why-was-his-service-removed: Node fetch got 403/429; verified with curl instead",
-    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=26.83; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=26.86; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
     "https://www.dar.org/library/search.cfm: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/library/collections/dar-lineage-resources: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/chapter-locator: Node fetch got 403/429; verified with curl instead",
@@ -837,8 +737,7 @@
     "https://nysl.nysed.gov/genealogy/precivil: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://nysl.nysed.gov/genealogy/vitrec: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://www.dar.org/library/services/search-services: Node fetch got 403/429; verified with curl instead",
-    "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run.",
-    "RESTORED 14 held-back use(s): t128-01 tool-b birth.recent; t128-02 tool-b birth.older; t128-03 tool-b death.older; t128-04 tool-b marriage.older; t128-05 tool-b parentage.recent; t128-06 tool-b parentage.older; t128-07 tool-b residence.recent; t128-08 tool-b residence.older; t128-09 tool-b BIRTH_SUBSTITUTES baptism; t128-10 substitute-evidence church row; t128-11 substitute-evidence wills row; t128-12 census-bridge step 5; t129-01 FAQ What records will I need?; t129-02 limits-matrix What it doesn't do. Rebuild required (node scripts/build.mjs)."
+    "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run."
   ],
   "result": "PASSED"
 }

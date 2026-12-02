@@ -28,10 +28,11 @@ const setup = () => { const root = mkdtempSync(join(tmpdir(), "held-")); mkdirSy
 { const { root, path } = setup(); writeFileSync(join(root, "src/p.md"), "edited by hand\n"); const reg = loadHeldBack(path);
   const r = restoreHeld(reg, new Set([A, B]), root);
   t("if the held text was edited by hand, it is reported and not restored blindly", r.problems.length === 1 && r.problems[0].id === "one" && readFileSync(join(root, "src/p.md"), "utf8") === "edited by hand\n"); }
-// The real registry: every held entry's held text is on the site now, exactly once.
+// The real registry: after the Dec 2 restore, no entries remain held; each restored text is on the site exactly once.
 { const root = new URL("..", import.meta.url).pathname; const reg = loadHeldBack(join(root, "manifest/held-back.json"));
   const held = reg.entries.filter((e) => e.status === "held");
-  t(`real registry: ${held.length} held entries, each held text present exactly once in its file`, held.length > 0 && held.every((e) => readFileSync(join(root, e.file), "utf8").split(e.held).length === 2));
+  const restored = reg.entries.filter((e) => e.status === "restored");
+  t(`real registry: ${held.length} held entries, each restored text present exactly once in its file`, held.length === 0 && restored.length === 14 && restored.every((e) => readFileSync(join(root, e.file), "utf8").split(e.restore).length === 2));
   t("real registry includes the t129 holds (dar-each-relationship on the FAQ, dar-review-staff on the worksheet limits)", ["dar-each-relationship", "dar-review-staff"].every((c) => reg.entries.some((e) => e.claims.includes(c))));
   t("real registry: every entry depends only on the DAR pages", reg.entries.every((e) => e.sources.every((u) => /membership\.dar\.org\/NSDAR\/AppFormz\//.test(u)))); }
 console.log(`Held-back restore: ${ok}/${ok + fail} passed.`);
