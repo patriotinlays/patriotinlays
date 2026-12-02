@@ -1,7 +1,7 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Thu Nov 19 2026 09:29:02 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 02 2026 06:36:32 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -164,17 +164,9 @@
     },
     {
       "url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
-      "status": 522,
-      "quotesFound": "-",
-      "quotesMissing": "-",
-      "fallback": true,
-      "lastPassed": "2026-11-05T16:34:49.000Z",
-      "fallbackMaxDays": 90,
-      "fallbackEndsAt": "2027-02-03T16:34:49.000Z",
-      "failureKind": "http_522",
-      "claimsCoveredByEarlierMatch": 26,
-      "claimsHeld": [],
-      "newUses": []
+      "status": 200,
+      "quotesFound": 26,
+      "quotesMissing": 0
     },
     {
       "url": "https://www.dar.org/national-society/faq/membership",
@@ -184,17 +176,9 @@
     },
     {
       "url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
-      "status": 522,
-      "quotesFound": "-",
-      "quotesMissing": "-",
-      "fallback": true,
-      "lastPassed": "2026-11-05T16:34:49.000Z",
-      "fallbackMaxDays": 90,
-      "fallbackEndsAt": "2027-02-03T16:34:49.000Z",
-      "failureKind": "http_522",
-      "claimsCoveredByEarlierMatch": 11,
-      "claimsHeld": [],
-      "newUses": []
+      "status": 200,
+      "quotesFound": 11,
+      "quotesMissing": 0
     },
     {
       "url": "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates",
@@ -730,106 +714,120 @@
     }
   ],
   "heldBack": {
-    "restored": [],
-    "waiting": [
+    "restored": [
       {
         "id": "t128-01 tool-b birth.recent",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-02 tool-b birth.older",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-usually-acceptable"
         ]
       },
       {
         "id": "t128-03 tool-b death.older",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources",
+          "dar-usually-acceptable"
         ]
       },
       {
         "id": "t128-04 tool-b marriage.older",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-usually-acceptable"
         ]
       },
       {
         "id": "t128-05 tool-b parentage.recent",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-06 tool-b parentage.older",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-07 tool-b residence.recent",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-08 tool-b residence.older",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-09 tool-b BIRTH_SUBSTITUTES baptism",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/tools/tool-b.js",
+        "claims": [
+          "dar-usually-acceptable"
         ]
       },
       {
         "id": "t128-10 substitute-evidence church row",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/content/substitute-evidence.md",
+        "claims": [
+          "dar-usually-acceptable"
         ]
       },
       {
         "id": "t128-11 substitute-evidence wills row",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/content/substitute-evidence.md",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t128-12 census-bridge step 5",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx"
+        "file": "src/content/census-bridge.md",
+        "claims": [
+          "dar-lineage-sources"
         ]
       },
       {
         "id": "t129-01 FAQ What records will I need?",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/pages/faq.md",
+        "claims": [
+          "dar-each-relationship"
         ]
       },
       {
         "id": "t129-02 limits-matrix What it doesn't do",
-        "waitingOn": [
-          "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
+        "file": "src/partials/limits-matrix.md",
+        "claims": [
+          "dar-review-staff"
         ]
       }
     ],
+    "waiting": [],
     "problems": []
   },
   "errors": [],
   "warnings": [
     "https://www.dar.org/national-society/accepted-revolutionary-war-service: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general: Node fetch got 403/429; verified with curl instead",
-    "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=13.95; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/national-society/faq/membership: Node fetch got 403/429; verified with curl instead",
-    "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=13.95; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2021/02/26/why-was-his-service-removed: Node fetch got 403/429; verified with curl instead",
-    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=13.95; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=26.83; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
     "https://www.dar.org/library/search.cfm: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/library/collections/dar-lineage-resources: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/chapter-locator: Node fetch got 403/429; verified with curl instead",
@@ -839,7 +837,8 @@
     "https://nysl.nysed.gov/genealogy/precivil: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://nysl.nysed.gov/genealogy/vitrec: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://www.dar.org/library/services/search-services: Node fetch got 403/429; verified with curl instead",
-    "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run."
+    "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run.",
+    "RESTORED 14 held-back use(s): t128-01 tool-b birth.recent; t128-02 tool-b birth.older; t128-03 tool-b death.older; t128-04 tool-b marriage.older; t128-05 tool-b parentage.recent; t128-06 tool-b parentage.older; t128-07 tool-b residence.recent; t128-08 tool-b residence.older; t128-09 tool-b BIRTH_SUBSTITUTES baptism; t128-10 substitute-evidence church row; t128-11 substitute-evidence wills row; t128-12 census-bridge step 5; t129-01 FAQ What records will I need?; t129-02 limits-matrix What it doesn't do. Rebuild required (node scripts/build.mjs)."
   ],
   "result": "PASSED"
 }

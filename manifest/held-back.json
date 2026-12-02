@@ -16,7 +16,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-02 tool-b birth.older",
@@ -32,7 +33,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-03 tool-b death.older",
@@ -50,7 +52,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-04 tool-b marriage.older",
@@ -66,7 +69,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-05 tool-b parentage.recent",
@@ -82,7 +86,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-06 tool-b parentage.older",
@@ -98,7 +103,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-07 tool-b residence.recent",
@@ -114,7 +120,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-08 tool-b residence.older",
@@ -130,7 +137,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-09 tool-b BIRTH_SUBSTITUTES baptism",
@@ -146,7 +154,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-10 substitute-evidence church row",
@@ -162,7 +171,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-11 substitute-evidence wills row",
@@ -178,7 +188,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t128-12 census-bridge step 5",
@@ -194,7 +205,8 @@
       "heldSince": "2026-11-10",
       "why": "t128u #1: t127 new use made while the DAR page was unreachable (522) after its last pass Nov 5, 2026 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "d6edc65",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t129-01 FAQ What records will I need?",
@@ -210,7 +222,8 @@
       "heldSince": "2026-11-10",
       "why": "t129u (Tim approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "9da123a",
-      "status": "held"
+      "status": "restored",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     },
     {
       "id": "t129-02 limits-matrix What it doesn't do",
@@ -226,8 +239,9 @@
       "heldSince": "2026-11-10",
       "why": "t129u (Tim approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "9da123a",
-      "status": "held",
-      "note": "Held text drops the label sentence too: without its claim marker the gate reads \"Review Required\" as an unmanifested rule. The same sentence, with its claim, still appears in \"Its limits\" on the same page."
+      "status": "restored",
+      "note": "Held text drops the label sentence too: without its claim marker the gate reads \"Review Required\" as an unmanifested rule. The same sentence, with its claim, still appears in \"Its limits\" on the same page.",
+      "restoredAt": "2026-12-02T12:36:32.164Z"
     }
   ]
 }

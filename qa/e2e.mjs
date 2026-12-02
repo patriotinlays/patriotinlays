@@ -817,11 +817,14 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
   check("t146 #2 / t128u #3: DAR record copies, the birth certificate and the date format are re-sourced to SAR's national Application Preparation Guide ('SAR's application guide says', As of its last pass); the Ohio wording for them is gone",
     !!apgDate && [["sar-apg-fee-nonrefundable", "an applicant(?:'|&#39;)s filing fee is not refundable"], ["sar-apg-record-copy", "a DAR application used as proof must be an official DAR record copy, not a chapter copy"], ["sar-apg-bc-gender", '"Birth certificate or court order is required for all new applicants that specifies his gender as male."'], ["sar-apg-date-format", "all dates must be entered in the format 01 Jan 1900"]].every(([id, t]) => new RegExp(`As of <span data-asof="${id}">${apgDate}</span>, SAR(?:'|&#39;)s application guide says ${t}`).test(apH.replace(/&apos;/g, "&#39;").replace(/&quot;/g, '"')))
     && apH.includes('href="https://www.sar.org/app/uploads/APG-07-June-2026.pdf"') && !/Ohio Society SAR presentation said (only DAR record copies|dates go in the form|a missing applicant birth certificate)/.test(ap), apgDate);
-  const heldBad = pagesOf(/\.(html|js)$/).filter(([, h]) => /DAR says church records are usually acceptable|DAR lists probate, court and land records among the most common sources/.test(h)).map(([f]) => f);
-  check("t128u #1: the t127 DAR-FAQ/Step-by-step rewordings are held back (DAR pages unreachable since their Nov 5 pass); the South Carolina attributions are back",
-    heldBad.length === 0 && text("guides/substitute-evidence").includes("NSCDA's South Carolina society's standards list church birth, baptism, marriage, death and burial records")
-    && text("guides/substitute-evidence").includes("Named heirs and children; NSCDA's South Carolina society's standards list these county court records")
-    && text("guides/census-bridge").includes("NSCDA's South Carolina society's standards list wills, probate records, inventories, deeds and court orders among primary sources."), heldBad.join(" "));
+  // Dec 2 dry run: the 14 held t127/t128 uses were restored automatically by the live-source check once the DAR pages passed again (manifest/held-back.json status "restored").
+  const heldFile = JSON.parse(readFileSync(join(ROOT, "manifest/held-back.json"), "utf8")); const heldList = Array.isArray(heldFile) ? heldFile : (heldFile.entries);
+  const stillHeld = heldList.filter((h) => h.status === "held").map((h) => h.id);
+  check("t128u #1 (restored Dec 2): no held-back uses remain; the DAR FAQ/Step-by-step rewordings are back on the substitute-evidence and census-bridge pages",
+    stillHeld.length === 0 && heldList.length > 0
+    && text("guides/substitute-evidence").includes("DAR says church records are usually acceptable")
+    && text("guides/substitute-evidence").includes("DAR lists probate, court and land records among the most common sources")
+    && text("guides/census-bridge").includes("DAR lists probate, court and land records among the most common sources used to establish lineage."), stillHeld.join(" "));
   const { execFileSync: xT } = await import("node:child_process");
   const gateOut = xT("node", [join(ROOT, "scripts/check-manifest.mjs")], { encoding: "utf8" });
   check("t127u #7: every claim has a source scope tag, and the gate reports 0 society-wide wordings backed only by state, chapter-local or third-party sources", /Source scope \(rule 7\): 0 flagged/.test(gateOut) && claimsAll.every((c) => ["national", "state", "chapter-local", "third-party"].includes(c.source_scope)));

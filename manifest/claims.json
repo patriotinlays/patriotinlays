@@ -392,6 +392,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "application-problems",
+        "faq",
         "lineage-matrix",
         "lineage-proof-roadmap",
         "partial:home",
@@ -565,7 +566,9 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
-        "census-bridge"
+        "census-bridge",
+        "substitute-evidence",
+        "tool:tool-b.js"
       ],
       "notes": "",
       "source_scope": "national"
@@ -847,6 +850,7 @@
         "faq",
         "lineage-matrix",
         "partial:home",
+        "partial:limits-matrix",
         "tool:next-steps.js",
         "tool:tool-b.js",
         "walkthroughs"
@@ -1002,7 +1006,9 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "census-bridge",
         "lineage-proof-roadmap",
+        "substitute-evidence",
         "tool:tool-b.js"
       ],
       "notes": "",
@@ -4504,45 +4510,6 @@
       "source_scope": "state"
     },
     {
-      "claim_id": "nscda-county",
-      "claim_text": "NSCDA's South Carolina society's standards list wills, probate records, inventories, deeds, court orders and tax lists as primary sources.",
-      "source_url": "https://nscdasnc.memberclicks.net/assets/membership/Standards%20of%20Proof%202025.pdf",
-      "source_title": "NSCDA South Carolina Society — Standards of Proof (2025)",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "Official records including wills, probate records, inventories, deeds, court orders, tax lists",
-      "page_ref": "p. 1",
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
-      "used_on": [
-        "census-bridge",
-        "substitute-evidence",
-        "tool:tool-b.js"
-      ],
-      "notes": "",
-      "source_scope": "state"
-    },
-    {
-      "claim_id": "nscda-church",
-      "claim_text": "NSCDA's South Carolina society's standards list church birth, baptism, marriage, death and burial records.",
-      "source_url": "https://nscdasnc.memberclicks.net/assets/membership/Standards%20of%20Proof%202025.pdf",
-      "source_title": "NSCDA South Carolina Society — Standards of Proof (2025)",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "Birth, baptism, marriage, death, or burial records.",
-      "page_ref": "p. 2",
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
-      "used_on": [
-        "substitute-evidence",
-        "tool:tool-b.js"
-      ],
-      "notes": "",
-      "source_scope": "state"
-    },
-    {
       "claim_id": "nscda-bible-title",
       "claim_text": "NSCDA's South Carolina society's standards ask for the Bible's title page with its publication date.",
       "source_url": "https://nscdasnc.memberclicks.net/assets/membership/Standards%20of%20Proof%202025.pdf",
@@ -4981,7 +4948,6 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
-        "faq",
         "partial:glossary",
         "partial:home",
         "partial:how-to-join"

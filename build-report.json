@@ -1,65 +1,71 @@
 {
-  "builtAt": "Fri Nov 13 2026 08:35:28 GMT-0600 (Central Standard Time)",
+  "builtAt": "Wed Dec 02 2026 06:38:40 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
-      "date": "2026-11-05",
+      "date": "2026-12-02",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "sources": 16
     },
     {
       "slug": "guides/bounty-land-warrants",
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "source": "https://www.sar.org/step-1/",
       "sources": 13
     },
     {
       "slug": "guides/census-bridge",
-      "date": "2026-11-05",
+      "date": "2026-12-02",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
-      "sources": 16
+      "sources": 19
+    },
+    {
+      "slug": "guides/hire-a-pro",
+      "date": "2026-12-02",
+      "source": "https://www.sar.org/step-1/",
+      "sources": 20
     },
     {
       "slug": "guides/lineage-proof-roadmap",
       "date": "2026-11-05",
       "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
-      "sources": 24
+      "sources": 27
     },
     {
       "slug": "guides/patriot-or-loyalist",
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
-      "sources": 13
+      "sources": 14
     },
     {
       "slug": "guides/patriotic-service",
-      "date": "2026-11-05",
-      "source": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "date": "2026-12-02",
+      "source": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
       "sources": 16
     },
     {
       "slug": "guides/read-pension-file",
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "source": "https://www.sar.org/step-1/",
       "sources": 18
     },
     {
       "slug": "guides/records-by-state",
       "date": "2026-11-05",
-      "source": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
       "sources": 19
     },
     {
       "slug": "guides/same-name",
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
       "sources": 15
     },
     {
       "slug": "guides/substitute-evidence",
-      "date": "2026-11-05",
-      "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
-      "sources": 15
+      "date": "2026-12-02",
+      "source": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
+      "sources": 19
     }
   ],
   "pages": [
@@ -69,8 +75,8 @@
       "description": "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules.",
       "cornerstone": "10",
       "path": "/guides/application-problems/",
-      "words": 965,
-      "claims": 62,
+      "words": 1035,
+      "claims": 70,
       "sources": 16,
       "tools": [
         "lineage-matrix"
@@ -82,8 +88,8 @@
       "description": "How federal and state Revolutionary War bounty-land files work as evidence of service, residence and family, and where they mislead.",
       "cornerstone": "5",
       "path": "/guides/bounty-land-warrants/",
-      "words": 662,
-      "claims": 55,
+      "words": 665,
+      "claims": 56,
       "sources": 13,
       "tools": [
         "lineage-matrix"
@@ -95,12 +101,23 @@
       "description": "Connect an ancestor named in the 1850 census to a Revolutionary-era household listed only by its head, using age brackets, pension clues and supporting records.",
       "cornerstone": "6",
       "path": "/guides/census-bridge/",
-      "words": 853,
-      "claims": 48,
-      "sources": 16,
+      "words": 887,
+      "claims": 53,
+      "sources": 19,
       "tools": [
         "lineage-matrix"
       ]
+    },
+    {
+      "title": "Should You Hire A Pro?",
+      "slug": "guides/hire-a-pro",
+      "description": "When a paid genealogist is worth it for a DAR or SAR application, what research help costs, how to find a qualified pro, and what to bring.",
+      "cornerstone": "11",
+      "path": "/guides/hire-a-pro/",
+      "words": 830,
+      "claims": 42,
+      "sources": 20,
+      "tools": []
     },
     {
       "title": "Lineage Evidence Matrix",
@@ -108,8 +125,8 @@
       "description": "Organize the evidence for each generation of a DAR or SAR line in your browser, flag conflicts, and print a gap report.",
       "tool": "lineage-matrix",
       "path": "/tools/lineage-matrix/",
-      "words": 1426,
-      "claims": 64,
+      "words": 1442,
+      "claims": 65,
       "sources": 21,
       "tools": [
         "lineage-matrix"
@@ -121,9 +138,9 @@
       "description": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
       "cornerstone": "1",
       "path": "/guides/lineage-proof-roadmap/",
-      "words": 1249,
-      "claims": 86,
-      "sources": 24,
+      "words": 1268,
+      "claims": 88,
+      "sources": 27,
       "tools": [
         "lineage-matrix"
       ]
@@ -134,9 +151,9 @@
       "description": "Test your ancestor's loyalty evidence from both sides before you apply, using SAR and DAR rules and Loyalist records.",
       "cornerstone": "9",
       "path": "/guides/patriot-or-loyalist/",
-      "words": 666,
-      "claims": 41,
-      "sources": 13,
+      "words": 695,
+      "claims": 42,
+      "sources": 14,
       "tools": [
         "patriot"
       ]
@@ -147,8 +164,8 @@
       "description": "How non-military service counts for DAR and SAR, the special date windows, and what evidence to look for.",
       "cornerstone": "7",
       "path": "/guides/patriotic-service/",
-      "words": 922,
-      "claims": 67,
+      "words": 947,
+      "claims": 69,
       "sources": 16,
       "tools": [
         "patriot"
@@ -160,8 +177,8 @@
       "description": "Find a Revolutionary War pension file, decode its envelope, and read declarations, affidavits and widow's papers in the right order.",
       "cornerstone": "3",
       "path": "/guides/read-pension-file/",
-      "words": 1056,
-      "claims": 74,
+      "words": 1069,
+      "claims": 75,
       "sources": 18,
       "tools": [
         "widow"
@@ -173,8 +190,8 @@
       "description": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
       "cornerstone": "4",
       "path": "/guides/records-by-state/",
-      "words": 738,
-      "claims": 64,
+      "words": 752,
+      "claims": 65,
       "sources": 19,
       "tools": [
         "patriot"
@@ -199,9 +216,9 @@
       "description": "What to use when a generation has no birth record, era by era, and how lineage societies weigh substitutes.",
       "cornerstone": "2",
       "path": "/guides/substitute-evidence/",
-      "words": 942,
-      "claims": 58,
-      "sources": 15,
+      "words": 987,
+      "claims": 65,
+      "sources": 19,
       "tools": [
         "lineage-matrix"
       ]
@@ -212,7 +229,7 @@
       "description": "See which federal Revolutionary War widow pension and bounty-land laws (1836 to 1878) a widow's marriage date and her husband's service fit, and where her pension file would be kept, so you can request it.",
       "tool": "widow",
       "path": "/tools/widow-pension-checker/",
-      "words": 1561,
+      "words": 1556,
       "claims": 79,
       "sources": 18,
       "tools": [
@@ -254,9 +271,9 @@
       "slug": "faq",
       "description": "Plain-English answers about joining DAR or SAR, what a patriot is, which records count, how this site's tools work, and where your information goes.",
       "path": "/faq/",
-      "words": 937,
-      "claims": 21,
-      "sources": 7,
+      "words": 953,
+      "claims": 22,
+      "sources": 9,
       "tools": []
     },
     {
@@ -264,9 +281,9 @@
       "slug": "privacy",
       "description": "What happens to what you type into patriotinlays.com's tools, how to delete it, and what the site collects.",
       "path": "/privacy/",
-      "words": 364,
-      "claims": 0,
-      "sources": 0,
+      "words": 391,
+      "claims": 1,
+      "sources": 1,
       "tools": []
     },
     {
@@ -280,5 +297,5 @@
       "tools": []
     }
   ],
-  "sitemapUrls": 20
+  "sitemapUrls": 21
 }
