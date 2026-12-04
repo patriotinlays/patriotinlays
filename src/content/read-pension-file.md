@@ -21,8 +21,8 @@ The same files are on FamilySearch, free with a login. [[claim:nara-amrev-family
 NARA also publishes volunteer transcriptions of digitized pension pages as bulk downloads. [[claim:nara-bulk]]
 The selected records from the bigger files were also filmed as a separate, shorter publication, Selected Records From Revolutionary War Pension and Bounty-Land-Warrant Application Files. [[claim:m805-selected]] That publication is Microcopy 805 (M805 for short). [[claim:m805-number]]
 If you would rather have copies from the National Archives itself, its NATF Form 85 orders copies of federal military pension files for service from 1775. [[claim:nara-natf85-order]] An order can be for a pre-Civil War file, such as a Revolutionary War file; see [the National Archives' ordering page](https://www.archives.gov/veterans/military-service-records/pre-ww-1-records). [[claim:nara-natf85-revwar]]
-The files number around eighty thousand. [[claim:nara-amrev-80k]]
-The microfilm photographed more than 2.3 million documents in more than 83,000 files. [[claim:nps-scale]]
+The National Archives says the files number around eighty thousand. [[claim:nara-amrev-80k]]
+The National Park Service counts a little higher: the microfilm photographed more than 2.3 million documents in more than 83,000 files. [[claim:nps-scale]]
 
 Two limits are worth knowing before you search. The files hold only pensions granted or paid by the federal government; states paid pensions too, and those records are elsewhere. [[claim:prologue-federal-only]]
 A War Department fire on November 8, 1800 apparently destroyed the applications filed before it. [[claim:m804-fire]]
