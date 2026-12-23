@@ -1,4 +1,4 @@
-// Tim t119u #3: every question on a worksheet record (A to D) can be skipped or left blank. Anything skipped shows in the
+// the owner t119u #3: every question on a worksheet record (A to D) can be skipped or left blank. Anything skipped shows in the
 // gap report as "Still needed", never as an error or a conflict.
 import { readFileSync } from "node:fs";
 import { evaluateCell, gaps, isEmptyCell, setSkip, isSkipped, SKIPPABLE, SKIP_TEXT, LABELS, countEntries, actionPlan } from "../src/tools/tool-b.js";

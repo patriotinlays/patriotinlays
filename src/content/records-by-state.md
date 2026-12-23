@@ -1,5 +1,5 @@
 ---
-title: "Revolutionary War Records by State: Where Each Kind of Service Was Recorded"
+title: "Revolutionary War Records by State: Where to Look"
 slug: guides/records-by-state
 description: "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place."
 cornerstone: 4

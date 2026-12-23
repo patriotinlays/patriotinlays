@@ -1,5 +1,5 @@
 ---
-title: "Patriotic Service Without a Musket: Proving Supply Taxes, Oaths, Petitions and Civil Office"
+title: "Patriotic Service Without a Musket: Taxes, Oaths, Petitions"
 slug: guides/patriotic-service
 description: "How non-military service counts for DAR and SAR, the special date windows, and what evidence to look for."
 cornerstone: 7

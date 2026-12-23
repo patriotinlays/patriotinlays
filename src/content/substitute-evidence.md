@@ -1,5 +1,5 @@
 ---
-title: "No Birth Certificate? Substitute Evidence That Can Prove Each Generation"
+title: "No Birth Certificate? Substitute Evidence for DAR and SAR"
 slug: guides/substitute-evidence
 description: "What to use when a generation has no birth record, era by era, and how lineage societies weigh substitutes."
 cornerstone: 2

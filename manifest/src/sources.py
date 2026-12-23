@@ -86,7 +86,7 @@ SOURCES = {
  "NARA_1860": ("https://www.archives.gov/research/census/1860", "National Archives — 1860 Census Records", "nara_1860.html"),
  "NARA_1870": ("https://www.archives.gov/research/census/1870", "National Archives — 1870 Census Records", "nara_1870.html"),
  "MA_SL_GEN": ("https://www.mass.gov/guides/guide-to-genealogical-resources-in-the-state-library", "Mass.gov (State Library of Massachusetts) — Guide to Genealogical Resources in the State Library", "ma_sl_gen.html"),
- # t193 (Tim "t192"): Should You Hire A Pro? guide and the Privacy analytics line.
+ # t193 (the owner "t192"): Should You Hire A Pro? guide and the Privacy analytics line.
  "SAR_RESEARCH_CONTACT": ("https://www.sar.org/research-contact/", "SAR — Genealogy Contact (research help)", "sar_research_contact.html"),
  "DAR_LIB_SEARCHSVC": ("https://www.dar.org/library/services/search-services", "DAR Library — Search Services (fees)", "dar_lib_searchsvc.html"),
  "SAR_LIB_RESEARCH": ("https://library.sar.org/research/research-services/", "SAR Genealogical Research Library — Research Services", "sar_lib_research.html"),

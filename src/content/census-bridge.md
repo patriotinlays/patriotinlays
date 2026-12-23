@@ -1,5 +1,5 @@
 ---
-title: "From the 1850 Census Back to 1776: Bridging the Unnamed-Household Gap"
+title: "1850 Census to 1776: Bridging the Unnamed-Household Gap"
 slug: guides/census-bridge
 description: "Connect an ancestor named in the 1850 census to a Revolutionary-era household listed only by its head, using age brackets, pension clues and supporting records."
 cornerstone: 6

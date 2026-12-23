@@ -53,6 +53,8 @@ Three organizations keep directories, and they mean different things:
 - International Commission for the Accreditation of Professional Genealogists (ICAPGen): its directory lists Accredited Genealogist professionals. [[claim:icapgen-directory]]
 - Association of Professional Genealogists (APG): a professional organization representing more than 2,000 members, with a [searchable directory](https://www.apgen.org/directory). [[claim:apg-professional-org]] [[claim:apg-2000-members]] Membership is not the same as a credential.
 
+For a wider list, [Cyndi's List](https://www.cyndislist.com/professionals/) keeps a free directory of professional genealogists, volunteers and other research services.
+
 A good genealogist isn't automatically familiar with DAR or SAR rules. Look for experience with lineage-society applications.
 
 Questions to ask before you hire:
@@ -82,4 +84,4 @@ Remember what the report is: a to-do list, not proof. The worksheet's best label
 
 ## Suggestions Welcome
 
-Are you a registrar, librarian or genealogist who helps people with lineage-society applications? If you know of a resource that belongs on this page, we'd like to hear from you: [contact@patriotinlays.com](mailto:contact@patriotinlays.com).
+Do you help people with lineage-society applications as a registrar, librarian or genealogist? If you know a resource that belongs on this page, please email [contact@patriotinlays.com](mailto:contact@patriotinlays.com).

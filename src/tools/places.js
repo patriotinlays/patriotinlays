@@ -143,7 +143,7 @@ export const STATE_VITAL = Object.freeze({
     birth: [P(null, null, null, "Connecticut's early births, marriages and deaths were recorded by each town's clerk. The Barbour Collection indexes most Connecticut town birth, marriage and death records before 1850.", { claims: ["ct-vital-town-clerk", "ct-vital-barbour"] })],
     death: [P(null, null, null, "Connecticut's early births, marriages and deaths were recorded by each town's clerk. The Barbour Collection indexes most Connecticut town birth, marriage and death records before 1850.", { claims: ["ct-vital-town-clerk", "ct-vital-barbour"] })],
     marriage: [P(null, null, null, "Connecticut's early births, marriages and deaths were recorded by each town's clerk. The Barbour Collection indexes most Connecticut town birth, marriage and death records before 1850.", { claims: ["ct-vital-town-clerk", "ct-vital-barbour"] })] },
-  // t124u: Georgia (Tim's site text, verbatim). t125u: Massachusetts from the Mass.gov State Library guide (Tim's site text,
+  // t124u: Georgia (the owner's site text, verbatim). t125u: Massachusetts from the Mass.gov State Library guide (the owner's site text,
   // verbatim); the t124u Massachusetts Archives sentences stay out (bot-check page / 404 / quote mismatch).
   GA: { links: S("gaVital"),
     birth: [P(null, null, null, "Georgia's statewide birth and death records start in 1919, so Revolutionary-era events need other sources.", { claims: ["ga-vital-1919"] })],

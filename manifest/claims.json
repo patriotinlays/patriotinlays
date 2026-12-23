@@ -555,7 +555,7 @@
     },
     {
       "claim_id": "dar-usually-acceptable",
-      "claim_text": "DAR: vital, court, probate, 1850-or-later census and church records are usually acceptable but evaluated in context.",
+      "claim_text": "DAR: census records from 1850 or later and church records are usually acceptable, but each is evaluated in the context of the whole lineage.",
       "source_url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "source_title": "DAR Electronic Application — Step by Step instructions",
       "source_type": "official_secondary",
@@ -1508,7 +1508,8 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "faq",
-        "lineage-proof-roadmap"
+        "lineage-proof-roadmap",
+        "partial:glossary"
       ],
       "notes": "",
       "source_scope": "national"
@@ -1965,7 +1966,8 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
       "used_on": [
-        "application-problems"
+        "application-problems",
+        "partial:glossary"
       ],
       "notes": "",
       "source_scope": "national"
@@ -4994,7 +4996,8 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-10 CT",
       "used_on": [
         "faq",
-        "hire-a-pro"
+        "hire-a-pro",
+        "partial:glossary"
       ],
       "notes": "",
       "source_scope": "national"
@@ -5052,6 +5055,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "partial:glossary",
         "partial:next-steps-lineage",
         "partial:next-steps-widow",
         "tool:next-steps.js"

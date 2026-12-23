@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Held-back claim uses (Tim, t128u/t129u). scripts/check-manifest.mjs --links restores an entry automatically (held -> restore text) as soon as every source in its 'sources' passes the live check with all quotes matched; then the manifest is regenerated and a rebuild is required.",
+  "note": "Held-back claim uses (the owner, t128u/t129u). scripts/check-manifest.mjs --links restores an entry automatically (held -> restore text) as soon as every source in its 'sources' passes the live check with all quotes matched; then the manifest is regenerated and a rebuild is required.",
   "entries": [
     {
       "id": "t128-01 tool-b birth.recent",
@@ -76,7 +76,7 @@
       "id": "t128-05 tool-b parentage.recent",
       "file": "src/tools/tool-b.js",
       "held": "text: \"Look for a long-form birth certificate that names the parents.\", claims: [\"nscda-short-form\"]",
-      "restore": "text: \"Look for a long-form birth certificate that names the parents.\", claims: [\"dar-lineage-sources\"]",
+      "restore": "text: \"Look for a birth certificate that names the parents.\", claims: [\"dar-lineage-sources\"]",
       "claims": [
         "dar-lineage-sources"
       ],
@@ -220,7 +220,7 @@
         "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
       ],
       "heldSince": "2026-11-10",
-      "why": "t129u (Tim approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
+      "why": "t129u (the owner approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "9da123a",
       "status": "restored",
       "restoredAt": "2026-12-02T12:36:32.164Z"
@@ -229,7 +229,7 @@
       "id": "t129-02 limits-matrix What it doesn't do",
       "file": "src/partials/limits-matrix.md",
       "held": "The worksheet never grades a line.\n",
-      "restore": "The worksheet never grades a line. The best label any entry can earn is \"Evidence Entered — Review Required\", because only a society's genealogists decide what is proven. [[claim:dar-review-staff]]\n",
+      "restore": "The worksheet never grades a line. The best label any entry can earn is \"Evidence Entered — Review Required\", because the worksheet can't approve evidence: at DAR, for example, all documentation is subject to review and interpretation by its genealogy staff. [[claim:dar-review-staff]]\n",
       "claims": [
         "dar-review-staff"
       ],
@@ -237,7 +237,7 @@
         "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx"
       ],
       "heldSince": "2026-11-10",
-      "why": "t129u (Tim approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
+      "why": "t129u (the owner approved; applied t130): use added Nov 5, 2026 (6c90cdf) after the DAR page's last pass at 10:34:49 AM CST; never read against the page.",
       "restoreFrom": "9da123a",
       "status": "restored",
       "note": "Held text drops the label sentence too: without its claim marker the gate reads \"Review Required\" as an unmanifested rule. The same sentence, with its claim, still appears in \"Its limits\" on the same page.",

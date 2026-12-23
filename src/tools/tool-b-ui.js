@@ -41,7 +41,7 @@ const EXAMPLE = () => ({ version: 1, updated: null, example: true,
 function select(name, options, value, label, id, skip = null) {
   const s = el("select", { name, id }, el("option", { value: "", text: `— ${label} —` }));
   for (const [v, t] of options) s.append(el("option", { value: v, text: t, selected: v === value }));
-  // A record's questions also offer "Skip for now" (Tim t119u #3); skip = whether this question is currently skipped.
+  // A record's questions also offer "Skip for now" (the owner t119u #3); skip = whether this question is currently skipped.
   if (skip != null) s.append(el("option", { value: "__skip", text: SKIP_TEXT, selected: !!skip && !value, "data-skip": "" }));
   return s;
 }

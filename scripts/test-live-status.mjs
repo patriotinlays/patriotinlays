@@ -1,4 +1,4 @@
-// Every report says on its own line whether the live-source check ran (Tim, Nov 5):
+// Every report says on its own line whether the live-source check ran (the owner, Nov 5):
 // "Live-source check: RUN" or "Live-source check: NOT RUN". A consistency-only run never overwrites live-run evidence.
 import { execFileSync } from "node:child_process";
 import { readFileSync, existsSync, statSync } from "node:fs";

@@ -51,7 +51,7 @@ function versionModule(f, seen = new Set()) {
 }
 for (const f of toolSrc.keys()) versionModule(f);
 const css = readFileSync(join(ROOT, "src/assets/site.css"), "utf8"); writeFileSync(join(OUT, "assets/site.css"), css); ASSET_V.set("/assets/site.css", hash8(css));
-// Tim t154: a tiny deferred script, on every page, that opens a <details> when the URL hash points to it or to something inside it.
+// the owner t154: a tiny deferred script, on every page, that opens a <details> when the URL hash points to it or to something inside it.
 const openDetails = readFileSync(join(ROOT, "src/assets/js/open-details.js"), "utf8");
 writeFileSync(join(OUT, "assets/js/open-details.js"), openDetails); ASSET_V.set("/assets/js/open-details.js", hash8(openDetails));
 const versionUrls = (html) => html.replace(/(src|href|content)="((?:https:\/\/patriotinlays\.com)?)(\/(?:assets\/[^"?#]+|favicon[^"?#\/]*|apple-touch-icon\.png)\.?(?:js|css|svg|png)?)"/g, (m, a, host, u) => ASSET_V.has(u) ? `${a}="${host}${u}?v=${ASSET_V.get(u)}"` : m);
@@ -206,9 +206,9 @@ function quoteBlock(key, text, ctx) {
 const NAV = `<header class="site"><div class="wrap"><a class="brand" href="/" aria-label="Patriot, In Lay Terms: home"><img class="logo" src="/assets/logo-horizontal-white.svg" alt="Patriot, In Lay Terms" width="161" height="44"></a><nav class="top" aria-label="Main"><a href="/guides/lineage-proof-roadmap/">Start Here</a><a href="/tools/widow-pension-checker/">Widow Pension Check</a><a href="/tools/lineage-matrix/">Worksheet</a><a href="/#guides">Guides</a><a href="/faq/">FAQ</a><a href="/about/">About</a></nav></div></header>`;
 const FOOT = `<footer class="site"><div class="wrap"><a href="/about/" data-foot-about>About</a><a href="/ai-disclosure/" data-foot-ai>AI Disclosure</a><a href="/faq/">FAQ</a><a href="/walkthroughs/">Walkthroughs</a><a href="/sources/">Sources</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a><p>Not affiliated with DAR, SAR, NSCDA or the National Archives. Not legal or professional genealogical advice.</p></div></footer>`;
 function page({ title, description, path, body, noindex = false }) {
-  // Tim t163 #4 (supersedes t146 small-word exceptions): Title Case for the page <title>
+  // the owner t163 #4 (supersedes t146 small-word exceptions): Title Case for the page <title>
   // (and og:title / twitter:title) and every heading and <summary> on the page; every word, no exceptions.
-  // Tim t157: unique meta description (from page-meta.mjs, 120–155 chars); <title> keeps the
+  // the owner t157: unique meta description (from page-meta.mjs, 120–155 chars); <title> keeps the
   // site-name suffix only when the full string fits in about 60 characters; complete OG and Twitter tags.
   title = titleCase(title); body = titleCaseHeadings(body);
   const desc = metaFor(path);
@@ -225,7 +225,7 @@ function page({ title, description, path, body, noindex = false }) {
 function write(path, html) { const f = join(OUT, path, "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, versionUrls(markExternal(html))); }
 const sitemap = []; const built = []; const guideChecked = [];
 const GUIDE_ORDER = readdirSync(join(ROOT, "src/content")).filter((x) => x.endsWith(".md")).map((f) => parseFront(readFileSync(join(ROOT, "src/content", f), "utf8")).fm).filter((fm) => fm.cornerstone);
-// Tim t130 #1: the home page "Start here" cards. Tim t133 #3: the same three cards replace the old "Ready to start?" box on every other page.
+// the owner t130 #1: the home page "Start here" cards. the owner t133 #3: the same three cards replace the old "Ready to start?" box on every other page.
 const START_CARDS = `<section class="start-cards" aria-label="Start here" data-start-cards>
 <div class="start-card" data-start-card="matrix"><h2 class="start-card-h">Build your to-do list</h2><p>Enter the records you already have. The worksheet shows what's still missing for each generation and where to look.</p><p class="start-card-btn"><a class="button-link" href="/tools/lineage-matrix/">Open the Lineage Evidence Matrix</a></p></div>
 <div class="start-card" data-start-card="widow"><h2 class="start-card-h">Check a widow's pension</h2><p>Compare a widow's marriage date and her husband's service with the major federal widow pension laws.</p><p class="start-card-btn"><a class="button-link" href="/tools/widow-pension-checker/">Open the Widow Pension Law Checker</a></p></div>
@@ -234,11 +234,11 @@ const START_CARDS = `<section class="start-cards" aria-label="Start here" data-s
 const START_HERE = START_CARDS.replace('class="start-cards"', 'class="start-cards start-cards-page"');
 // Every guide and tool page opens with a short, sourced definitions box (the home page's glossary, reused).
 const DEFS_MD = readFileSync(join(ROOT, "src/partials/glossary.md"), "utf8").replace(/^## .*\n/, "");
-// Tim t132 #1: collapsed by default on guides and tool pages under this title; the home page glossary stays open; print shows it expanded.
+// the owner t132 #1: collapsed by default on guides and tool pages under this title; the home page glossary stays open; print shows it expanded.
 const DEFS_SUMMARY = "Terms Used on This Page";
 function renderFile(dir, f) {
   const raw = readFileSync(join(ROOT, dir, f), "utf8"); let { fm, body } = parseFront(raw);
-  // Tim t146 #3: each guide opens with a small "In Short" box (under the title, before the glossary): what the guide helps
+  // the owner t146 #3: each guide opens with a small "In Short" box (under the title, before the glossary): what the guide helps
   // you do, where to start, and a link to the matching tool or the next guide. Written only from the guide's own text.
   const IS = /^::in-short\n([\s\S]*?)\n::end\n/m; const isM = body.match(IS); let inShortLines = null;
   if (isM) { body = body.replace(IS, ""); inShortLines = isM[1].split("\n").filter((l) => l.trim()); }
@@ -251,7 +251,7 @@ function renderFile(dir, f) {
     const m = l.match(/^(This guide helps you|Start by|Then): (.+)$/); if (!m) throw new Error(`${f}: bad In Short line: ${l}`);
     return `<li data-in-short-line="${IS_KEYS[m[1]]}"><strong>${m[1]}:</strong> ${inline(m[2], ctx)}</li>`; }).join("")}</ul></aside>` : "";
   // Tool pages: title, purpose, limits box, tool first; glossary and long copy sit below the tool.
-  // Tim t119u #2 / t155 / t156: on tool pages, one line right under the one-sentence purpose (above the "What it does" box) points beginners to the Roadmap. t156 drops the t119 "New to this?" pointer and keeps only the t155 callout.
+  // the owner t119u #2 / t155 / t156: on tool pages, one line right under the one-sentence purpose (above the "What it does" box) points beginners to the Roadmap. t156 drops the t119 "New to this?" pointer and keeps only the t155 callout.
   if (fm.tool) { const i = html.indexOf("</p>", html.indexOf("</h1>")); if (i < 0) throw new Error(`tool page ${f}: no purpose line`);
     html = html.slice(0, i + 4) + '<p class="roadmap-pointer" data-roadmap-callout>New here? Start with the <a href="/guides/lineage-proof-roadmap/">Roadmap guide</a> for the full step-by-step process.</p>' + html.slice(i + 4); }
   if (fm.tool && defs) html = html.replace(/(<\/section><script type="module" src="\/assets\/js\/tool-[ab]-ui\.js"><\/script>)/, `$1${defs}`);
@@ -276,7 +276,7 @@ function renderFile(dir, f) {
     oldest = ctx.sources.map((u) => ({ u, t: Date.parse(LAST_PASSED[u]) })).sort((a, b) => a.t - b.t)[0];
     guideChecked.push({ slug: fm.slug, date: oldest ? lastChecked(oldest.u) : null, source: oldest?.u || null, sources: ctx.sources.length });
   }
-  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}">Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted official or institutional source (<a href="/ai-disclosure/">how this works</a>)</p>` : "";
+  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}">Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted, published source (<a href="/ai-disclosure/">how this works</a>)</p>` : "";
   const path = `/${fm.slug}/`;
   write(fm.slug, page({ title: fm.title, description: fm.description, path, body: meta + html + srcList }));
   if (fm.launch_setup) console.log(`LAUNCH SETUP REQUIRED (${path}): ${fm.launch_setup}`);
@@ -292,10 +292,10 @@ const HOME = (() => { const ctx = { sources: [], tools: new Set(), claimCount: 0
   const body = md(readFileSync(join(ROOT, "src/partials/home.md"), "utf8"), ctx);
   const html = md(readFileSync(join(ROOT, "src/partials/glossary.md"), "utf8"), ctx).replace(/<h2 id="words-you-ll-see-here">[\s\S]*?<\/h2>\s*/, "");
   const sources = `<h2 id="sources">Sources</h2><ol class="sources">${ctx.sources.map((u, i) => sourceItem(u, i, ctx)).join("")}</ol>`;
-  // Tim t152 #1: the home glossary is a second native expand, closed by default, same pattern as "Why This Site Exists".
+  // the owner t152 #1: the home glossary is a second native expand, closed by default, same pattern as "Why This Site Exists".
   // id="glossary" stays on the details so in-page links (/#glossary) still land on it; opening on hash needs JS, which we don't add.
   return { body, html: `<details class="home-more" data-home-glossary id="glossary"><summary>Words You'll See Here</summary><div class="glossary">${html}</div></details>`, sources }; })();
-// Tim t150: the longer explanation (from "Somewhere in your family's past" through "What this site does is explain ...")
+// the owner t150: the longer explanation (from "Somewhere in your family's past" through "What this site does is explain ...")
 // sits in a native <details>, closed by default, so a skimming visitor sees the short version first. Wording is unchanged
 // (homepage-LOCK); the purpose paragraph, the "It's free" line and the AI line stay visible.
 const HOME_MORE_SUMMARY = "Why This Site Exists";
@@ -321,7 +321,7 @@ sitemap.unshift("/");
 // Sources & methodology page
 const bySource = new Map(); for (const c of manifest.claims) { if (!bySource.has(c.source_url)) bySource.set(c.source_url, { t: c.source_title, n: 0 }); bySource.get(c.source_url).n++; }
 write("sources", page({ title: "Sources & Methodology", description: "How every fact on this site is tied to an official source.", path: "/sources/",
-  body: `<h1>Sources &amp; Methodology</h1><p>Every factual sentence on this site carries a reference to an entry in a Source Manifest. Each entry quotes the exact passage from an official or institutional source. When the site is built, a script fetches every source and confirms that each quoted passage still appears in it. If a quote cannot be found, or a factual sentence has no entry, the build fails and the page is not published. Statements that cannot be verified this way are left out.</p>
+  body: `<h1>Sources &amp; Methodology</h1><p>Every factual sentence on this site carries a reference to an entry in a Source Manifest. Each entry quotes the exact passage from a published source. When the site is built, a script fetches every source and confirms that each quoted passage still appears in it. If a quote cannot be found, or a factual sentence has no entry, the build fails and the page is not published. Statements that cannot be verified this way are left out.</p>
 <p>Written with AI assistance and reviewed by the site's owner. See the <a href="/ai-disclosure/">AI disclosure</a>.</p><h2>Sources in the manifest</h2><ol class="sources">${[...bySource].map(([u, v]) => `<li><a href="${esc(u)}">${esc(v.t)}</a> (${v.n} ${v.n === 1 ? "claim" : "claims"}). <span class="source-use" data-source-use>Used for: ${esc(SOURCE_TOPICS[u].def)}.</span> <span class="url">${esc(u)}</span></li>`).join("")}</ol><p class="small" data-last-retrieved>Manifest: ${manifest.claims.length} verified claims. Last retrieved: ${LAST_RETRIEVED || "not recorded (no full live-source check in this tree)"}.</p>${START_HERE}` }));
 sitemap.push("/sources/");
 // Report pages (noindex; render from localStorage only)

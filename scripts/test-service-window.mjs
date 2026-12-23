@@ -139,7 +139,7 @@ const U = [
       if (serviceMonths === 3 && st("act1836") !== "inconsistent") return false;
       if (serviceDays === 5 && engagement === false && serviceMonths == null && (st("act1855bounty") !== "inconsistent" || st("act1878") !== "inconsistent")) return false; }
     return true; })()],
-  // ---- Dates only (Tim, Oct 31, 2026): never "Fits" unless the dates alone settle every rule ----
+  // ---- Dates only (the owner, Oct 31, 2026): never "Fits" unless the dates alone settle every rule ----
   ["Dates only (audit 4): across every marriage and end-of-service date mix, no law ever fits from the dates alone (1838 and 1848 also need his service)", (() => {
     const ms = [null, "1776", "1777-05", "1779", "1779-06-01", "1790", "1793", "1793-12-31", "1794", "1799", "1799-12-31", "1800", "1810"], es = [null, "1777", "1778-03", "1779", "1781-10-19"];
     for (const marriage of ms) for (const serviceEnd of es) for (const r of checkWidowActs({ marriage, serviceEnd })) if (r.status === "consistent") return false;
