@@ -1,6 +1,6 @@
-// Tim t163 #4: Title Case for every heading, page <title>, card title, In Short title, menu label
+// the owner t163 #4: Title Case for every heading, page <title>, card title, In Short title, menu label
 // and named section link. This SUPERSEDES the t146 small-word exceptions rule.
-// Rules (Tim, Nov 12 2026): capitalize EVERY word; no lowercase exceptions for a, an, the, and,
+// Rules (the owner, Nov 12 2026): capitalize EVERY word; no lowercase exceptions for a, an, the, and,
 // but, or, nor, for, of, to, in, on, at, by, as. Examples: "Check A Widow's Pension",
 // "Read The Full Plan". Hyphenated words: capitalize every part (including words that were
 // previously left lowercase inside compounds, e.g. "Era-By-Era"). Proper names and acronyms

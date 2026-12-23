@@ -45,7 +45,7 @@ Neither. The tools organize what you already have and compare dates with publish
 
 ## How can I trust what's written here?
 
-Every factual statement is tied to a quoted passage from an official or institutional source. Each time the site is updated, and on a regular schedule, software checks that every quote still appears on its source page. Any statement that can't be matched is removed. Each page lists its sources at the bottom with the date each was last checked, and the [Sources & Methodology page](/sources/) explains the method. The site is written with AI assistance and reviewed by its owner.
+Every factual statement is tied to a quoted passage from a published source. Each time the site is updated, and on a regular schedule, software checks that every quote still appears on its source page. Any statement that can't be matched is removed. Each page lists its sources at the bottom with the date each was last checked, and the [Sources & Methodology page](/sources/) explains the method. The site is written with AI assistance and reviewed by its owner.
 
 ## What do I do next?
 

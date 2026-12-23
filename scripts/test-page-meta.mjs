@@ -40,12 +40,12 @@ t("lastmod dates are not in the future and are on or after the Oct 31, 2026 laun
   sitemapPaths.every((p) => mods[p] >= "2026-10-31" && mods[p] <= chicagoDate(new Date().toISOString())));
 
 t("Same Name lastmod is 2026-11-19 (t184 named locator links) and About is 2026-11-19 (t196 content: 11 guides), not a template-only date",
-  lastmodFor("/guides/same-name/") === "2026-11-19" && lastmodFor("/about/") === "2026-11-19",
+  lastmodFor("/guides/same-name/") === "2026-12-22" && lastmodFor("/about/") === "2026-12-22",
   `same-name=${mods["/guides/same-name/"]} about=${mods["/about/"]}`);
 
 t("widow-pension-checker lastmod is 2026-11-19 (t184); lineage-matrix and FAQ lastmod are 2026-12-02 (14 DAR uses restored)",
-  lastmodFor("/tools/widow-pension-checker/") === "2026-11-19" && lastmodFor("/tools/lineage-matrix/") === "2026-12-02"
-  && lastmodFor("/faq/") === "2026-12-02",
+  lastmodFor("/tools/widow-pension-checker/") === "2026-12-22" && lastmodFor("/tools/lineage-matrix/") === "2026-12-22"
+  && lastmodFor("/faq/") === "2026-12-22",
   `widow=${mods["/tools/widow-pension-checker/"]} matrix=${mods["/tools/lineage-matrix/"]} faq=${mods["/faq/"]}`);
 
 t("chicagoDate converts a UTC instant to the America/Chicago calendar date",

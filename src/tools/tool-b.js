@@ -65,7 +65,7 @@ export const MODE_HELP = Object.freeze({
   claim: "nscda-census-1850-1870",
 });
 
-// "Skip for now" (Tim t119u #3): each of a record's four questions (A to D) can be skipped. A skipped or blank answer is
+// "Skip for now" (the owner t119u #3): each of a record's four questions (A to D) can be skipped. A skipped or blank answer is
 // never an error: the record reads "Needs details" and the gap report lists the answer as "Still needed".
 export const SKIP_TEXT = "Skip for now";
 export const SKIPPABLE = Object.freeze(["fact", "docType", "mode", "citation"]);
@@ -159,7 +159,7 @@ export const GUIDES = Object.freeze({
 export const REGISTRAR = "Not sure where to order it? Ask your society's registrar.";
 export const WHERE_TO_LOOK = Object.freeze({
   birth: {
-    recent: { text: "Look for a long-form birth certificate (the kind that names the parents). No certificate? A baptism or christening record can stand in for the birth date.", claims: ["dar-lineage-sources", "dar-baptism"], links: ["darFaq"], guides: ["substitute"] },
+    recent: { text: "Look for a birth certificate that names the parents. No certificate? A baptism or christening record can stand in for the birth date.", claims: ["dar-lineage-sources", "dar-baptism"], links: ["darFaq"], guides: ["substitute"] },
     older: { text: "Look for a church baptism record. An age given in a census or at death can be used to estimate a birth year.", claims: ["dar-baptism", "dar-circa", "dar-usually-acceptable"], links: ["darSteps", "naraRev", "naraCensus"], guides: ["substitute", "pension"] },
   },
   death: {
@@ -171,7 +171,7 @@ export const WHERE_TO_LOOK = Object.freeze({
     older: { text: "Look for a church marriage record. If the husband was a Revolutionary War veteran, check his pension file: a widow's pension can be in the same file.", claims: ["dar-usually-acceptable", "nps-applegate-widow"], links: ["naraRev", "naraOrder"], guides: ["pension"] },
   },
   parentage: {
-    recent: { text: "Look for a long-form birth certificate that names the parents.", claims: ["dar-lineage-sources"], links: ["darFaq"], guides: ["substitute", "census"] },
+    recent: { text: "Look for a birth certificate that names the parents.", claims: ["dar-lineage-sources"], links: ["darFaq"], guides: ["substitute", "census"] },
     older: { text: "Look for wills, probate records and deeds that name children. The 1790–1840 censuses name only the head of household, and NSCDA's South Carolina society's standards say the 1850–1870 censuses don't state relationships, so treat them as clues. SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it.", claim: "sar-gcp-34001", claims: ["dar-lineage-sources", "nscda-census-1850-1870", "nara-census-head"], links: ["naraCensus", "naraRev"], guides: ["census", "sameName"] },
   },
   residence: {
@@ -183,9 +183,9 @@ export const WHERE_TO_LOOK = Object.freeze({
 export const NSCDA_TERM = Object.freeze({ text: "NSCDA is The National Society of the Colonial Dames of America; notes that mention NSCDA cite its South Carolina society's standards.", claims: ["nscda-name-national", "nscda-census-1850-1870"] });
 export const START_HERE = Object.freeze({ text: "Start with your patriot in step 1, then add yourself as generation 1 and go back through your parent, grandparent and so on to the patriot. Don't know the patriot yet? Start with yourself and add the patriot later.", claims: ["dar-gen1-applicant", "dar-gen-numbering"], links: [], guides: ["roadmap"] });
 // A rough year typed by the visitor ("1820", " 1820 ") -> 1820, else null.
-// t178 #b: SAR's end date next to the patriot's date check (Tim's wording). Display only; the date logic is unchanged.
+// t178 #b: SAR's end date next to the patriot's date check (the owner's wording). Display only; the date logic is unchanged.
 export const SAR_END_NOTE = Object.freeze({ text: "SAR's end date is 25 November 1783 (DAR's is 26 November).", claims: ["sar-gcp-window", "dar-window-core"] });
-// t174 #2: the report line for a person marked "Still living", and the checkbox label (Tim's wording).
+// t174 #2: the report line for a person marked "Still living", and the checkbox label (the owner's wording).
 export const LIVING_LABEL = "Still living";
 export const LIVING_REPORT = "Living: death details not needed.";
 // Saved worksheets load exactly as before; a generation with no "living" value is not living.

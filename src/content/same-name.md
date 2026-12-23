@@ -1,10 +1,10 @@
 ---
-title: "Same Name, Different Man: Separating Patriots Who Share a Name"
+title: "Same Name, Different Man: Telling Patriots Apart"
 slug: guides/same-name
 description: "A disambiguation checklist for proving that a Revolutionary War record belongs to your ancestor and not to someone else with the same name."
 cornerstone: 8
 ---
-# Same Name, Different Man: Separating Patriots Who Share a Name
+# Same Name, Different Man: Telling Patriots Apart
 
 ::in-short
 This guide helps you: prove that a service record with your ancestor's name is your patriot's, not someone else's.

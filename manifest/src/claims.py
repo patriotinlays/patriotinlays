@@ -34,7 +34,7 @@ C = [
 ("dar-pedigree","DAR_STEP","It might be helpful to have the generations numbered on a separate pedigree chart or outline","DAR suggests numbering generations on a separate pedigree chart.",None),
 ("dar-census-cite","DAR_STEP","For Census Records, include the Year, State, County, Town, Enumeration Dist and page number.","DAR census citations include year, state, county, town, enumeration district and page.",None),
 ("dar-jpg","DAR_STEP","All files must be uploaded as JPG files.","DAR e-application uploads are JPG only.",None),
-("dar-usually-acceptable","DAR_STEP","Census records (1850 or later) and church records are usually acceptable types of records but each item must be evaluated within the context of the entire lineage","DAR: vital, court, probate, 1850-or-later census and church records are usually acceptable but evaluated in context.",None),
+("dar-usually-acceptable","DAR_STEP","Census records (1850 or later) and church records are usually acceptable types of records but each item must be evaluated within the context of the entire lineage","DAR: census records from 1850 or later and church records are usually acceptable, but each is evaluated in the context of the whole lineage.",None),
 ("dar-caution-genealogies","DAR_STEP","Family genealogies, modern local histories and index-only records should be used with caution.","DAR: use family genealogies, modern local histories and index-only records with caution.",None),
 ("dar-baptism","DAR_STEP","If you cannot document the date of birth, but you can document the date of infant baptism or christening","DAR allows an infant baptism or christening date when a birth date cannot be documented.",None),
 ("dar-circa","DAR_STEP","If you are estimating a date of birth from an age on a Census record or an age at death","DAR marks birth dates estimated from a census age or age at death as circa.",None),
@@ -474,7 +474,7 @@ C = [
 ('ny-vital-1880-1881', 'NYSL_VITREC', 'provides birth and marriage records from 1881, death records from 1880', "New York's state records provide births and marriages from 1881 and deaths from 1880.", None),
 ('ny-vital-local-church', 'NYSL_VITREC', 'Some information may be found in local government records offices and in church or cemetery records.', 'Earlier information may be found in local government offices and church or cemetery records.', None),
 ('ny-vital-pre1881-library', 'NYSL_VITREC', "Vital records for the period before 1881 may be obtained from the New York State Library's extensive collection", "Pre-1881 vital records may be obtained from the New York State Library's collection.", None),
-# ---- t124u (Nov 9, 2026): birth, marriage and death guidance for CT, GA, MA (Tim's quotes, verbatim; site text = claim_text) ----
+# ---- t124u (Nov 9, 2026): birth, marriage and death guidance for CT, GA, MA (the owner's quotes, verbatim; site text = claim_text) ----
 ("ct-vital-town-clerk", "LOC_CT_VITAL", "By 1650, registration of births, marriages, and deaths had become the town clerk's responsibility.", "Connecticut's early births, marriages and deaths were recorded by each town's clerk.", None),
 ("ct-vital-barbour", "LOC_CT_VITAL", "serves as an index to and an abstract of most pre-1850 Connecticut vital records", "The Barbour Collection indexes most Connecticut town birth, marriage and death records before 1850.", None),
 ("ga-vital-1919", "GA_VITAL", "Statewide registration of births and deaths began in Georgia in 1919.", "Georgia's statewide birth and death records start in 1919, so Revolutionary-era events need other sources.", None),
@@ -509,7 +509,7 @@ C = [
 ("sar-gcp-32001", "SAR_GCP", "the applicant must present the conflicting evidence and provide a written explanation of how to resolve the conflict", "SAR applicants must present conflicting evidence and explain its resolution in writing.", "§3.2001"),
 ("darblog-found-confirmed", "DAR_BLOG", "it must be found and confirmed as accurate to meet current DAR standards", "An unrecognized service source must be found and confirmed as accurate.", None),
 ("darblog-not-in-source", "DAR_BLOG", "Sometimes the Patriot doesn’t appear in the source, or what the source says doesn’t qualify as service.", "Sometimes the patriot isn't in the source, or the source doesn't show qualifying service.", None),
-# t193 (Tim "t192"): Should You Hire A Pro? and the Privacy analytics line. Quotes verified word for word Nov 19, 2026 CT.
+# t193 (the owner "t192"): Should You Hire A Pro? and the Privacy analytics line. Quotes verified word for word Nov 19, 2026 CT.
 ("sar-rc-helpers", "SAR_RESEARCH_CONTACT", "State SAR Societies have genealogical helpers who assist potential members with application preparation.", "SAR says state societies have genealogical helpers who assist potential members with application preparation.", None),
 ("sar-rc-rate", "SAR_RESEARCH_CONTACT", "The rate for professional genealogy assistance is currently $35 per hour for non-members and $30 per hour for members.", "SAR's professional genealogy assistance costs $30 an hour for members and $35 for non-members.", None),
 ("darlib-search-member", "DAR_LIB_SEARCHSVC", "Fee for NSDAR members is $50.00/hour.", "The DAR Library's search service charges DAR members $50 an hour.", None),

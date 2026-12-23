@@ -96,7 +96,7 @@ for (const t of readdirSync(join(ROOT, "src/tools")).filter((f) => f.endsWith(".
 }
 for (const id of byId.keys()) if (!referenced.has(id)) warnings.push(`manifest ${id}: not referenced by any page or tool`);
 
-// Live source verification, with the Tim-approved unreachable fallback: 90 days for 5xx/timeout (t179), 30 for 403/certificate errors (see scripts/lib/source-pass.mjs).
+// Live source verification, with the the owner-approved unreachable fallback: 90 days for 5xx/timeout (t179), 30 for 403/certificate errors (see scripts/lib/source-pass.mjs).
 const LAST_PASSED_PATH = join(ROOT, "manifest/source-last-passed.json");
 const lastPassedStore = loadLastPassed(LAST_PASSED_PATH);
 const CLAIM_MATCH_PATH = join(ROOT, "manifest/claim-last-matched.json");
@@ -232,7 +232,7 @@ if (LINKS && !args.includes("--content") && existsSync(HELD_PATH)) {
   for (const p of heldResult.problems) errors.push(`HELD-BACK ${p.id}: ${p.reason}`);
 }
 
-// Every report states plainly whether sources were fetched live (Tim, Nov 5): "Live-source check: RUN" / "NOT RUN".
+// Every report states plainly whether sources were fetched live (the owner, Nov 5): "Live-source check: RUN" / "NOT RUN".
 const LIVE_STATUS = LINKS ? "RUN" : "NOT RUN";
 const LIVE_LINE = `Live-source check: ${LIVE_STATUS}`;
 const LIVE_REPORT_PATH = join(ROOT, "manifest-live-check-report.json");

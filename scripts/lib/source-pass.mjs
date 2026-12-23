@@ -2,7 +2,7 @@
 import { chicagoISO } from "./chicago-date.mjs";
 // Live check first. Quote mismatches, 404/410 and never-passed sources always block.
 // Fallback (loud warning, re-check every run) only for 403, any 5xx, timeouts, and certificate errors:
-//  - t179 safety net (Tim's standing rule): a source that is unreachable (any 5xx, or a timeout) may fall back for
+//  - t179 safety net (the owner's standing rule): a source that is unreachable (any 5xx, or a timeout) may fall back for
 //    90 days from its last pass (was 30).
 //  - 403 and certificate errors keep the 30-day limit.
 // The real last-pass ("last checked") date is always reported, never refreshed by a fallback.

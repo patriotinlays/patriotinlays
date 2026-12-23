@@ -137,7 +137,7 @@ the other way later; you would have to create a new project.
 Docs: https://developers.cloudflare.com/pages/get-started/direct-upload/
 
 1. On a machine that meets the requirements: `npm run build` (and `npm run e2e`); every step must exit 0.
-2. Log in: `npx wrangler login` (opens a browser to authorize Wrangler with Tim's Cloudflare account).
+2. Log in: `npx wrangler login` (opens a browser to authorize Wrangler with the owner's Cloudflare account).
 3. Create the project once: `npx wrangler pages project create` → project name `patriotinlays`,
    production branch `main`.
 4. Deploy: `npx wrangler pages deploy dist` (from the repo root). The site appears at `patriotinlays.pages.dev`
@@ -203,7 +203,7 @@ Requires the domain to be on Cloudflare DNS (previous section).
 
 1. Cloudflare dashboard → **Compute** → **Email Service** → **Email Routing** → **Onboard Domain** → choose
    `patriotinlays.com` → review the MX, SPF and DKIM records Cloudflare will add → **Done**.
-2. **Destination Addresses** → enter the inbox Tim chooses → open Cloudflare's email there → **Verify email address**.
+2. **Destination Addresses** → enter the inbox the owner chooses → open Cloudflare's email there → **Verify email address**.
 3. Back in Email Routing → select the domain → **Routing Rules** → **Create routing rule**:
    Email pattern `contact`, Action **Send to an email**, Destination = the verified inbox → **Save**.
 4. Test: send a message to contact@patriotinlays.com from a *different* account and confirm it arrives (check spam).
@@ -246,7 +246,7 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 ### t125u (Nov 9, 2026)
 - Process rule: run the full live-source check (`node scripts/check-manifest.mjs --links`) before EVERY deploy, including visual-only batches.
 - About now says the quote check runs "each time the site is updated, and on a regular schedule" (FAQ wording).
-- Home SAR line and glossary no longer say "often the chapter registrar" (Tim approved the lock change).
+- Home SAR line and glossary no longer say "often the chapter registrar" (the owner approved the lock change).
 - Widow checker storage note: plain text, no `pi.toolA` key names.
 - Worksheet: Massachusetts birth/death/marriage note from the Mass.gov State Library guide (13 vital states, 13 service states).
 
@@ -262,7 +262,7 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 
 ### t179 (Nov 18, 2026) — DAR source migration, preview only
 - STANDING RULE (safety net): for sources that are unreachable (5xx/timeout), the live-check fallback lasts 90 days from the last pass (was 30). 404/410, changed quotes, or never-passed sources still block; 403 and certificate errors keep the 30-day limit. Always show the real "last checked" date. Code: `UNREACHABLE_MAX_DAYS`, `maxFallbackDays()`, `fallbackEndsAt()` in `scripts/lib/source-pass.mjs`; the live check prints and reports each fallback's last pass, end date and limit. Tests in `scripts/test-source-pass.mjs`.
-- DAR Genealogy Guidelines Parts One/Two/Three (RGG-4000/4001/4002 on www.dar.org) are behind DAR's member login, so none of them can be quoted. dar-gen-1-3 re-sourced to the Registrar General's blog post (Nov 28, 2022); dar-biological to DAR's membership FAQ. dar-six-weeks and the $75 fee (dar-fee) removed; the fee sentence is Tim's wording, citing the May 16, 2024 DAR blog (dar-fee-dues). Roadmap Step 0 "DAR Ancestor Search" points to https://www.dar.org/research while services.dar.org is down (522). Worksheet page: "For any other state" line now names the CDC and FamilySearch pages.
+- DAR Genealogy Guidelines Parts One/Two/Three (RGG-4000/4001/4002 on www.dar.org) are behind DAR's member login, so none of them can be quoted. dar-gen-1-3 re-sourced to the Registrar General's blog post (Nov 28, 2022); dar-biological to DAR's membership FAQ. dar-six-weeks and the $75 fee (dar-fee) removed; the fee sentence is the owner's wording, citing the May 16, 2024 DAR blog (dar-fee-dues). Roadmap Step 0 "DAR Ancestor Search" points to https://www.dar.org/research while services.dar.org is down (522). Worksheet page: "For any other state" line now names the CDC and FamilySearch pages.
 
 ### t178 (Nov 18, 2026) — preview only
 - Lineage Evidence Matrix: "These checks follow DAR's application instructions. SAR's standards differ; ask your SAR registrar." added under "The gap rules" (no claim marker). "SAR's end date is 25 November 1783 (DAR's is 26 November)." added to the patriot's date-check result, citing the existing sar-gcp-window (GCP §2.0000) and dar-window-core claims. Date logic unchanged. Preview deploy only (`--branch t178-preview`).
@@ -284,7 +284,7 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 ### t163 (Nov 12, 2026)
 - Application Returned: the birth-certificate row now quotes SAR's Application Preparation Guide verbatim on the required certificate or court order, when a court order may be needed, and that short-form certificates that do not identify the parents are insufficient. The Ohio maiden-name / "order a long-form" fix is gone.
 - Sources: "Last retrieved" is the America/Chicago date of the most recent full live-source check, written at build time from `manifest-live-check-report.json`. The claim count is the current manifest length.
-- Every "quoted official source" is now "quoted official or institutional source" (home and AI-disclosure AI line, guide footers, About/Sources/AI meta descriptions). Tim authorized the locked AI-line wording change.
+- Every "quoted official source" is now "quoted official or institutional source" (home and AI-disclosure AI line, guide footers, About/Sources/AI meta descriptions). the owner authorized the locked AI-line wording change.
 - Title Case (supersedes the t146 small-word exceptions): every word in headings, card titles, In Short titles, named section links, `<title>` tags and menu labels is capitalized, including a/an/the/and/but/or/nor/for/of/to/in/on/at/by/as, and every part of a hyphenated word. Acronyms and "Patriot, In Lay Terms" are kept. Body text, buttons, form labels, tool results and quoted source text are unchanged.
 
 ### t162 (Nov 12, 2026)
@@ -318,18 +318,18 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 - Same Name: the SAR residency sentence moved from "Right age" to "Residence vs. service" (after DAR's point, which now ends with a period); "Right age" keeps only the alive-and-of-age sentence.
 
 ### t148 (Nov 11, 2026)
-- Application Returned: the Supplementals caveat names SAR's national checklist, Genealogy Committee Policies and Application Preparation Guide; Tim's Ohio caveat sits directly above the problem table and directly above the pre-submission checklist (two copies; the sections are not adjacent).
+- Application Returned: the Supplementals caveat names SAR's national checklist, Genealogy Committee Policies and Application Preparation Guide; the owner's Ohio caveat sits directly above the problem table and directly above the pre-submission checklist (two copies; the sections are not adjacent).
 - Same Name: the "Right age" row uses the same two APG sentences as Application Returned; ohsar-patriot-gen is no longer used.
 
 ### t147 (Nov 11, 2026)
 - Application Returned: the Ohio replacement, supplemental-once and three-year points are replaced by SAR's national Genealogy Committee Policies (`SAR_GCP`, https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf, national): one replacement with another patriot ancestor (6.3002d), replacements reduced to once for all applications (change log), two-year expiry of pended applications (6.3002a), each "As of <date>, SAR's genealogy policies say ...".
 - The patriot-generation row is split into two APG sentences (residence must agree with the service; if no birth date, a proven fact showing he was living and of age). Same Name still cites the Ohio line.
-- Supplementals caveat is Tim's sentence. In Short: Patriotic Service's Then links Same Name, Different Man; Same Name says "is your patriot's, not someone else's."
+- Supplementals caveat is the owner's sentence. In Short: Patriotic Service's Then links Same Name, Different Man; Same Name says "is your patriot's, not someone else's."
 
 ### t146 (Nov 11, 2026)
 - Application Returned: three points that came from the 2023 Ohio presentation (applicant birth certificate showing gender, the 01 Jan 1900 date format, DAR record copies only) now cite SAR's national Application Preparation Guide (`SAR_APG`, https://www.sar.org/app/uploads/APG-07-June-2026.pdf, scope national) as "As of <date>, SAR's application guide says ...". The other Ohio points stay attributed to the presentation. APG-1.pdf is a 404; sar.org/nssar-genealogy-policies-materials/ links the 07 June 2026 edition.
-- Each of the 10 guides opens with an "In Short" box (under the title, before the glossary): `::in-short` ... `::end` in the guide's Markdown, three lines "This guide helps you:", "Start by:", "Then:" (Then links to the matching tool or the next guide). The build stops if a guide lacks it.
-- Title Case for every heading, page `<title>`, menu label and named section link, applied at build time by `scripts/lib/title-case.mjs` (Tim's minor-word list; hyphen parts capitalized; "Patriot, In Lay Terms" kept). Static headings in tool scripts are written in Title Case. Body text, buttons, form labels, tool results and quotes are unchanged. Heading ids are unchanged.
+- Each of the 11 guides opens with an "In Short" box (under the title, before the glossary): `::in-short` ... `::end` in the guide's Markdown, three lines "This guide helps you:", "Start by:", "Then:" (Then links to the matching tool or the next guide). The build stops if a guide lacks it.
+- Title Case for every heading, page `<title>`, menu label and named section link, applied at build time by `scripts/lib/title-case.mjs` (the owner's minor-word list; hyphen parts capitalized; "Patriot, In Lay Terms" kept). Static headings in tool scripts are written in Title Case. Body text, buttons, form labels, tool results and quotes are unchanged. Heading ids are unchanged.
 - Housekeeping item 1 (row, phone footer, cards, phone gap) was already live from t133/t134; the phone footer stays the t134 cluster.
 
 ### t133 (Nov 10, 2026)
@@ -340,11 +340,11 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 
 ### t132 (Nov 10, 2026)
 - Guide and tool pages: the definitions box is titled "Terms used on this page", closed by default, opens on tap, and prints expanded (`details.defs::details-content` in print CSS). The home glossary stays open.
-- Privacy: Tim's sentence replaces "The site itself collects nothing." and the Cloudflare sentence; the ads line stays.
+- Privacy: the owner's sentence replaces "The site itself collects nothing." and the Cloudflare sentence; the ads line stays.
 - Application Returned: the $100 SAR fee claim (ohsar-fee) is removed from the page and manifest; the non-refundable line is followed by "Confirm current fees with your registrar."
 
 ### t130 (Nov 10, 2026) — usability batch
-- Home: Tim's intro sentence under the heading, three "Start here" cards (worksheet, widow checker, roadmap; stacked on phones, three across from 760px) with navy buttons, and a "See how the tools work" line. The "Ready to get started?" box is gone; the longer paragraphs follow unchanged. Guide titles in the home list are bolder/larger; more space between major sections.
+- Home: the owner's intro sentence under the heading, three "Start here" cards (worksheet, widow checker, roadmap; stacked on phones, three across from 760px) with navy buttons, and a "See how the tools work" line. The "Ready to get started?" box is gone; the longer paragraphs follow unchanged. Guide titles in the home list are bolder/larger; more space between major sections.
 - Worksheet: "Start with just the patriot and me" (default; creates the Patriot section and Generation 1 only) and "See a filled-in example" (asks "Loading the example replaces your current entries. Continue?" when entries exist). The form is grouped into "Your patriot" and "Generations"; only the newest generation is open, older ones collapse under a heading with their name. The rarely used "disagrees with another record" box sits under "More details". Saved data format unchanged.
 - Print: both reports hide menu, footer and buttons (e2e t130 #4); page counts unchanged (example 2/3, persona B 2/3).
 - Pension-file guide: one real page from M804 (W. 14,734, Jacob Daniels, N.H., NAID 54368689, image 4156793_00373.jpg), downloaded from catalog.archives.gov, cropped and compressed to 119 KB, with alt text, caption and 3 numbered labels (`::archive-figure`, `src/figures/m804-daniels.json`).
@@ -354,5 +354,5 @@ Docs: https://developers.cloudflare.com/pages/how-to/web-analytics/
 ### t128u (Nov 10, 2026)
 - Per-claim match records (`manifest/claim-last-matched.json`, `scripts/lib/claim-match.mjs`): every live quote match records the claim's URL, exact quote, time and the pages using it. When a source is on the 30-day fallback, a claim with no earlier match against that page (new claim, changed quote or moved source) is HELD and the gate fails; a matched claim used on a new page or tool since its match is a `NEW USE` warning. The three DAR pages unreachable since Nov 5 were seeded from the committed Nov 5 report (5cf3fab `manifest-check-report.json`, 10:34:49 AM CST: FAQs 13/13, Step-by-step 28/28, search_revwar 4/4 quotes found, 0 missing). Tests in `scripts/test-source-pass.mjs`.
 - The t127 rewordings that newly used `dar-usually-acceptable` / `dar-lineage-sources` are held back (South Carolina-attributed NSCDA wording restored) until those DAR pages are reachable again.
-- FAQ "Do I have to hire a genealogist?": Tim's sentence "SAR's national site says your sponsor is often the local chapter registrar." sourced to sar.org/how-to-apply (national).
+- FAQ "Do I have to hire a genealogist?": the owner's sentence "SAR's national site says your sponsor is often the local chapter registrar." sourced to sar.org/how-to-apply (national).
 - Application Returned: supplemental signatures now from SAR's national application checklist; DAR record copies stay attributed to the Ohio presentation.

@@ -89,7 +89,7 @@ export const NEEDS = Object.freeze({
 //   inconsistent = "Ruled out": something typed already breaks a rule (ruledBy "dates" or "service").
 //   possible / partial = "Still possible": nothing typed breaks a rule, but at least one rule is still open (needs lists what would settle it).
 //   not_evaluated = "Can't check here": the source doesn't give the law's terms.
-// A law is never "Fits" while any of its rules is open (Tim's rule: no false confidence from dates alone).
+// A law is never "Fits" while any of its rules is open (the owner's rule: no false confidence from dates alone).
 const PASS_KINDS = ["continental", "militia"]; // the 1832 law's categories, as the National Archives guide names them
 // Six months: typed months, or typed days that settle it either way (6 calendar months are 181 to 184 days).
 const sixMonths = (w) => w.serviceMonths != null ? w.serviceMonths >= 6 : w.serviceDays != null ? (w.serviceDays >= 184 ? true : w.serviceDays < 181 ? false : null) : null;
@@ -271,7 +271,7 @@ export function checkWidowActs(input) {
 }
 // The short label shown in the Result column.
 export function verdictFor(r, needs = []) {
-  // Never a plain "Fits": every law has terms in its own text this tool can't test (Tim's rule; audit 4).
+  // Never a plain "Fits": every law has terms in its own text this tool can't test (the owner's rule; audit 4).
   if (r.status === "consistent") return "Fits the rules checked here; other terms not checked";
   if (r.status === "inconsistent") return r.ruledBy === "dates" ? "Ruled out by the dates" : "Ruled out by the service you typed";
   if (r.status === "not_evaluated") return "Can't check here";

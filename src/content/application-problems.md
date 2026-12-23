@@ -1,10 +1,10 @@
 ---
-title: "Application Returned? Fixing Common DAR and SAR Proof Problems (Including Supplementals)"
+title: "Application Returned? Fixing DAR and SAR Proof Problems"
 slug: guides/application-problems
 description: "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules."
 cornerstone: 10
 ---
-# Application Returned? Fixing Common DAR and SAR Proof Problems (Including Supplementals)
+# Application Returned? Fixing DAR and SAR Proof Problems
 
 ::in-short
 This guide helps you: find why a DAR or SAR application was questioned, and how to fix it.

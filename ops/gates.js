@@ -1,5 +1,5 @@
 // Mixed-gate outcome resolver for the 90-day pilot (punch-list item 3).
-// Inputs are Search Console / Cloudflare Web Analytics numbers for the 12 core URLs (10 guides + 2 tools).
+// Inputs are Search Console / Cloudflare Web Analytics numbers for the 13 core URLs (11 guides + 2 tools).
 // Rules are evaluated top to bottom; the FIRST matching rule decides. The final row of each table is a catch-all,
 // so every possible combination of metrics resolves to exactly one outcome. Thresholds are pilot design choices.
 //
@@ -29,15 +29,15 @@ const proxyBand = (m) => (m.toolViews28 < 50 ? "na" : m.proxyPct >= 5 ? "ok" : m
 export const RULES = {
   30: [
     ["D30-1", "Manual action present", (m) => m.manualAction, "STOP"],
-    ["D30-2", "Fewer than 3 of 12 indexed and fewer than 5 clicks", (m) => m.indexed < 3 && m.clicks28 < 5, "FAIL"],
-    ["D30-3", "≤ 5 of 12 indexed but not D30-2 (includes high clicks + low indexation)", (m) => m.indexed <= 5, "PARTIAL_TECH"],
+    ["D30-2", "Fewer than 3 of 13 indexed and fewer than 5 clicks", (m) => m.indexed < 3 && m.clicks28 < 5, "FAIL"],
+    ["D30-3", "≤ 5 of 13 indexed but not D30-2 (includes high clicks + low indexation)", (m) => m.indexed <= 5, "PARTIAL_TECH"],
     ["D30-4", "≥ 6 indexed but fewer than 3 URLs with ≥ 1 impression", (m) => m.urlsWithImpr < 3, "PARTIAL_CONTENT"],
     ["D30-5", "≥ 6 indexed and ≥ 3 URLs with impressions", () => true, "PASS"],
   ],
   60: [
     ["D60-1", "Manual action present", (m) => m.manualAction, "STOP"],
     ["D60-2", "< 150 impressions, or impressions falling 3 straight weeks (regardless of clicks/indexation)", (m) => m.impressions28 < 150 || m.imprDeclining3w, "FAIL"],
-    ["D60-3", "< 10 of 12 indexed while impressions ≥ 150 (high clicks + low indexation lands here)", (m) => m.indexed < 10, "PARTIAL_TECH"],
+    ["D60-3", "< 10 of 13 indexed while impressions ≥ 150 (high clicks + low indexation lands here)", (m) => m.indexed < 10, "PARTIAL_TECH"],
     ["D60-4", "150–299 impressions (indexation OK)", (m) => m.impressions28 < 300, "PARTIAL_CONTENT"],
     ["D60-5", "≥ 300 impressions but < 5 clicks (high impressions + low clicks)", (m) => m.clicks28 < 5, "PARTIAL_CTR"],
     ["D60-6", "Search metrics pass but proxy < 5% (with ≥ 50 tool-page views)", (m) => ["mid", "low"].includes(proxyBand(m)), "PARTIAL_UTILITY"],
@@ -45,17 +45,17 @@ export const RULES = {
   ],
   90: [
     ["D90-1", "Manual action present", (m) => m.manualAction, "STOP"],
-    ["D90-R1", "Utility re-test PASS: 12/12 indexed, ≥ 1,000 impressions, ≥ 30 clicks (28-day) AND proxy ≥ 5% on ≥ 25 tool-page views in the 14-day re-test window", (m) => m.utilityRetest && m.indexed >= 12 && m.impressions28 >= 1000 && m.clicks28 >= 30 && m.retestToolViews14 >= 25 && m.retestProxyPct14 >= 5, "PASS_ADSENSE"],
+    ["D90-R1", "Utility re-test PASS: 13/13 indexed, ≥ 1,000 impressions, ≥ 30 clicks (28-day) AND proxy ≥ 5% on ≥ 25 tool-page views in the 14-day re-test window", (m) => m.utilityRetest && m.indexed >= 13 && m.impressions28 >= 1000 && m.clicks28 >= 30 && m.retestToolViews14 >= 25 && m.retestProxyPct14 >= 5, "PASS_ADSENSE"],
     ["D90-R2", "Utility re-test FAIL: any D90-R1 condition not met (including < 25 tool-page views in the window); no second refresh", (m) => m.utilityRetest, "FAIL"],
     ["D90-2", "< 500 impressions, or < 10 clicks with < 1,000 impressions", (m) => m.impressions28 < 500 || (m.clicks28 < 10 && m.impressions28 < 1000), "FAIL"],
-    ["D90-3", "This is a re-test after a Day-90 PARTIAL and PASS is still not met", (m) => m.priorPartial && !(m.indexed >= 12 && m.impressions28 >= 1000 && m.clicks28 >= 30 && ["ok", "na"].includes(proxyBand(m))), "FAIL"],
-    ["D90-4", "< 10 of 12 indexed (traffic floors met)", (m) => m.indexed < 10, "PARTIAL_TECH"],
+    ["D90-3", "This is a re-test after a Day-90 PARTIAL and PASS is still not met", (m) => m.priorPartial && !(m.indexed >= 13 && m.impressions28 >= 1000 && m.clicks28 >= 30 && ["ok", "na"].includes(proxyBand(m))), "FAIL"],
+    ["D90-4", "< 10 of 13 indexed (traffic floors met)", (m) => m.indexed < 10, "PARTIAL_TECH"],
     ["D90-5", "≥ 1,000 impressions but < 30 clicks (high impressions + low clicks)", (m) => m.impressions28 >= 1000 && m.clicks28 < 30, "PARTIAL_CTR"],
     ["D90-6", "500–999 impressions (any clicks ≥ 10)", (m) => m.impressions28 < 1000, "PARTIAL_EXTEND"],
-    ["D90-7", "Traffic passes but 10–11 of 12 indexed", (m) => m.indexed < 12, "PARTIAL_TECH"],
+    ["D90-7", "Traffic passes but 10–12 of 13 indexed", (m) => m.indexed < 13, "PARTIAL_TECH"],
     ["D90-8", "Traffic and indexation pass but proxy 2–4.9%", (m) => proxyBand(m) === "mid", "PARTIAL_EXTEND"],
-    ["D90-9", "Search traffic passes (≥ 1,000 impressions, ≥ 30 clicks) and 12/12 indexed, but Report-Page Engagement Proxy < 2% on ≥ 50 tool-page views", (m) => proxyBand(m) === "low", "PARTIAL_UTILITY_D90"],
-    ["D90-10", "12/12 indexed, ≥ 1,000 impressions, ≥ 30 clicks, proxy ≥ 5% or insufficient data", () => true, "PASS_ADSENSE"],
+    ["D90-9", "Search traffic passes (≥ 1,000 impressions, ≥ 30 clicks) and 13/13 indexed, but Report-Page Engagement Proxy < 2% on ≥ 50 tool-page views", (m) => proxyBand(m) === "low", "PARTIAL_UTILITY_D90"],
+    ["D90-10", "13/13 indexed, ≥ 1,000 impressions, ≥ 30 clicks, proxy ≥ 5% or insufficient data", () => true, "PASS_ADSENSE"],
   ],
 };
 

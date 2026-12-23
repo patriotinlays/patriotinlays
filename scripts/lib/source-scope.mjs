@@ -1,4 +1,4 @@
-// t127u standing rule (Tim, Nov 9, 2026): every source carries a scope tag (national / state / chapter-local /
+// t127u standing rule (the owner, Nov 9, 2026): every source carries a scope tag (national / state / chapter-local /
 // third-party; set in manifest/src/sources.py, copied to each claim as source_scope). Two rules use it:
 //  1. Wording that states a society-wide rule ("DAR says", "SAR:", "NSCDA lists", "As of ..., SAR says") must be backed
 //     by at least one cited claim from that society's NATIONAL source. A claim whose only sources are state,

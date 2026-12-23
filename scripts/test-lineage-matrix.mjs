@@ -171,10 +171,10 @@ t("audit 4: the 'Don't know your patriot's name yet?' checklist has 4 plain to-d
   const claimText = new Map(manifest.claims.map((c) => [c.claim_id, c.claim_text]));
   const ct = vitalNote("CT", "birth"), ga = vitalNote("GA", "death"), gaM = vitalNote("GA", "marriage"), ma = vitalNote("MA", "marriage");
   t("t124u/t125u: CT, GA and MA have birth, death and marriage notes (13 states with vital guidance)", ["CT", "GA", "MA"].every((st) => ["birth", "death", "marriage"].every((f) => STATE_VITAL[st]?.[f]?.length)) && Object.keys(STATE_VITAL).length === 13);
-  t("t124u: each new note is exactly Tim's site text, and every sentence is a verified claim's own text", ct.text === `${claimText.get("ct-vital-town-clerk")} ${claimText.get("ct-vital-barbour")}` && ga.text === claimText.get("ga-vital-1919")
+  t("t124u: each new note is exactly the owner's site text, and every sentence is a verified claim's own text", ct.text === `${claimText.get("ct-vital-town-clerk")} ${claimText.get("ct-vital-barbour")}` && ga.text === claimText.get("ga-vital-1919")
     && gaM.text === `${claimText.get("ga-vital-marriage-1805")} ${claimText.get("ga-vital-bride-county")}` && ma.text === claimText.get("ma-vital-1841-1920")
     && [ct, ga, gaM, ma].every((n) => !n.noSource && n.claims.every((c) => verified.has(c)) && n.links.every((l) => manifestUrls.has(l.url))));
-  t("t125u: Massachusetts uses only Tim's Mass.gov sentence (no 'no verified source yet' note); the failed t124u MA sentences stay out", !ma.noSource && ["birth", "death", "marriage"].every((f) => !vitalNote("MA", f).noSource) && !/city or town where the event happened|Vital Records to 1850|statewide birth, marriage and death records start in 1841/.test(JSON.stringify(STATE_VITAL)));
+  t("t125u: Massachusetts uses only the owner's Mass.gov sentence (no 'no verified source yet' note); the failed t124u MA sentences stay out", !ma.noSource && ["birth", "death", "marriage"].every((f) => !vitalNote("MA", f).noSource) && !/city or town where the event happened|Vital Records to 1850|statewide birth, marriage and death records start in 1841/.test(JSON.stringify(STATE_VITAL)));
   const page = readFileSync(new URL("../src/content/lineage-matrix.md", import.meta.url), "utf8");
   const names = (o) => Object.keys(o).map((c) => STATES.find(([k]) => k === c)[1]).sort();
   const m = /verified birth, death or marriage sources for (\d+) states: ([^.]+)\. It has Revolutionary War service sources for (\d+) states: ([^.]+)\./.exec(page);
@@ -186,13 +186,13 @@ t("audit 4: the 'Don't know your patriot's name yet?' checklist has 4 plain to-d
   const strings = (src) => [...src.replace(/^\s*\/\/.*$/gm, "").matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((x) => x[1]);
   const bad = [...strings(ui), ...strings(pat)].filter((x) => /\b(he|his|him|he's|he'll|soldier's)\b/i.test(x) && !/names his son|husband|veteran|militiaman/.test(x));
   t("t124u: no 'he/his/him' or 'soldier's' left in the patriot step's own text (made-up example, husbands and veterans excepted)", bad.length === 0); }
-// ---- t174 #1: states outside the 13 original states (37 states plus DC): Tim's one sentence, two plain links ----
+// ---- t174 #1: states outside the 13 original states (37 states plus DC): the owner's one sentence, two plain links ----
 { const P = await import("../src/tools/places.js"); const B = await import("../src/tools/tool-b.js");
   const SENT = (s) => `For birth, death and marriage records in ${s}, start with the CDC's Where to Write for Vital Records page and the FamilySearch Research Wiki page for that state.`;
   const CDC = "https://www.cdc.gov/nchs/w2w/index.htm", FSI = "https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State";
   const outside = P.STATES.filter(([c]) => !P.ORIGINAL_13.includes(c));
   t("t174 #1: 'outside the 13' is every STATES entry except CT DE GA MD MA NH NJ NY NC PA RI SC VA: 37 states plus DC (38)", P.ORIGINAL_13.length === 13 && outside.length === 38 && outside.some(([c]) => c === "DC") && outside.every(([c]) => P.isOutside13(c)) && P.ORIGINAL_13.every((c) => !P.isOutside13(c) && P.STATES.some(([x]) => x === c)));
-  t("t174 #1: for every state outside the 13, each record type shows exactly Tim's sentence (no claims) with the CDC and FamilySearch links",
+  t("t174 #1: for every state outside the 13, each record type shows exactly the owner's sentence (no claims) with the CDC and FamilySearch links",
     outside.every(([c, n]) => ["birth", "death", "marriage"].every((f) => { const v = P.vitalNote(c, f); return v.text === SENT(n) && v.claims.length === 0 && v.links.length === 2 && v.links[0].url === CDC && v.links[1].url === FSI; })));
   t("t174 #1: no FamilySearch state URL is guessed: FS_STATE_PAGES is empty, so every state uses the index page", Object.keys(P.FS_STATE_PAGES).length === 0 && outside.every(([c]) => P.familySearchLink(c).url === FSI));
   t("t174 #1: plain link labels only", P.PLAIN_LINKS.cdcW2w.label === "CDC: Where to Write for Vital Records" && P.PLAIN_LINKS.fsIndex.label === "FamilySearch Research Wiki: United States Online Genealogy Records by State");
@@ -207,7 +207,7 @@ t("audit 4: the 'Don't know your patriot's name yet?' checklist has 4 plain to-d
   t("t174 #2: old saved data treated as not living still asks for missing deaths", (() => { const g = gaps(B.normalizeLiving(old)); return g.some((x) => x.gen === 1 && x.fact === "death") && g.some((x) => x.gen === 2 && x.fact === "death"); })());
   t("t174 #2: a person marked living never gets a missing-death gap, in any generation (1-3 and 4+)", (() => { const rows = [1, 2, 3, 4, 5].map((gen) => ({ gen, living: true, cells: [] })); const g = gaps(rows); return !g.some((x) => x.fact === "death") && !g.some((x) => x.anyOf) && [1, 2, 3, 4, 5].every((n) => g.some((x) => x.gen === n && x.fact === "birth")); })());
   t("t174 #2: not-living generation 4+ still asks for 'birth or death'", B.rowRequirements(4, { living: false }).anyOf?.join() === "birth,death" && B.rowRequirements(4, { living: true }).need.join() === "birth" && B.rowRequirements(2, { living: true }).need.join() === "birth");
-  t("t174 #2: Tim's exact wording: checkbox 'Still living', report line 'Living: death details not needed.'", B.LIVING_LABEL === "Still living" && B.LIVING_REPORT === "Living: death details not needed." && /` \$\{LIVING_LABEL\}`/.test(readFileSync(new URL("../src/tools/tool-b-ui.js", import.meta.url), "utf8")));
+  t("t174 #2: the owner's exact wording: checkbox 'Still living', report line 'Living: death details not needed.'", B.LIVING_LABEL === "Still living" && B.LIVING_REPORT === "Living: death details not needed." && /` \$\{LIVING_LABEL\}`/.test(readFileSync(new URL("../src/tools/tool-b-ui.js", import.meta.url), "utf8")));
   t("t174 #2: no DAR Step by Step quote was attached (the pages were unreachable this run)", !/leave these fields blank/i.test(readFileSync(new URL("../src/tools/tool-b-ui.js", import.meta.url), "utf8") + readFileSync(new URL("../src/tools/tool-b.js", import.meta.url), "utf8") + readFileSync(new URL("../manifest/src/claims.py", import.meta.url), "utf8")));
 }
 // ---- t178: DAR/SAR line under the gap rules; SAR end date next to the patriot's date check ----
@@ -215,10 +215,10 @@ t("audit 4: the 'Don't know your patriot's name yet?' checklist has 4 plain to-d
   const md = readFileSync(new URL("../src/content/lineage-matrix.md", import.meta.url), "utf8"); const ui = readFileSync(new URL("../src/tools/tool-b-ui.js", import.meta.url), "utf8");
   const LINE = "These checks follow DAR's application instructions. SAR's standards differ; ask your SAR registrar.";
   const gapSec = md.slice(md.indexOf("## The gap rules"), md.indexOf("Related guides:", md.indexOf("## The gap rules")));
-  t("t178 #a: Tim's DAR/SAR line appears exactly once on the page, in 'The gap rules' right after the three generation rules", md.split(LINE).length === 2 && gapSec.trim().endsWith(LINE) && /\[\[claim:dar-each-relationship\]\]\n/.test(gapSec));
+  t("t178 #a: the owner's DAR/SAR line appears exactly once on the page, in 'The gap rules' right after the three generation rules", md.split(LINE).length === 2 && gapSec.trim().endsWith(LINE) && /\[\[claim:dar-each-relationship\]\]\n/.test(gapSec));
   t("t178 #a: the line carries no claim marker (no new use of a DAR claim whose page is on fallback)", !new RegExp(LINE.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*\\[\\[claim").test(md));
   const byId = new Map(manifest.claims.map((c) => [c.claim_id, c]));
-  t("t178 #b: SAR end-date note is Tim's exact wording, cites GCP §2.0000 (sar-gcp-window: '25 November 1783') and DAR's window (dar-window-core: '26 November 1783'), both verified",
+  t("t178 #b: SAR end-date note is the owner's exact wording, cites GCP §2.0000 (sar-gcp-window: '25 November 1783') and DAR's window (dar-window-core: '26 November 1783'), both verified",
     B.SAR_END_NOTE.text === "SAR's end date is 25 November 1783 (DAR's is 26 November)." && B.SAR_END_NOTE.claims.join() === "sar-gcp-window,dar-window-core"
     && byId.get("sar-gcp-window")?.quote_excerpt.includes("25 November 1783") && byId.get("dar-window-core")?.quote_excerpt.includes("26 November 1783") && B.SAR_END_NOTE.claims.every((c) => verified.has(c)));
   t("t178 #b: the note is rendered in the patriot's date-check result, right after 'Period checked'", /Period checked: \$\{d\.rule \|\| ""\}` \}\),\n\s*el\("p", \{ class: "small", "data-sar-end": "", text: SAR_END_NOTE\.text \}\)/.test(ui));
