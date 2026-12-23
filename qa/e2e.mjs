@@ -426,7 +426,7 @@ const homeOrder = await page.evaluate(() => [...document.querySelectorAll("main 
   globalThis.__home = hm;
   check("Home (Nov 5 lock; t130 moved the paragraphs below the start cards, unchanged): subtitle names DAR and SAR; mission in flowing paragraphs (no lists) after the cards; purpose line, both tool names, one-sentence privacy", /DAR/.test(hm.sub) && /SAR/.test(hm.sub) && hm.lists === 0 && hm.ps >= 6 && hm.afterCards && homeOrder.filter(Boolean)[0] === "guides"
     && /organize the records that connect you to a Revolutionary War patriot/.test(hm.text) && /Widow Pension Law Checker/.test(hm.text) && /Lineage Evidence Matrix/.test(hm.text) && /what you type into the tools stays in your own browser\./.test(hm.text), JSON.stringify({ ...hm, text: hm.text.slice(0, 80) }));
-  check("Home (Nov 5 lock, SAR line updated by t125u): the exact AI line, the exact SAR line (sourced), no unsourced 'most people get stuck' / 'give up' / guarantee lines", hm.ai === "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted official or institutional source, and software checks that the quote is still there."
+  check("Home (Nov 5 lock, SAR line updated by t125u): the exact AI line, the exact SAR line (sourced), no unsourced 'most people get stuck' / 'give up' / guarantee lines", hm.ai === "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there."
     && /SAR's local sponsor can guide you through the application\./.test(hm.text) && !/most people get stuck|give up|so that doesn't happen to you|make sure you walk/i.test(hm.text) && !/No person reviews/i.test(await page.textContent("main")), hm.ai); }
 const firstLinks = await page.$$eval("main a", (as) => as.map((a) => a.getAttribute("href")).filter((h) => !h.startsWith("#src-")).slice(0, 3));
 check("Home: the first links (after source notes) are the worksheet, the widow checker and the Roadmap guide", firstLinks[0] === "/tools/lineage-matrix/" && firstLinks[1] === "/tools/widow-pension-checker/" && firstLinks[2] === "/guides/lineage-proof-roadmap/", firstLinks.join(" "));
@@ -719,9 +719,9 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
       JSON.stringify({ n: r.tool.n, ok: r.tool.ok }));
   }
   const H = (p) => readFileSync(join(DIST, p, "index.html"), "utf8"); const text = (p) => H(p).replace(/<script[\s\S]*?<\/script>/g, "").replace(/<[^>]+>/g, "").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"');
-  const AI = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted official or institutional source, and software checks that the quote is still there. The owner supervises the project, decides what goes on the site and reads the pages; the source check is what holds every fact to its quote.";
+  const AI = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there. The owner supervises the project, decides what goes on the site and reads the pages; the source check is what holds every fact to its quote.";
   check("t124u #2: a separate AI disclosure page carries the AI text unchanged; About no longer has it; guide top lines and the Sources page point to the AI disclosure", /<h1>AI Disclosure<\/h1>/.test(H("ai-disclosure")) && text("ai-disclosure").includes(AI) && !/How AI is used/i.test(H("about")) && !text("about").includes("The owner supervises the project")
-    && /Sources last checked [^<]*· Written with AI; every fact is tied to a quoted official or institutional source \(<a href="\/ai-disclosure\/">how this works<\/a>\)/.test(H("guides/census-bridge")) && /See the <a href="\/ai-disclosure\/">AI disclosure<\/a>/.test(H("sources")) && !/About &amp; AI disclosure/.test(H("")));
+    && /Sources last checked [^<]*· Written with AI; every fact is tied to a quoted, published source \(<a href="\/ai-disclosure\/">how this works<\/a>\)/.test(H("guides/census-bridge")) && /See the <a href="\/ai-disclosure\/">AI disclosure<\/a>/.test(H("sources")) && !/About &amp; AI disclosure/.test(H("")));
   // ---- t125u ----
   check("t125u #2: 'often the chapter registrar' is gone from the home SAR line and the glossary (and every built page)", text("").includes("SAR's local sponsor can guide you through the application.") && !rd0(DIST, { recursive: true }).filter((f) => f.endsWith(".html")).some((f) => /often the chapter registrar/i.test(readFileSync(join(DIST, f), "utf8")))
     && /At SAR, your local contact guides you through the application and can review what you've gathered, and the chapter registrar receives the finished application to begin processing\./.test(text("")));
@@ -732,7 +732,7 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
     && !/pi\.tool/.test(priv) && priv.includes("Your entries are saved only in this browser, and that storage isn't encrypted. On a shared or public computer, use the delete button when you're done.") && !/network-error report|Cloudflare's servers deliver/.test(priv));
   const faq = text("faq");
   check("t124u #5/#6/#7: the FAQ's genealogist answer, trust answer and intro use the owner's wording", faq.includes("That help comes with joining. Our guides can help you prepare: what records to gather and what questions to ask.") && !/often the chapter registrar/.test(faq.slice(faq.indexOf("Do I Have To Hire"), faq.indexOf("What Does This Site Cost")))
-    && faq.includes("Every factual statement is tied to a quoted passage from an official or institutional source. Each time the site is updated, and on a regular schedule, software checks that every quote still appears on its source page. Any statement that can't be matched is removed. Each page lists its sources at the bottom with the date each was last checked, and the Sources & Methodology page explains the method. The site is written with AI assistance and reviewed by its owner.")
+    && faq.includes("Every factual statement is tied to a quoted passage from a published source. Each time the site is updated, and on a regular schedule, software checks that every quote still appears on its source page. Any statement that can't be matched is removed. Each page lists its sources at the bottom with the date each was last checked, and the Sources & Methodology page explains the method. The site is written with AI assistance and reviewed by its owner.")
     && faq.includes("If your question isn't here, a DAR or SAR chapter registrar is the best person to ask. To report a mistake on this site, use the Contact page."));
   const corr = "Each correction is checked against the cited source before the page is updated. Every suggestion is read, though not every one can be added.";
   check("t124u #8: About and Contact both have 'Corrections and suggestions' with the same wording", /<h2 id="corrections-and-suggestions">Corrections And Suggestions<\/h2>/.test(H("about")) && /<h2 id="corrections-and-suggestions">Corrections And Suggestions<\/h2>/.test(H("contact"))
@@ -1112,7 +1112,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   check("t150: the home page has one 'Why This Site Exists' expand (native details, no 'open' attribute) holding the four longer paragraphs; purpose paragraph, 'It's free' line and AI line stay outside it",
     det.length === 1 && /^<details class="home-more" data-home-more><summary>Why This Site Exists<\/summary>/.test(det[0]) && (det[0].match(/<p>/g) || []).length === 4
     && /<p>Somewhere in your family/.test(det[0]) && /That can be harder than it sounds/.test(det[0]) && /explains the process in everyday language/.test(det[0]) && /What this site does is explain/.test(det[0])
-    && !/This site helps you organize/.test(det[0]) && /<p>This site helps you organize/.test(mission.slice(0, mission.indexOf("<details"))) && /It(?:'|&#39;)s free, there(?:'|&#39;)s nothing to sign up for/.test(mission.slice(mission.indexOf("</details>"))) && /data-ai-line>Written with AI assistance and reviewed by the site(?:'|&#39;)s owner\. Each fact is tied to a quoted official or institutional source, and software checks that the quote is still there\./.test(mission.slice(mission.indexOf("</details>"))));
+    && !/This site helps you organize/.test(det[0]) && /<p>This site helps you organize/.test(mission.slice(0, mission.indexOf("<details"))) && /It(?:'|&#39;)s free, there(?:'|&#39;)s nothing to sign up for/.test(mission.slice(mission.indexOf("</details>"))) && /data-ai-line>Written with AI assistance and reviewed by the site(?:'|&#39;)s owner\. Each fact is tied to a quoted, published source, and software checks that the quote is still there\./.test(mission.slice(mission.indexOf("</details>"))));
   // Adjacent markers from the same source render as one citation, so the expected count collapses those runs.
   const srcOf = new Map(JSON.parse(readFileSync(join(ROOT, "manifest/claims.json"), "utf8")).claims.map((c) => [c.claim_id, c.source_url]));
   const want10 = [...md10.matchAll(/(?:\[\[claim:[a-z0-9-]+\]\]\s*)+/g)].reduce((n, m) => n + [...m[0].matchAll(/\[\[claim:([a-z0-9-]+)\]\]/g)].map((x) => srcOf.get(x[1])).filter((u, i, a) => i === 0 || u !== a[i - 1]).length, 0);
@@ -1489,10 +1489,10 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     check(`t130 #3 (${w}px): home guide titles are bolder and larger than their descriptions; more space between sections`, +h.guideTitle[0] >= 700 && +h.guideTitle[0] > +h.guideDesc[0] && h.guideTitle[1] > h.guideDesc[1] && h.gap >= 40, JSON.stringify({ t: h.guideTitle, d: h.guideDesc, gap: h.gap }));
     check(`t130 #3 (${w}px): the top menu is fully visible (wraps, never hidden) in white on navy`, h.navVisible && h.navColor === "rgb(255, 255, 255)" && h.headerBg === "rgb(19, 41, 75)", JSON.stringify({ nav: h.navVisible, c: h.navColor, bg: h.headerBg }));
     await pg.screenshot({ path: join(SHOTS, `t130-home-${w}.png`) }); await cx.close(); }
-  const aiLine = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted official or institutional source, and software checks that the quote is still there.";
+  const aiLine = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.";
   check("t130: the home AI line and the locked SAR line are unchanged, word for word", hH.replace(/&#39;|&apos;/g, "'").includes(aiLine) && hH.replace(/&#39;|&apos;/g, "'").includes("SAR's local sponsor can guide you through the application.")); }
 
-// ---- t163: SAR birth-certificate wording; Sources last-retrieved from live check; "quoted official or institutional source"; every-word Title Case (390px and 1280px) ----
+// ---- t163: SAR birth-certificate wording; Sources last-retrieved from live check; "quoted, published source"; every-word Title Case (390px and 1280px) ----
 { const REL163 = join(ROOT, "qa/release-logs/t163"); mkdirSync(REL163, { recursive: true });
   const { readdirSync: rd163 } = await import("node:fs");
   const { chicagoLongDate: cld163 } = await import("../scripts/lib/chicago-date.mjs");
@@ -1523,15 +1523,15 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const walk163 = (d) => rd163(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk163(join(d, e.name)) : e.name.endsWith(".html") ? [join(d, e.name)] : []);
   const leftover = [];
   for (const f of walk163(DIST)) {
-    const stripped = readFileSync(f, "utf8").replace(/quoted official or institutional source/g, "");
+    const stripped = readFileSync(f, "utf8").replace(/quoted, published source/g, "");
     if (/quoted official source/.test(stripped)) leftover.push(f.slice(DIST.length));
   }
-  const AI163 = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted official or institutional source, and software checks that the quote is still there.";
+  const AI163 = "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.";
   const home163 = readFileSync(join(DIST, "index.html"), "utf8").replace(/&#39;|&apos;/g, "'");
   const ai163p = readFileSync(join(DIST, "ai-disclosure/index.html"), "utf8").replace(/&#39;|&apos;/g, "'");
-  check("t163 #3: every page says 'quoted official or institutional source'; the locked AI line uses the new wording; the old phrase is gone",
+  check("t163 #3: every page says 'quoted, published source'; the locked AI line uses the new wording; the old phrase is gone",
     leftover.length === 0 && home163.includes(AI163) && ai163p.includes(AI163)
-    && /every fact is tied to a quoted official or institutional source/.test(readFileSync(join(DIST, "guides/census-bridge/index.html"), "utf8")), leftover.join(", "));
+    && /every fact is tied to a quoted, published source/.test(readFileSync(join(DIST, "guides/census-bridge/index.html"), "utf8")), leftover.join(", "));
   const homeCards = ["Build Your To-Do List", "Check A Widow's Pension", "Read The Full Plan"];
   check("t163 #4: every-word Title Case on card titles, the see-how link, glossary summaries, Era-By-Era, and the home tagline; the site name is kept; buttons stay as written",
     homeCards.every((c) => home163.includes(`<h2 class="start-card-h">${c}</h2>`))
