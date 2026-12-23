@@ -4,7 +4,7 @@ slug: guides/patriot-or-loyalist
 description: "Test your ancestor's loyalty evidence from both sides before you apply, using SAR and DAR rules and Loyalist records."
 cornerstone: 9
 ---
-# Patriot or Loyalist? How to Determine Which Side Your Ancestor Took
+# Patriot or Loyalist? Which Side Did Your Ancestor Take?
 
 ::in-short
 This guide helps you: test both sides of the record before you rely on a patriot claim.

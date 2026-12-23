@@ -4,7 +4,7 @@ slug: guides/lineage-proof-roadmap
 description: "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side."
 cornerstone: 1
 ---
-# The Patriot Lineage Proof Roadmap: Proving Every Generation for DAR or SAR
+# The Patriot Lineage Proof Roadmap for DAR and SAR
 
 ::in-short
 This guide helps you: plan the chain of generations from you back to your patriot before you start filling in forms.

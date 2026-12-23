@@ -4,7 +4,7 @@ slug: guides/bounty-land-warrants
 description: "What a Revolutionary War bounty-land warrant was, how federal and state bounty-land files prove service, residence and family, and where they mislead."
 cornerstone: 5
 ---
-# Bounty Land Warrants: What They Prove, and What They Don't
+# Bounty Land Warrants: What They Are and What They Prove
 
 ::in-short
 This guide helps you: sort out what a bounty-land file shows about service and family, and where it misleads.
