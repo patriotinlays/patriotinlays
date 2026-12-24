@@ -1,7 +1,7 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Thu Dec 24 2026 14:24:18 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Thu Dec 24 2026 14:30:22 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
