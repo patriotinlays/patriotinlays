@@ -524,4 +524,7 @@ C = [
 ("apg-2000-members", "APG_ABOUT", "representing more than 2,000 members in forty countries", "APG represents more than 2,000 members.", None),
 ("icapgen-directory", "ICAPGEN_FIND", "Directory of Accredited Genealogist® professionals", "ICAPGen keeps a directory of Accredited Genealogist professionals.", None),
 ("cf-wa-no-cookies", "CF_WA", "Cloudflare Web Analytics does not use any client-side state, such as cookies or localStorage, to collect usage metrics.", "Cloudflare Web Analytics doesn't use cookies to collect usage metrics.", None),
+# ---- Dec 23, 2026: Records By State expansion, Maine and Vermont (quotes matched live that day) ----
+("me-rw-land-service", "ME_RW_LAND", "These records contain registers of the applications, the applications that detail the veteran's military service, and the certificates granted.", "The Maine State Archives' Revolutionary War land grant application records contain registers of the applications, the applications that detail the veteran's military service, and the certificates granted.", None),
+("vt-stevens-rw-rolls", "VT_STEVENS", "The series also includes a number of pay and muster rolls of companies of rangers and volunteers which reveal the diversified makeup of the American forces.", "The Vermont State Archives' guide to the Henry Stevens, Sr. Collection says its Revolutionary War Papers include pay and muster rolls of companies of rangers and volunteers.", None),
 ]

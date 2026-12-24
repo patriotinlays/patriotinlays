@@ -1,10 +1,10 @@
 {
   "live_source_check": "NOT RUN",
   "live_source_check_line": "Live-source check: NOT RUN",
-  "checkedAt": "Wed Dec 02 2026 06:39:38 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 23 2026 22:12:26 GMT-0600 (Central Standard Time)",
   "htmlFiles": 24,
-  "internalLinks": 1476,
-  "externalUnique": 94,
+  "internalLinks": 1533,
+  "externalUnique": 97,
   "external": [
     {
       "url": "https://www.dar.org/discover/become-member/how-join",
@@ -232,6 +232,14 @@
     },
     {
       "url": "https://www.apgen.org/directory",
+      "status": 200,
+      "err": null,
+      "pages": 1,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://www.cyndislist.com/professionals/",
       "status": 200,
       "err": null,
       "pages": 1,
@@ -495,6 +503,118 @@
       "fallback": false
     },
     {
+      "url": "https://libguides.ctstatelibrary.org/hg/militaryrecords/revwar",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://archives.delaware.gov/digital-archives/military-records-revolutionary-war-oaths-of-allegiance/",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://www.georgiaarchives.org/research/bounty_land_grants/",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://digitalarchives.maine.gov/collection/2633/revolutionary-war-land-grant-application-records",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://guide.msa.maryland.gov/pages/viewer.aspx?page=military",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://www.mass.gov/info-details/researching-massachusetts-soldiers-and-sailors",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://www.nhsl.dncr.nh.gov/collections/genealogical-resources/researching-your-nh-family-history",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://nj.gov/state/archives/guides/sdea0003.pdf",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://nysl.nysed.gov/genealogy/precivil",
+      "status": "error",
+      "err": "fetch failed",
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://appx.archives.ncdcr.gov/findingaids/TRPR_Troop_Returns_Collection.html",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://scdah.sc.gov/sites/scdah/files/Documents/Research%20and%20Genealogy/Resources/Military%20Records/rvwr.pdf",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_StevensCollection_Guide_pub.pdf",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
+      "url": "https://lva-virginia.libguides.com/revolutionary-war/home",
+      "status": 200,
+      "err": null,
+      "pages": 2,
+      "via": "fetch",
+      "fallback": false
+    },
+    {
       "url": "https://libguides.nypl.org/military-genealogy/revolutionary-war",
       "status": 200,
       "err": null,
@@ -511,14 +631,6 @@
       "fallback": false
     },
     {
-      "url": "https://lva-virginia.libguides.com/revolutionary-war/home",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
       "url": "https://lva-virginia.libguides.com/bmd",
       "status": 200,
       "err": null,
@@ -527,23 +639,7 @@
       "fallback": false
     },
     {
-      "url": "https://guide.msa.maryland.gov/pages/viewer.aspx?page=military",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
       "url": "https://guide.msa.maryland.gov/pages/viewer.aspx?page=birth",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://appx.archives.ncdcr.gov/findingaids/TRPR_Troop_Returns_Collection.html",
       "status": 200,
       "err": null,
       "pages": 1,
@@ -559,26 +655,10 @@
       "fallback": false
     },
     {
-      "url": "https://nj.gov/state/archives/guides/sdea0003.pdf",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
       "url": "https://www.nj.gov/state/archives/search-genealogical-collections.shtml",
       "status": 200,
       "err": null,
       "pages": 2,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
-      "status": 200,
-      "err": null,
-      "pages": 1,
       "via": "fetch",
       "fallback": false
     },
@@ -599,22 +679,6 @@
       "fallback": false
     },
     {
-      "url": "https://libguides.ctstatelibrary.org/hg/militaryrecords/revwar",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://scdah.sc.gov/sites/scdah/files/Documents/Research%20and%20Genealogy/Resources/Military%20Records/rvwr.pdf",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
       "url": "https://scdah.sc.gov/news/2020-03/sc-birth-certificates-archives",
       "status": 200,
       "err": null,
@@ -624,14 +688,6 @@
     },
     {
       "url": "https://guides.statelibrary.sc.gov/genealogy/vitalrecords",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://www.mass.gov/info-details/researching-massachusetts-soldiers-and-sailors",
       "status": 200,
       "err": null,
       "pages": 1,
@@ -671,31 +727,7 @@
       "fallback": false
     },
     {
-      "url": "https://www.georgiaarchives.org/research/bounty_land_grants/",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://www.nhsl.dncr.nh.gov/collections/genealogical-resources/researching-your-nh-family-history",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
       "url": "https://www.sos.ri.gov/divisions/state-archives/VitalRecords",
-      "status": 200,
-      "err": null,
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://archives.delaware.gov/digital-archives/military-records-revolutionary-war-oaths-of-allegiance/",
       "status": 200,
       "err": null,
       "pages": 1,
@@ -712,19 +744,11 @@
     },
     {
       "url": "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/",
-      "status": 200,
+      "status": 403,
       "err": null,
       "pages": 1,
       "via": "fetch",
-      "fallback": false
-    },
-    {
-      "url": "https://nysl.nysed.gov/genealogy/precivil",
-      "status": "error",
-      "err": "fetch failed",
-      "pages": 1,
-      "via": "fetch",
-      "fallback": false
+      "fallback": true
     },
     {
       "url": "https://nysl.nysed.gov/genealogy/vitrec",
@@ -766,7 +790,7 @@
       "why": "http_403: unreachable and no successful last-pass record"
     },
     {
-      "from": "/sources/index.html",
+      "from": "/guides/records-by-state/index.html",
       "link": "https://nysl.nysed.gov/genealogy/precivil",
       "why": "fetch_error"
     },

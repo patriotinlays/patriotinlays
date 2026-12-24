@@ -1,27 +1,27 @@
 {
-  "builtAt": "Tue Dec 22 2026 19:50:20 GMT-0600 (Central Standard Time)",
+  "builtAt": "Wed Dec 23 2026 22:11:38 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "sources": 16
     },
     {
       "slug": "guides/bounty-land-warrants",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://www.sar.org/step-1/",
       "sources": 13
     },
     {
       "slug": "guides/census-bridge",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "sources": 19
     },
     {
       "slug": "guides/hire-a-pro",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://www.sar.org/step-1/",
       "sources": 20
     },
@@ -33,19 +33,19 @@
     },
     {
       "slug": "guides/patriot-or-loyalist",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
       "sources": 14
     },
     {
       "slug": "guides/patriotic-service",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
       "sources": 16
     },
     {
       "slug": "guides/read-pension-file",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://www.sar.org/step-1/",
       "sources": 18
     },
@@ -53,17 +53,17 @@
       "slug": "guides/records-by-state",
       "date": "2026-11-05",
       "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
-      "sources": 19
+      "sources": 33
     },
     {
       "slug": "guides/same-name",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
       "sources": 15
     },
     {
       "slug": "guides/substitute-evidence",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "source": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
       "sources": 19
     }
@@ -75,8 +75,8 @@
       "description": "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules.",
       "cornerstone": "10",
       "path": "/guides/application-problems/",
-      "words": 1033,
-      "claims": 75,
+      "words": 1030,
+      "claims": 74,
       "sources": 16,
       "tools": [
         "lineage-matrix"
@@ -89,7 +89,7 @@
       "cornerstone": "5",
       "path": "/guides/bounty-land-warrants/",
       "words": 665,
-      "claims": 60,
+      "claims": 59,
       "sources": 13,
       "tools": [
         "lineage-matrix"
@@ -101,8 +101,8 @@
       "description": "Connect an ancestor named in the 1850 census to a Revolutionary-era household listed only by its head, using age brackets, pension clues and supporting records.",
       "cornerstone": "6",
       "path": "/guides/census-bridge/",
-      "words": 887,
-      "claims": 57,
+      "words": 884,
+      "claims": 56,
       "sources": 19,
       "tools": [
         "lineage-matrix"
@@ -115,7 +115,7 @@
       "cornerstone": "11",
       "path": "/guides/hire-a-pro/",
       "words": 843,
-      "claims": 46,
+      "claims": 45,
       "sources": 20,
       "tools": []
     },
@@ -126,7 +126,7 @@
       "tool": "lineage-matrix",
       "path": "/tools/lineage-matrix/",
       "words": 1455,
-      "claims": 69,
+      "claims": 68,
       "sources": 21,
       "tools": [
         "lineage-matrix"
@@ -138,8 +138,8 @@
       "description": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
       "cornerstone": "1",
       "path": "/guides/lineage-proof-roadmap/",
-      "words": 1269,
-      "claims": 92,
+      "words": 1265,
+      "claims": 91,
       "sources": 27,
       "tools": [
         "lineage-matrix"
@@ -151,8 +151,8 @@
       "description": "Test your ancestor's loyalty evidence from both sides before you apply, using SAR and DAR rules and Loyalist records.",
       "cornerstone": "9",
       "path": "/guides/patriot-or-loyalist/",
-      "words": 695,
-      "claims": 46,
+      "words": 693,
+      "claims": 45,
       "sources": 14,
       "tools": [
         "patriot"
@@ -164,8 +164,8 @@
       "description": "How non-military service counts for DAR and SAR, the special date windows, and what evidence to look for.",
       "cornerstone": "7",
       "path": "/guides/patriotic-service/",
-      "words": 947,
-      "claims": 73,
+      "words": 942,
+      "claims": 72,
       "sources": 16,
       "tools": [
         "patriot"
@@ -178,7 +178,7 @@
       "cornerstone": "3",
       "path": "/guides/read-pension-file/",
       "words": 1081,
-      "claims": 79,
+      "claims": 78,
       "sources": 18,
       "tools": [
         "widow"
@@ -190,9 +190,9 @@
       "description": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
       "cornerstone": "4",
       "path": "/guides/records-by-state/",
-      "words": 752,
-      "claims": 69,
-      "sources": 19,
+      "words": 1392,
+      "claims": 94,
+      "sources": 33,
       "tools": [
         "patriot"
       ]
@@ -203,8 +203,8 @@
       "description": "A disambiguation checklist for proving that a Revolutionary War record belongs to your ancestor and not to someone else with the same name.",
       "cornerstone": "8",
       "path": "/guides/same-name/",
-      "words": 766,
-      "claims": 47,
+      "words": 763,
+      "claims": 46,
       "sources": 15,
       "tools": [
         "lineage-matrix"
@@ -216,8 +216,8 @@
       "description": "What to use when a generation has no birth record, era by era, and how lineage societies weigh substitutes.",
       "cornerstone": "2",
       "path": "/guides/substitute-evidence/",
-      "words": 987,
-      "claims": 69,
+      "words": 986,
+      "claims": 68,
       "sources": 19,
       "tools": [
         "lineage-matrix"
@@ -230,7 +230,7 @@
       "tool": "widow",
       "path": "/tools/widow-pension-checker/",
       "words": 1556,
-      "claims": 83,
+      "claims": 82,
       "sources": 18,
       "tools": [
         "widow"

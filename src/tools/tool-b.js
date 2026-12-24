@@ -151,7 +151,7 @@ export const WHERE_SOURCES = Object.freeze({
 export const GUIDES = Object.freeze({
   substitute: { label: "No Birth Certificate? Substitute Evidence", url: "/guides/substitute-evidence/" },
   pension: { label: "How to Read a Revolutionary War Pension File", url: "/guides/read-pension-file/" },
-  census: { label: "From the 1850 Census Back to 1776", url: "/guides/census-bridge/" },
+  census: { label: "1850 Census to 1776", url: "/guides/census-bridge/" },
   sameName: { label: "Same Name, Different Man", url: "/guides/same-name/" },
   byState: { label: "Revolutionary War Records by State", url: "/guides/records-by-state/" },
   roadmap: { label: "The Patriot Lineage Proof Roadmap", url: "/guides/lineage-proof-roadmap/" },
