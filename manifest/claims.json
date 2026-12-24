@@ -393,6 +393,7 @@
       "used_on": [
         "application-problems",
         "faq",
+        "hire-a-pro",
         "lineage-matrix",
         "lineage-proof-roadmap",
         "partial:home",
@@ -1975,15 +1976,15 @@
     {
       "claim_id": "sar-gcp-replace-once",
       "claim_text": "SAR's genealogy policies say an applicant may replace a pended application with another patriot ancestor one time without paying an additional fee.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-11",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "An applicant has the right to replace a pended application with another patriot ancestor one time without the payment of an additional fee.",
-      "page_ref": "Policy 6.3002d, p. 24",
+      "page_ref": "Policy 6.3002d, p. 28",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-11 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -1993,15 +1994,15 @@
     {
       "claim_id": "sar-gcp-replacements-all-once",
       "claim_text": "SAR's genealogy policies say replacements were reduced to once for all applications.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-11",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Reduced replacements for all applications to once",
-      "page_ref": "Policy change log, p. 29",
+      "page_ref": "Policy change log, p. 34",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-11 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -2011,15 +2012,15 @@
     {
       "claim_id": "sar-gcp-pended-two-years",
       "claim_text": "SAR's genealogy policies say pended applications stay on file for two years from the date they were pended, then expire and are no longer considered.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-11",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Pended applications will remain on file for two years from the date the application was pended, at which time they will expire and will no longer be considered.",
-      "page_ref": "Policy 6.3002a, p. 24",
+      "page_ref": "Policy 6.3002a, p. 28",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-11 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -2029,15 +2030,15 @@
     {
       "claim_id": "sar-gcp-window",
       "claim_text": "SAR's Genealogy Committee Policies say acceptable service must have been rendered between 19 April 1775 and 25 November 1783.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Service must have been rendered between 19 April 1775 and 25 November 1783 except as noted below.",
       "page_ref": "§2.0000 / §2.3000",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "lineage-matrix",
         "lineage-proof-roadmap",
@@ -2050,15 +2051,15 @@
     {
       "claim_id": "sar-gcp-34001",
       "claim_text": "SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "1850, 1860 and 1870 Census records that show a family unit without explicitly stating the parent-to- child relationship. Unless there is information tending to argue against this assumption, it should be accepted as proof of lineage.",
       "page_ref": "§3.4001",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "census-bridge",
         "lineage-matrix",
@@ -2072,15 +2073,15 @@
     {
       "claim_id": "sar-gcp-24004",
       "claim_text": "SAR's Genealogy Committee Policies say payment of a tax to a state or a local jurisdiction during the Revolution shall be deemed Patriotic Service.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Payment of a tax to a state or a local jurisdiction during the Revolution shall be deemed Patriotic Service",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2090,15 +2091,15 @@
     {
       "claim_id": "sar-gcp-24004-penalty",
       "claim_text": "SAR's Genealogy Committee Policies exclude a tax payment if the taxpayer was charged a penalty rate or fee for breaking the law, or was on record for having broken a law entailing a penalty such as a higher rate, penalty fee, fine, or seizure of property.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "the taxpayer was not charged a penalty rate or fee imposed for breaking the law and/or the taxpayer was not on record for having broken a law entailing a penalty such as a higher rate, penalty fee, fine, or seizure of property",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2108,15 +2109,15 @@
     {
       "claim_id": "sar-gcp-24004-record",
       "claim_text": "SAR's Genealogy Committee Policies require a record such as a tax assessment roll, payment list, or a receipt.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "A record such as a tax assessment roll, payment list, or a receipt is required.",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2126,15 +2127,15 @@
     {
       "claim_id": "sar-gcp-24004-obligation",
       "claim_text": "SAR's Genealogy Committee Policies say evidence merely that a person had a legal obligation to pay a tax is not sufficient to establish service.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Evidence merely that a person had a legal obligation to pay a tax is not sufficient to establish service.",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2144,15 +2145,15 @@
     {
       "claim_id": "sar-gcp-24004-license",
       "claim_text": "SAR's Genealogy Committee Policies say a payment that was a license or a specific governmental service for personal benefit is not Patriotic Service, even if called a tax.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
-      "quote_excerpt": "Payment of a tax or fee to a state or local jurisdiction shall not be deemed Patriotic Service if the payment was a license or specific governmental service for personal benefit, even if called a tax.",
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Payment of a tax or fee to a state or local jurisdiction shall not be deemed Patriotic Service if the payment was a license or specific governmental service for personal",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2162,15 +2163,15 @@
     {
       "claim_id": "sar-gcp-24004-examples",
       "claim_text": "SAR's Genealogy Committee Policies give as examples marriage licenses, writs, and the inspection or storage of commodities.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "This includes, but is not limited to, marriage licenses, writs, and the inspection or storage of commodities.",
       "page_ref": "§2.4004",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -2180,15 +2181,15 @@
     {
       "claim_id": "sar-gcp-35006-7",
       "claim_text": "SAR's Genealogy Committee Policies do not accept unpublished transcriptions or abstracts of wills or other legal documents posted online.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-11-13",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Unpublished transcriptions or abstracts of wills or other legal documents posted online.",
       "page_ref": "§3.5006(7)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -7651,15 +7652,15 @@
     {
       "claim_id": "sar-gcp-loyalty",
       "claim_text": "SAR: disloyal activity disqualifies service prior to the act of disloyalty.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "In all cases, activity disloyal to the American cause of Independence disqualifies service prior to the act of disloyalty as acceptable for membership in the SAR.",
       "page_ref": "§2.5000",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriot-or-loyalist"
       ],
@@ -7687,15 +7688,15 @@
     {
       "claim_id": "sar-gcp-undoc-trees",
       "claim_text": "SAR's Genealogy Committee Policies list undocumented family trees and GEDCOMs as inadmissible.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Undocumented family trees and Genealogical Data Communications (GEDCOMS).",
       "page_ref": "§3.5006(4)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "faq"
       ],
@@ -7759,15 +7760,15 @@
     {
       "claim_id": "sar-gcp-35003-drc",
       "claim_text": "SAR accepts official record copies of DAR or C.A.R. applications approved after 1 January 1985 as evidence.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Official record copies of applications for membership in the Daughters of the American Revolution (DAR) or the Children of the American Revolution (C.A.R.) approved after 1 January 1985 shall be accepted as evidence of corresponding service, lineage and related facts on SAR applications.",
       "page_ref": "§3.5003(1)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems",
         "substitute-evidence"
@@ -7778,15 +7779,15 @@
     {
       "claim_id": "sar-gcp-45003-pub",
       "claim_text": "SAR admits publications that quote or abstract contemporary or official service records.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Quote or abstract records of the first two types",
       "page_ref": "§4.5003",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -7868,15 +7869,15 @@
     {
       "claim_id": "sar-gcp-35004-sar",
       "claim_text": "SAR accepts official record copies of SAR applications approved after 1 January 2012 as evidence.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "Official record copies of applications for membership in the Sons of the American Revolution approved after 1 January 2012 shall be accepted as evidence of corresponding service, lineage and related facts on SAR applications.",
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Official record copies of applications for membership in the Sons of the American Revolution approved after 1 January 2012 shall be accepted as",
       "page_ref": "§3.5004(1)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "substitute-evidence"
       ],
@@ -7922,15 +7923,15 @@
     {
       "claim_id": "sar-gcp-petitions-any",
       "claim_text": "SAR accepts petitions on any subject, including church and state.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Petitions on any subject can be accepted. This includes, but is not limited to, petitions on military processes, locations of county boundaries, and the relationship between church and state.",
       "page_ref": "§2.3002(3)(e)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -7940,15 +7941,15 @@
     {
       "claim_id": "sar-gcp-petitioners-authority",
       "claim_text": "SAR counts petitioners recognizing the authority of revolutionary governments.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "Petitioners recognizing the authority of revolutionary governments, Continental, provincial/state, or local.",
       "page_ref": "§2.3002(3)(d)",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "patriotic-service"
       ],
@@ -7976,15 +7977,15 @@
     {
       "claim_id": "sar-gcp-32001",
       "claim_text": "SAR applicants must present conflicting evidence and explain its resolution in writing.",
-      "source_url": "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf",
-      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
       "source_type": "official_secondary",
       "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
+      "last_retrieved": "2026-12-24",
       "quote_excerpt": "the applicant must present the conflicting evidence and provide a written explanation of how to resolve the conflict",
       "page_ref": "§3.2001",
       "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems"
       ],
@@ -8696,6 +8697,240 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "bcg-ai-benefits",
+      "claim_text": "BCG recognizes the benefits of AI and encourages responsible use in genealogy.",
+      "source_url": "https://bcgcertification.org/bcg-ai-portfolio",
+      "source_title": "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "BCG recognizes the real benefits of these technologies and encourages their thoughtful, responsible use in genealogical work.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "bcg-ai-scope",
+      "claim_text": "BCG's October 19, 2026 AI guidance covers one situation: the first application for its Certified Genealogist credential.",
+      "source_url": "https://bcgcertification.org/bcg-ai-portfolio",
+      "source_title": "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "It addresses one situation: the initial application for the Certified Genealogist® credential.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "bcg-ai-background",
+      "claim_text": "BCG lets applicants for its credential learn general background from AI, such as how a record group works.",
+      "source_url": "https://bcgcertification.org/bcg-ai-portfolio",
+      "source_title": "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "General background — how a record group works, what repositories exist in a given county — is another matter, and you may learn it from AI as you would from a lecture or a reference book.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "bcg-ai-analysis",
+      "claim_text": "BCG says applicants' analysis must be their own.",
+      "source_url": "https://bcgcertification.org/bcg-ai-portfolio",
+      "source_title": "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "All analysis, review, and critique must be your own",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "bcg-ai-citations",
+      "claim_text": "BCG says applicants should not use AI to generate or check citations.",
+      "source_url": "https://bcgcertification.org/bcg-ai-portfolio",
+      "source_title": "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "AI should not be used to generate citations or check citations for consistency.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "ngs-ai-adopted",
+      "claim_text": "The National Genealogical Society adopted responsible-AI principles in May 2025.",
+      "source_url": "https://www.ngsgenealogy.org/wp-content/uploads/2026/01/Responsible-Use-of-AI.pdf",
+      "source_title": "National Genealogical Society — Guiding Principles for Responsible AI in Genealogy (May 2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Adopted by the National Genealogical Society, May 2025.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "ngs-ai-false",
+      "claim_text": "The principles say AI can generate false or incorrect content, so genealogists check it against other records.",
+      "source_url": "https://www.ngsgenealogy.org/wp-content/uploads/2026/01/Responsible-Use-of-AI.pdf",
+      "source_title": "National Genealogical Society — Guiding Principles for Responsible AI in Genealogy (May 2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "AI can generate false, biased, or incorrect content. Therefore, members of the genealogical community verify the accuracy of the information with other records",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "ngs-ai-disclose",
+      "claim_text": "The principles call for disclosing when AI materially shaped the work.",
+      "source_url": "https://www.ngsgenealogy.org/wp-content/uploads/2026/01/Responsible-Use-of-AI.pdf",
+      "source_title": "National Genealogical Society — Guiding Principles for Responsible AI in Genealogy (May 2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "disclose, as context requires, when AI materially influences the creation or modification of content",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "ngs-ai-privacy",
+      "claim_text": "The principles warn that using AI can expose private information.",
+      "source_url": "https://www.ngsgenealogy.org/wp-content/uploads/2026/01/Responsible-Use-of-AI.pdf",
+      "source_title": "National Genealogical Society — Guiding Principles for Responsible AI in Genealogy (May 2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "AI usage can lead to unintended data exposure, putting private information at risk of being publicly disclosed.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "craig-transcribe",
+      "claim_text": "The Coalition for Responsible AI in Genealogy says AI tools help transcribe old documents.",
+      "source_url": "https://craigen.org/examples/protecting-privacy-when-using-ai/",
+      "source_title": "Coalition for Responsible AI in Genealogy — Protecting Privacy When Using AI",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "From helping us transcribe old documents",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "apg-ai-vote",
+      "claim_text": "APG's board voted in April 2025 to support the Coalition for Responsible AI in Genealogy's principles.",
+      "source_url": "https://www.apgen.org/docs/APG_eNews_June_2025-final.pdf",
+      "source_title": "Association of Professional Genealogists — APG eNews (June 2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The Board voted to support the CRAIG (Coalition for Responsible AI in Genealogy) guidelines",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "apg-code-sources",
+      "claim_text": "APG members agree to use evidence from reliable, fully cited sources.",
+      "source_url": "https://www.apgen.org/code_of_ethics.php",
+      "source_title": "Association of Professional Genealogists — Code of Ethics and Professional Practices (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "using evidence from reliable and fully cited sources, giving proper credit to work that is not my own",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "sar-gcp-35006",
+      "claim_text": "SAR's Genealogy Committee Policies don't accept documents that state conclusions when acceptable sources for them can't be determined.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Documents that state beliefs or conclusions, but for which acceptable sources of the information cannot be determined, cannot be considered as evidence for establishing Revolutionary service, lineage",
+      "page_ref": "§3.5006",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
       ],
       "notes": "",
       "source_scope": "national"

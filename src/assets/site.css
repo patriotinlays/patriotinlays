@@ -250,10 +250,10 @@ blockquote.tool-output p{margin:0}
   --shadow:0 1px 2px rgba(60,44,24,.05),0 2px 8px rgba(60,44,24,.05)}
 body{font-family:var(--serif);line-height:1.7;color:var(--ink);background:var(--bg)}
 h1,h2,h3{font-family:var(--serif);color:var(--navy)}
-/* Text column about 66 characters on large screens, centered (29.5rem measures ~66 characters at 17px in a Palatino-class
-   serif). The tools, tables and figures use the main wrap (44rem as of t152), centered like plates in a booklet. Phones unchanged. */
+/* Text lines up with the cards, tables and tools: everything fills the main wrap (44rem as of t152). Paragraphs and lists are
+   set slightly larger on tablets and computers so the longer lines stay easy to read. Phones unchanged. */
 @media (min-width:600px){
-  main .wrap>:not(section.tool):not(.table-wrap):not(.plan):not(figure.job-aid):not(.start-cards){max-width:29.5rem;margin-left:auto;margin-right:auto}
+  main .wrap>p:not([class]),main .wrap>ul:not([class]),main .wrap>ol:not([class]),main .wrap>.home-guides,main .wrap>.home-intro,main .home-mission p:not(.ai-line),main .wrap>.roadmap-pointer{font-size:18px}
 }
 main p{margin:.9em 0}
 h1{margin:1.4rem 0 .5rem}

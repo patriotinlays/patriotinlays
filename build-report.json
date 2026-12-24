@@ -1,5 +1,5 @@
 {
-  "builtAt": "Thu Dec 24 2026 14:26:20 GMT-0600 (Central Standard Time)",
+  "builtAt": "Thu Dec 24 2026 15:14:45 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
@@ -22,8 +22,8 @@
     {
       "slug": "guides/hire-a-pro",
       "date": "2026-12-24",
-      "source": "https://www.sar.org/step-1/",
-      "sources": 20
+      "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
+      "sources": 27
     },
     {
       "slug": "guides/lineage-proof-roadmap",
@@ -114,9 +114,9 @@
       "description": "When a paid genealogist is worth it for a DAR or SAR application, what research help costs, how to find a qualified pro, and what to bring.",
       "cornerstone": "11",
       "path": "/guides/hire-a-pro/",
-      "words": 843,
-      "claims": 45,
-      "sources": 20,
+      "words": 1373,
+      "claims": 59,
+      "sources": 27,
       "tools": []
     },
     {

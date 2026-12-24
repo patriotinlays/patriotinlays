@@ -75,7 +75,7 @@ SOURCES = {
  # t146: SAR's national Application Preparation Guide (NSSAR Genealogy Committee). APG-1.pdf named in the batch is a 404;
  # sar.org/nssar-genealogy-policies-materials/ links this current edition.
  # t147: SAR's national Genealogy Committee Policies (linked as "Web Link" on sar.org/nssar-genealogy-policies-materials/).
- "SAR_GCP": ("https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf", "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 12 May 2026)", "sar_gcp.pdf"),
+ "SAR_GCP": ("https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf", "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)", "sar_gcp.pdf"),
  "SAR_APG": ("https://www.sar.org/app/uploads/APG-07-June-2026.pdf", "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)", "sar_apg.pdf"),
  # t179: DAR sources replacing the unreachable membership.dar.org pages (all public, fetched Nov 18, 2026).
  "DAR_RG_BLOG_2022": ("https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general", "Today's DAR — Be a Star for DAR: Genealogy Updates from the Registrar General (Nov 28, 2022)", "dar_rg_blog_2022.html"),
@@ -115,6 +115,12 @@ SOURCES = {
  "KY_WARRANTS": ("https://www.sos.ky.gov/land/military/revwar/Pages/default.aspx", "Kentucky Secretary of State — Revolutionary War Warrants Database", "ky_warrants.html"),
  "NC_250": ("https://archives.ncdcr.gov/about/america-250-state-archives", "State Archives of North Carolina — America 250 at the State Archives", "nc_250.html"),
  "NSCDA_ROA": ("https://nscda.org/register-of-ancestors/", "NSCDA — Register of Ancestors", "nscda_roa.html"),
+ # Dec 24, 2026: AI section on the hire-a-pro guide.
+ "BCG_AI": ("https://bcgcertification.org/bcg-ai-portfolio", "Board for Certification of Genealogists — BCG Announces Interpretation Regarding Use of AI (Oct 19, 2026)", "bcg_ai.html"),
+ "NGS_AI": ("https://www.ngsgenealogy.org/wp-content/uploads/2026/01/Responsible-Use-of-AI.pdf", "National Genealogical Society — Guiding Principles for Responsible AI in Genealogy (May 2025)", "ngs_ai.html"),
+ "CRAIG_PRIV": ("https://craigen.org/examples/protecting-privacy-when-using-ai/", "Coalition for Responsible AI in Genealogy — Protecting Privacy When Using AI", "craig_priv.html"),
+ "APG_ENEWS": ("https://www.apgen.org/docs/APG_eNews_June_2025-final.pdf", "Association of Professional Genealogists — APG eNews (June 2025)", "apg_enews.html"),
+ "APG_CODE": ("https://www.apgen.org/code_of_ethics.php", "Association of Professional Genealogists — Code of Ethics and Professional Practices (2024)", "apg_code.html"),
 }
 
 # ---- t127u standing rule: every source is tagged by who publishes it. ----
@@ -141,3 +147,4 @@ SCOPE.update({
     "SAR_RESEARCH_CONTACT": "national", "DAR_LIB_SEARCHSVC": "national", "SAR_LIB_RESEARCH": "national",
     "ICAPGEN_COST": "third-party", "MAYFLOWER_RS": "third-party", "LLC_LINEAGE": "third-party", "BCG_HOME": "third-party", "BCG_ABOUT": "third-party", "APG_ABOUT": "third-party", "ICAPGEN_FIND": "third-party", "CF_WA": "third-party"})
 SCOPE.update({"DAR_GRS": "national", "DAR_NOTICE": "national", "NYSA_PATH": "state", "NYSA_A0200": "state", "NYSA_A0447": "state", "NYSL_BOOKS": "state", "MSA_S1422": "state", "MSA_S1423": "state", "LVA_PENS": "state", "UNH_ROLLS": "third-party", "KY_WARRANTS": "state", "NC_250": "state", "NSCDA_ROA": "national"})
+SCOPE.update({"BCG_AI": "third-party", "NGS_AI": "third-party", "CRAIG_PRIV": "third-party", "APG_ENEWS": "third-party", "APG_CODE": "third-party"})
