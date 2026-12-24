@@ -117,6 +117,9 @@ export const SOURCE_TOPICS = {
   "https://www.archives.gov/research/military/army/pensions": R("ordering pension file copies"),
   "https://nysl.nysed.gov/genealogy/precivil": R("New York service records"),
   "https://nysl.nysed.gov/genealogy/vitrec": R("New York vital records"),
+  // Dec 23, 2026: Records By State expansion.
+  "https://digitalarchives.maine.gov/collection/2633/revolutionary-war-land-grant-application-records": R("Maine Revolutionary War land grant applications"),
+  "https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_StevensCollection_Guide_pub.pdf": R("Vermont Revolutionary War rolls"),
   "https://guides.loc.gov/connecticut-local-history-genealogy/vital-records": R("Connecticut birth, marriage and death records"),
   "https://georgiaarchives.org/research/vital_records": R("Georgia birth, marriage and death records"),
   "https://www.mass.gov/guides/guide-to-genealogical-resources-in-the-state-library": R("Massachusetts birth, marriage and death records"),

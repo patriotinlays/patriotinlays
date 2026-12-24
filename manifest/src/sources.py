@@ -98,6 +98,9 @@ SOURCES = {
  "APG_ABOUT": ("https://www.apgen.org/about_us.php", "Association of Professional Genealogists — About Us", "apg_about.html"),
  "ICAPGEN_FIND": ("https://icapgen.org/find-a-professional/", "ICAPGen — Find a Professional", "icapgen_find.html"),
  "CF_WA": ("https://www.cloudflare.com/web-analytics/", "Cloudflare — Web Analytics", "cf_wa.html"),
+ # Dec 23, 2026: Records By State expansion (Maine State Archives digital archive; Vermont State Archives collection guide).
+ "ME_RW_LAND": ("https://digitalarchives.maine.gov/collection/2633/revolutionary-war-land-grant-application-records", "Maine State Archives Digital Archives — Revolutionary War Land Grant Application Records", "me_rw_land.html"),
+ "VT_STEVENS": ("https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_StevensCollection_Guide_pub.pdf", "Vermont State Archives and Records Administration — A Guide to the Henry Stevens, Sr. Collection at the Vermont State Archives", "vt_stevens.pdf"),
 }
 
 # ---- t127u standing rule: every source is tagged by who publishes it. ----
@@ -112,6 +115,7 @@ SCOPE = {k: "national" for k in ["DAR_SVC","DAR_STEP","DAR_FAQ","DAR_BLOG","DAR_
     "LOC_C33","LOC_C45","NARA_ORDER","DAR_ANCESTOR","SAR_PRS","NARA_MISSION","NARA_PENSIONS","DAR_LIBSEARCH","DAR_LINRES","SAR_COPY","LOC_CT_VITAL","SAR_CHECKLIST","SAR_APG","SAR_GCP","DAR_RG_BLOG_2022","DAR_BLOG_2024","DAR_FAQ_MEMBERSHIP","NARA_1850","NARA_1860","NARA_1870"]}
 SCOPE.update({k: "state" for k in ["LVA","LVA_REV","LVA_BMD","MSA_MIL","MSA_BIRTH","NC_TRPR","NC_VR","NJ_MIL","NJ_GEN","PA_REV","PA_DOH","PA_ARCH_VR","CT_REV","SC_REV",
     "SC_BIRTH","SC_SL_VR","MA_MIL","MA_SL_GEN","GA_BOUNTY","GA_VITAL","NH_FAM","RI_PRES","RI_VITAL","DE_OATH","DE_VITAL","NYSL_PRECIVIL","NYSL_VITREC",
+    "ME_RW_LAND","VT_STEVENS",
     # NSCDA's South Carolina society: one state society's official standards, not NSCDA's national rules.
     "NSCDA"]})
 SCOPE.update({

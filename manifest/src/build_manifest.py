@@ -21,6 +21,8 @@ FIRST_MATCHED = {"sar-gcp-window": "2026-11-13", "sar-gcp-34001": "2026-11-13", 
     # t128u: first matched in the t128 live check, Nov 10, 2026 CT.
     "sar-checklist-supp-sig": "2026-11-10", "sar-sponsor-often-registrar": "2026-11-10",
     # t193: first matched in the t193 live check, Nov 19, 2026 CT.
+    # Dec 23, 2026: first matched in the Records By State expansion live check.
+    "me-rw-land-service": "2026-12-23", "vt-stevens-rw-rolls": "2026-12-23",
     **{k: "2026-11-19" for k in ["sar-rc-helpers", "sar-rc-rate", "darlib-search-member", "darlib-search-nonmember", "sarlib-copies-15", "icapgen-50-200", "mayflower-app-prep", "ll-no-guarantee", "bcg-find", "bcg-award", "apg-professional-org", "apg-2000-members", "icapgen-directory", "cf-wa-no-cookies"]}}
 def retrieved(cid): return FIRST_MATCHED.get(cid) or ("2026-11-05" if cid in NOV5 else "2026-10-31")
 missing_scope = [k for k in SOURCES if k not in SCOPE]

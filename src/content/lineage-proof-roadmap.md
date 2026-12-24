@@ -93,7 +93,7 @@ DAR requires an application fee plus first-year dues. [[claim:dar-fee-dues]] Ask
 
 ## Where to go next
 
-- If a generation has no birth certificate, use the substitute-evidence guide: [No Birth Certificate? Substitute Evidence That Can Prove Each Generation](/guides/substitute-evidence/).
+- If a generation has no birth certificate, use the substitute-evidence guide: [No Birth Certificate? Substitute Evidence for DAR and SAR](/guides/substitute-evidence/).
 - If the gap is between a mid-1800s census family and a Revolutionary-era household, read the [census bridge guide](/guides/census-bridge/).
 - If two men share your ancestor's name, read [Same Name, Different Man](/guides/same-name/).
 - If an application came back with questions, read [Application Returned?](/guides/application-problems/).
