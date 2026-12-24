@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 // every external link is fetched and must return HTTP 200 after redirects. Exits 1 on any broken link.
 import { readFileSync, readdirSync, statSync, existsSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { decideSourceCheck } from "./lib/source-pass.mjs";
+import { decideSourceCheck, browserCheckFor } from "./lib/source-pass.mjs";
 const ROOT = new URL("..", import.meta.url).pathname; const DIST = join(ROOT, "dist");
 const offline = process.argv.includes("--offline");
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
@@ -28,6 +28,7 @@ for (const [f, h] of pages) {
 const LAST_PASSED_PATH = join(ROOT, "manifest/source-last-passed.json");
 const lastPassedStore = existsSync(LAST_PASSED_PATH) ? JSON.parse(readFileSync(LAST_PASSED_PATH, "utf8")) : { sources: {} };
 const extResults = [];
+const BROWSER_CHECKS = JSON.parse(readFileSync(join(ROOT, "manifest/browser-checks.json"), "utf8"));
 if (!offline) for (const [u, froms] of external) {
   let status = 0, err = null;
   for (let attempt = 0; attempt < 2 && status !== 200; attempt++) {
@@ -39,7 +40,7 @@ if (!offline) for (const [u, froms] of external) {
   if (status === 403 || status === 429) { try { const c = Number(execFileSync("curl", ["-sL", "-o", "/dev/null", "--max-time", "45", "-A", "Mozilla/5.0 (patriotinlays link checker)", "-H", "Accept: text/html", "-w", "%{http_code}", u], { encoding: "utf8" })); if (c === 200) { status = 200; via = "curl"; } else if (Number.isFinite(c) && c) status = c; } catch { /* keep status */ } }
   let fallback = false;
   if (status !== 200) {
-    const d = decideSourceCheck({ status, errorMessage: err || "", lastPassedAt: lastPassedStore.sources?.[u] || null });
+    const d = decideSourceCheck({ status, errorMessage: err || "", lastPassedAt: lastPassedStore.sources?.[u] || null, browserCheckedAt: browserCheckFor(BROWSER_CHECKS, u) });
     if (d.outcome === "fallback") {
       fallback = true;
       console.log(`WARN  ${u}: ${d.warning}`);

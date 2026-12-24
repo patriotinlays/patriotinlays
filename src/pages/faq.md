@@ -5,7 +5,7 @@ description: "Plain-English answers about joining DAR or SAR, what a patriot is,
 ---
 # Questions, answered simply
 
-If you're new to this, you're in the right place. These are the questions people tend to have before they start, answered the way we'd answer them across a kitchen table, with a link to the official source behind each one. If your question isn't here, a DAR or SAR chapter registrar is the best person to ask. To report a mistake on this site, use the [Contact page](/contact/).
+If you're new to this, you're in the right place. These are the questions people tend to have before they start, answered the way we'd answer them across a kitchen table, with a link to the published source behind each one. If your question isn't here, a DAR or SAR chapter registrar is the best person to ask. To report a mistake on this site, use the [Contact page](/contact/).
 
 ## Am I eligible to join?
 
@@ -21,7 +21,9 @@ That's where most people start, and you don't have to solve it before touching a
 
 ## What records will I need?
 
-Both societies ask you to document the line from you back to a patriot. DAR asks for every name, date, place and relationship [[claim:dar-each-relationship]], with complete birth and death dates and places for generations 1–3 [[claim:dar-gen-1-3]], and at least one documented date and place of birth or death for older generations who lived before modern vital records [[claim:dar-gen-older]]. SAR asks for proof of bloodline descent from the patriot to the applicant [[claim:sar-bloodline]], and two current SAR members sponsor the applicant [[claim:sar-sponsors]]; it does not take family tradition about service as proof [[claim:sar-tradition]]. The [side-by-side table in the Roadmap](/guides/lineage-proof-roadmap/#what-each-generation-needs-dar-and-sar-side-by-side) lays out both. The [worksheet](/tools/lineage-matrix/) lists which of those records you still need for your own family.
+Both societies ask you to document the line from you back to a patriot. DAR asks for every name, date, place and relationship [[claim:dar-each-relationship]], with complete birth and death dates and places for generations 1–3 [[claim:dar-gen-1-3]], and at least one documented date and place of birth or death for older generations who lived before modern vital records [[claim:dar-gen-older]].
+
+SAR asks for proof of bloodline descent from the patriot to the applicant [[claim:sar-bloodline]], and two current SAR members sponsor the applicant [[claim:sar-sponsors]]; it does not take family tradition about service as proof [[claim:sar-tradition]]. The [side-by-side table in the Roadmap](/guides/lineage-proof-roadmap/#what-each-generation-needs-dar-and-sar-side-by-side) lays out both. The [worksheet](/tools/lineage-matrix/) lists which of those records you still need for your own family.
 
 ## What if a birth or death certificate doesn't exist?
 
@@ -29,7 +31,9 @@ A missing certificate is common, and you don't need to invent one. For people wh
 
 ## Can I use a family story or an old family tree as proof?
 
-Family stories are where you start looking, not where you stop. SAR does not take family tradition as proof of service. [[claim:sar-tradition]] Online or other undocumented family trees are a separate case: SAR doesn't accept undocumented family trees or GEDCOM files as evidence. [[claim:sar-gcp-undoc-trees]] A family genealogy may be acceptable for a particular person or generation if it meets DAR's standards, so a tree can point you to records even when it can't stand alone. [[claim:dar-genealogy-may]] And when two records disagree, the worksheet lets you mark the disagreement rather than quietly picking the date you prefer.
+Family stories are where you start looking, not where you stop. SAR does not take family tradition as proof of service. [[claim:sar-tradition]]
+
+Online or other undocumented family trees are a separate case: SAR doesn't accept undocumented family trees or GEDCOM files as evidence. [[claim:sar-gcp-undoc-trees]] A family genealogy may be acceptable for a particular person or generation if it meets DAR's standards, so a tree can point you to records even when it can't stand alone. [[claim:dar-genealogy-may]] And when two records disagree, the worksheet lets you mark the disagreement rather than quietly picking the date you prefer.
 
 ## Do I have to hire a genealogist?
 

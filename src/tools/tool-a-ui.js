@@ -84,7 +84,7 @@ function bindWidow(root) {
   // Every visit starts with an empty, unticked form and no results: results appear only after the button is pressed.
   // (Earlier visits restored the last entries, including the example's ticked battle box, and showed old results.)
   form.reset(); form.querySelectorAll("[data-date-field]").forEach((fs) => fs.setValue("")); out.replaceChildren(); savedNotice(root);
-  form.addEventListener("submit", (ev) => { ev.preventDefault(); runWidow(form, out); out.focus(); });
+  form.addEventListener("submit", (ev) => { ev.preventDefault(); runWidow(form, out); showResults(out); });
 }
 // "Fill in from my worksheet": copies the patriot's service end date from the Lineage Evidence Matrix (same browser).
 function fromWorksheet(root, auto = false) {
@@ -99,13 +99,16 @@ function fromWorksheet(root, auto = false) {
   if (!auto) form.querySelector("#tw-m-month")?.focus();
   return true;
 }
+// The results block is taller than the screen, so a plain focus() makes the browser center it and skip past the "In short" answer.
+// Focus without scrolling, then bring the top of the results into view.
+function showResults(out) { out.focus({ preventScroll: true }); out.scrollIntoView({ block: "start" }); }
 function bindExample(root) {
   root.querySelector("[data-load-example]")?.addEventListener("click", () => {
     const d = root.querySelector("form[data-form=widow]");
     setDate(d, "marriage", "1777-05"); setDate(d, "serviceEnd", "1778-03"); d.elements.serviceMonths.value = "20"; d.elements.serviceDays.value = ""; d.elements.engagement.value = "yes"; d.elements.kind.value = "";
     runWidow(d, root.querySelector("[data-out=widow]"));
     const m = root.querySelector("[data-example-msg]"); if (m) m.textContent = "Example loaded: a made-up couple who married in May 1777; his service ended in March 1778. The results are in the table below.";
-    root.querySelector("[data-out=widow]").focus();
+    showResults(root.querySelector("[data-out=widow]"));
   });
 }
 function bindClear(root) {

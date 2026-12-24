@@ -15,4 +15,4 @@ For a correction, please include the page address, the sentence in question, and
 
 This site cannot review individual lineage applications or tell you whether an ancestor will be approved; only the lineage society can do that.
 
-Every guide lists the official sources it relies on, so you can check any statement directly against them.
+Every guide lists the published sources it relies on, so you can check any statement directly against them.

@@ -59,9 +59,9 @@ export const genTitle = (gen) => `Generation ${gen}: ${genLabel(gen)}`;
 
 // Plain explanation of the "states it directly / only hints at it" choice.
 export const MODE_HELP = Object.freeze({
-  direct: "Says it in words. Example: a long-form birth certificate that names the parents.",
-  indirect: "Only hints at it. Example: a child living in the household on an 1850–1870 census, which NSCDA's South Carolina society's standards say does not state relationships. SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it.",
-  claims: ["nscda-census-1850-1870", "sar-gcp-34001"],
+  direct: "Example: a long-form birth certificate that names the parents.",
+  indirect: "Example: a child living in the household on an 1850–1870 census, which NSCDA's South Carolina society's standards say does not state relationships. SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. (NSCDA is The National Society of the Colonial Dames of America.)",
+  claims: ["nscda-census-1850-1870", "sar-gcp-34001", "nscda-name-national"],
   claim: "nscda-census-1850-1870",
 });
 
@@ -247,7 +247,7 @@ export function birthSubstitutes(row = {}) {
 export const NAME_CHECKLIST = Object.freeze([
   { id: "known", text: "Write down the people you do know: your parents, grandparents and great-grandparents, with rough birth years and states. The worksheet starts with them; you don't need your patriot's name." },
   { id: "ask", text: "Ask older relatives for family Bibles, obituaries, old letters, and the papers of anyone in the family who joined DAR, SAR or another lineage society." },
-  { id: "search", text: "Search DAR's free ancestor database (the Genealogical Research System) with your family surnames and states. Step 0 of our Roadmap guide shows how.", claims: ["dar-join-grs"] },
+  { id: "search", text: "Search DAR's free ancestor database (the Genealogical Research System) with your family surnames and states. DAR says it's temporarily unavailable; Step 0 of our Roadmap guide lists other searches.", claims: ["dar-join-grs", "dar-grs-outage"] },
   { id: "add", text: "Found a likely name? Add your patriot in the patriot step. Not yet? Start anyway and add your patriot later." },
 ]);
 const whereFor = (...a) => whereToLook(...a);

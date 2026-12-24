@@ -391,3 +391,11 @@ details.home-more>p:last-child{margin-bottom:.3rem}
 
 /* the owner t152 #2: a short start note on the Lineage Evidence Matrix form only. */
 .form-note{font:16px/1.5 var(--sans);color:var(--navy);background:var(--soft);border-left:4px solid var(--navy);border-radius:6px;padding:.55rem .8rem;margin:.8rem 0}
+/* Skip link, current page in the menu, home guide list spacing, and guide tables as cards on phones. */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10;background:#fff;color:var(--navy);padding:.6rem 1rem;font:600 1rem/1.4 var(--sans);border:2px solid var(--navy)}
+.skip-link:focus{left:.5rem;top:.5rem}
+main:focus{outline:none}
+header.site nav a[aria-current=page]{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.home-guides .small{display:inline-block;line-height:1.45}
+@media screen and (max-width:600px){.table-wrap:has(table.stack){overflow:visible;border:0}table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack thead{display:none}table.stack tr{border:1px solid var(--line);border-radius:6px;margin:.6rem 0;padding:.4rem .7rem;background:var(--card)}table.stack tr:nth-child(even) td{background:none}table.stack td{border:0;padding:.25rem 0;overflow-wrap:anywhere}table.stack td:first-child{font-weight:700}table.stack td::before{content:attr(data-label);display:block;font-weight:700;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.03em}}
+@media print{.skip-link{display:none}}

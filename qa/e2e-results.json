@@ -1,8 +1,8 @@
 {
-  "ranAt": "Thu Dec 24 2026 11:13:29 GMT-0600 (Central Standard Time)",
+  "ranAt": "Thu Dec 24 2026 14:27:39 GMT-0600 (Central Standard Time)",
   "browser": "/usr/bin/google-chrome (headless) via playwright-core 1.59.1",
-  "passed": 436,
-  "total": 436,
+  "passed": 437,
+  "total": 437,
   "exampleReportPages": {
     "summaryPages": 2,
     "fullPages": 3,
@@ -12,6 +12,7 @@
     }
   },
   "contrastMinByPair": {
+    "rgb(19, 41, 75) on rgb(255, 255, 255)": 14.52,
     "rgb(255, 255, 255) on rgb(19, 41, 75)": 14.52,
     "rgb(19, 41, 75) on rgb(250, 247, 240)": 13.57,
     "rgb(43, 38, 34) on rgb(250, 247, 240)": 13.99,
@@ -26,7 +27,6 @@
     "rgb(60, 70, 88) on rgb(250, 247, 240)": 8.88,
     "rgb(94, 85, 75) on rgb(244, 239, 229)": 6.37,
     "rgb(94, 85, 75) on rgb(255, 247, 230)": 6.85,
-    "rgb(19, 41, 75) on rgb(255, 255, 255)": 14.52,
     "rgb(94, 85, 75) on rgb(255, 255, 255)": 7.3,
     "rgb(43, 38, 34) on rgb(255, 255, 255)": 14.97,
     "rgb(107, 69, 0) on rgb(255, 253, 248)": 8.34
@@ -34,7 +34,7 @@
   "home": {
     "ps": 7,
     "lists": 0,
-    "text": "This site helps you organize the records that connect you to a Revolutionary War patriot, see where your documented family line still has gaps, and find where to look for the missing proof. (A patriot here means someone who supported the cause of American independence, for example by fighting in its battles or serving in the Continental Congress.)[1]\nWhy This Site Exists\nSomewhere in your family's past, there may be someone who stood up for American independence. Maybe they carried a musket as a soldier, or maybe they helped in another way, such as furnishing supplies or lending money.[2] If you'd like to honor that person by joining the Daughters or Sons of the American Revolution, you'll be asked to show, with records, how you are connected to them, one generation at a time.[3][4]\nThat can be harder than it sounds. The records are often in more than one place: for militia service, for example, the National Archives sends you to the archives of the state where the patriot served.[5] Even a single pension file can arrive with its papers in no particular order.[6] And nobody hands you a map of which papers count as proof, or of what to try when the one record you need seems to have vanished.\nPatriot, In Lay Terms explains the process in everyday language, the way a patient friend who has done this before might explain it at the kitchen table. The guides walk you through the kinds of records you're likely to find, what each one can show, and where to turn when something is missing. Two free tools help you lay out what you already have. The Widow Pension Law Checker shows which federal widow pension laws a couple's marriage fits and where her pension file may be. The Lineage Evidence Matrix lists, generation by generation, what is still missing in your line and where to look for it. Every fact on the site links to an official source, so you can check it yourself.\nThis site can't do the searching for you, and it won't pretend to. You'll still visit archives, courthouses and websites to find and copy the records themselves. A DAR member helps guide you through completing and submitting the application.[4] SAR's local sponsor can guide you through the application.[7] The society, not this site, reviews what you send: at DAR, all documentation is subject to review by its genealogy staff.[3] What this site does is explain what each of those steps asks for and which records can answer it.\n\nIt's free, there's nothing to sign up for, and what you type into the tools stays in your own browser.\nWritten with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.",
+    "text": "This site helps you organize the records that connect you to a Revolutionary War patriot, see where your documented family line still has gaps, and find where to look for the missing proof. (A patriot here means someone who supported the cause of American independence, for example by fighting in its battles or serving in the Continental Congress.)[1]\nWhy This Site Exists\nSomewhere in your family's past, there may be someone who stood up for American independence. Maybe they carried a musket as a soldier, or maybe they helped in another way, such as furnishing supplies or lending money.[2] If you'd like to honor that person by joining the Daughters or Sons of the American Revolution, you'll be asked to show, with records, how you are connected to them, one generation at a time.[3][4]\nThat can be harder than it sounds. The records are often in more than one place: for militia service, for example, the National Archives sends you to the archives of the state where the patriot served.[5] Even a single pension file can arrive with its papers in no particular order.[6] And nobody hands you a map of which papers count as proof, or of what to try when the one record you need seems to have vanished.\nPatriot, In Lay Terms explains the process in everyday language, the way a patient friend who has done this before might explain it at the kitchen table. The guides walk you through the kinds of records you're likely to find, what each one can show, and where to turn when something is missing. Two free tools help you lay out what you already have. The Widow Pension Law Checker shows which federal widow pension laws a couple's marriage fits and where her pension file may be. The Lineage Evidence Matrix lists, generation by generation, what is still missing in your line and where to look for it. Every fact on the site links to a published source, so you can check it yourself.\nThis site can't do the searching for you, and it won't pretend to. You'll still visit archives, courthouses and websites to find and copy the records themselves. A DAR member helps guide you through completing and submitting the application.[4] SAR's local sponsor can guide you through the application.[7] The society, not this site, reviews what you send: at DAR, all documentation is subject to review by its genealogy staff.[3] What this site does is explain what each of those steps asks for and which records can answer it.\n\nIt's free, there's nothing to sign up for, and what you type into the tools stays in your own browser.\nWritten with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.",
     "sub": "Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution",
     "ai": "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.",
     "afterCards": true,
@@ -79,7 +79,7 @@
     {
       "name": "Widow checker: 'How this works' says it doesn't search records and nothing leaves the device",
       "ok": true,
-      "detail": "How this works. This checker does not search any records or databases. You type the marriage date and what you know about his service. It tests them against the"
+      "detail": "How this works. This checker does not search any records or databases. Nothing you type leaves your device; it is saved only in this browser.\nLoad an example Fi"
     },
     {
       "name": "Dates: month or day chosen with the year blank shows the 4-digit-year message",
@@ -107,7 +107,7 @@
       "detail": "Rule: Widow of an officer or soldier of the Revolutionary army, married after Ja"
     },
     {
-      "name": "Widow checker (audit 2): 1836 'Ruled out by the dates' says why: married 1790, service ended 1779-10, and the rule",
+      "name": "Widow checker (audit 2): 1836 'Ruled out by the dates' says why: married 1790, service ended October 1779, and the rule",
       "ok": true,
       "detail": "Ruled out by the datesYour dates fall outside this law's rules. Check your entries if this surprises you.Ruled out as you typed it. You typed a marriage date of"
     },
@@ -274,7 +274,7 @@
     {
       "name": "Widow checker auto-fills his service end from the worksheet patriot",
       "ok": true,
-      "detail": "Filled in from your worksheet: Test Patriot, North Carolina, continental army (the continental line), service ended 1779-06. Add the marriage date and, if you know them, his months or days of service."
+      "detail": "Filled in from your worksheet: Test Patriot, North Carolina, continental army (the continental line), service ended June 1779. Add the marriage date and, if you know them, his months or days of service."
     },
     {
       "name": "Dates (Nov 5): fieldset + legend; Month list starts at \"Don't know\"; Day 2 and Year 4 digits on the number pad; Exactly/About/Before/After; autocomplete, autocorrect, autocapitalize off; no picker",
@@ -329,7 +329,7 @@
     {
       "name": "Tool B: complete direct entry shows 'Evidence Entered — Review Required'",
       "ok": true,
-      "detail": "Evidence Entered — Review RequiredYou've entered evidence; a"
+      "detail": "Evidence Entered — Review RequiredYou've entered evidence; t"
     },
     {
       "name": "t130 #2b: adding an older generation opens it; the earlier one collapses with its title and name as the heading",
@@ -499,7 +499,7 @@
     {
       "name": "Report: printing shows no link addresses, only short source references like (archives.gov)",
       "ok": true,
-      "detail": "0/0 URL expansions, 17 short refs"
+      "detail": "0/0 URL expansions, 18 short refs"
     },
     {
       "name": "Report: links to the definitions",
@@ -634,7 +634,7 @@
     {
       "name": "Roadmap Step 0: every point is sourced",
       "ok": true,
-      "detail": "[1,1,2,1,1]"
+      "detail": "[1,2,3,1,1]"
     },
     {
       "name": "Home glossary also explains 'Bounty land' and 'Stat.', each sourced",
@@ -759,7 +759,7 @@
     {
       "name": "Walkthroughs: real screenshots load with captions and alt text; quoted outputs match the captured tool results; the example family is labeled made up",
       "ok": true,
-      "detail": "[{\"src\":\"/assets/walkthroughs/widow-date-360.png?v=6446e91904\",\"ok\":true,\"alt\":\"The marriage date as the example fills it in: month May, year 1777, no day, and Exactly.\"},{\"src\":\"/assets/walkthroughs/widow-summary.png?v=1e9c100b29\",\"ok\":true,\"alt\":\"The example's \\\"In short\\\" summary, exactly as the checker prints it.\"},{\"src\":\"/assets/walkthroughs/widow-law-row.png?v=fb4fdce4cb\",\"ok\":true,\"alt\":\"One law row in full: the March 1855 bounty-land law, its rule, and the terms the tool can't check.\"},{\"src\":\"/assets/walkthroughs/worksheet-patriot-360.png?v=5e356254fc\",\"ok\":true,\"alt\":\"The example patriot, with rough service dates. The check below says your patriot's dates fall inside DAR's period for that service, and that it isn't a ruling.\"},{\"src\":\"/assets/walkthroughs/worksheet-gaps.png?v=85ed047be3\",\"ok\":true,\"alt\":\"The example's gap list, with the lettered \\\"Where to look\\\" advice underneath.\"}]"
+      "detail": "[{\"src\":\"/assets/walkthroughs/widow-date-360.png?v=d2d45cee26\",\"ok\":true,\"alt\":\"The marriage date as the example fills it in: month May, year 1777, no day, and Exactly.\"},{\"src\":\"/assets/walkthroughs/widow-summary.png?v=db63e75cc1\",\"ok\":true,\"alt\":\"The example's \\\"In short\\\" summary, exactly as the checker prints it.\"},{\"src\":\"/assets/walkthroughs/widow-law-row.png?v=c2b954cdba\",\"ok\":true,\"alt\":\"One law row in full: the March 1855 bounty-land law, its rule, and the terms the tool can't check.\"},{\"src\":\"/assets/walkthroughs/worksheet-patriot-360.png?v=09b667c835\",\"ok\":true,\"alt\":\"The example patriot, with rough service dates. The check below says your patriot's dates fall inside DAR's period for that service, and that it isn't a ruling.\"},{\"src\":\"/assets/walkthroughs/worksheet-gaps.png?v=234ce62916\",\"ok\":true,\"alt\":\"The example's gap list, with the lettered \\\"Where to look\\\" advice underneath.\"}]"
     },
     {
       "name": "Walkthroughs: every quoted output is a real captured result, and no bare 'Fits' verdict is shown",
@@ -827,7 +827,7 @@
       "detail": "{\"h1s\":1,\"sr\":\"Patriot, In Lay Terms: \",\"srHidden\":true,\"vis\":\"Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution\",\"visH\":143.9375,\"title\":\"Patriot, In Lay Terms: Plain-English Help For DAR And SAR Applications\",\"rule\":\"rgb(178, 34, 52)\",\"ruleW\":\"56px\"}"
     },
     {
-      "name": "t122u #11: every visible text element on all 23 pages passes WCAG AA contrast (4.5:1, large text 3:1) — 4163 elements",
+      "name": "t122u #11: every visible text element on all 23 pages passes WCAG AA contrast (4.5:1, large text 3:1) — 4334 elements",
       "ok": true,
       "detail": ""
     },
@@ -847,7 +847,7 @@
       "detail": "lineage-proof-roadmap=2026-11-05 substitute-evidence=2026-12-24 read-pension-file=2026-12-24 records-by-state=2026-11-05 bounty-land-warrants=2026-12-24 census-bridge=2026-12-24 patriotic-service=2026-12-24 same-name=2026-12-24 patriot-or-loyalist=2026-12-24 application-problems=2026-12-24 hire-a-pro=2026-12-24"
     },
     {
-      "name": "t124u #1 (390px): every Sources entry on every page (18 pages, 374 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
+      "name": "t124u #1 (390px): every Sources entry on every page (18 pages, 401 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
       "ok": true,
       "detail": ""
     },
@@ -857,7 +857,7 @@
       "detail": "{\"urls\":true,\"icons\":true}"
     },
     {
-      "name": "t124u #11 (390px): every link that leaves the site (430) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
+      "name": "t124u #11 (390px): every link that leaves the site (475) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
       "ok": true,
       "detail": ""
     },
@@ -877,7 +877,7 @@
       "detail": "{\"n\":16,\"ok\":true}"
     },
     {
-      "name": "t124u #1 (1280px): every Sources entry on every page (18 pages, 374 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
+      "name": "t124u #1 (1280px): every Sources entry on every page (18 pages, 401 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
       "ok": true,
       "detail": ""
     },
@@ -887,7 +887,7 @@
       "detail": "{\"urls\":true,\"icons\":true}"
     },
     {
-      "name": "t124u #11 (1280px): every link that leaves the site (430) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
+      "name": "t124u #11 (1280px): every link that leaves the site (475) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
       "ok": true,
       "detail": ""
     },
@@ -957,7 +957,7 @@
       "detail": ""
     },
     {
-      "name": "t127u #1 / t172 #6a: SAR new-member signatures come from SAR's Application Preparation Guide (Missing Signatures), with an 'As of' date from its last pass",
+      "name": "t127u #1 / t172 #6a: SAR new-member signatures come from SAR's Application Preparation Guide (Missing Signatures); that source is dated at its first mention on the page",
       "ok": true,
       "detail": ""
     },
@@ -1262,7 +1262,7 @@
       "detail": ""
     },
     {
-      "name": "t147 #1/#2: Application Returned states the current SAR policy points (one replacement, replacements reduced to once, two-year expiry) and the two patriot-generation sentences, each 'As of' its source's last pass",
+      "name": "t147 #1/#2: Application Returned states the current SAR policy points (one replacement, replacements reduced to once, two-year expiry) and the two patriot-generation sentences, with each source dated at its first mention",
       "ok": true,
       "detail": ""
     },
@@ -1327,7 +1327,7 @@
       "detail": ""
     },
     {
-      "name": "t148 #3 (t149: split across two rows): Same Name's 'Right age' row has the same two APG sentences as Application Returned (same claims, 'As of' dates), and the Ohio patriot-generation line is gone from the site",
+      "name": "t148 #3 (t149: split across two rows): Same Name's 'Right age' row has the same two APG sentences as Application Returned (same claims; the source is dated at its first mention), and the Ohio patriot-generation line is gone from the site",
       "ok": true,
       "detail": ""
     },
@@ -1344,7 +1344,7 @@
     {
       "name": "t149: Same Name's 'Residence vs. Service' row keeps DAR's point and then has the SAR residency sentence ('As of' its date); 'Right Age' has only the alive-and-of-age sentence",
       "ok": true,
-      "detail": "{\"res\":\"Residence vs. serviceWhere your patriot lived and where the service was performedA residence and service location that do not match is a standard DAR review trigger. As of December 24, 2026, SAR's application guide says the patriot's residence during the Revolution must agree with the service being \",\"age\":\"Right ageBirth range vs. serviceAs of December 24, 2026, SAR's application guide says that if the patriot's birth date can't be found, you cite a proven fact showing the patriot was living at the time of the service and of age for it\"}"
+      "detail": "{\"res\":\"Residence vs. serviceWhere your patriot lived and where the service was performedA residence and service location that do not match is a standard DAR review trigger. As of December 24, 2026, SAR's application guide says the patriot's residence during the Revolution must agree with the service being \",\"age\":\"Right ageBirth range vs. serviceSAR's application guide says that if the patriot's birth date can't be found, you cite a proven fact showing the patriot was living at the time of the service and of age for it\"}"
     },
     {
       "name": "t149 (390px): Same Name fits the screen (no sideways scroll)",
@@ -1587,6 +1587,11 @@
       "detail": ""
     },
     {
+      "name": "'As of' dates: each dated source is dated exactly once per page, and none is left undated",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "t158: 'Sources last checked' and 'As of' on Same Name and Application Returned are America/Chicago dates of the recorded last-passed instants",
       "ok": true,
       "detail": ""
@@ -1609,7 +1614,7 @@
     {
       "name": "t162 #4: Same Name has the Ohio caveat as a paragraph directly above 'How Often This Goes Wrong' (the owner's wording, without the 'Confirm…' sentence)",
       "ok": true,
-      "detail": "h2=7449 para=<p>Points attributed to the 2023 Ohio Society SAR presentation come from that talk, not SAR's national rules.</p>"
+      "detail": "h2=7526 para=<p>Points attributed to the 2023 Ohio Society SAR presentation come from that talk, not SAR's national rules.</p>"
     },
     {
       "name": "t162 (390px): widow checker (last page visited) fits the screen",
@@ -1714,7 +1719,7 @@
     {
       "name": "t163 #2: Sources 'Last retrieved' is the Central-time date of the most recent full live-source check, and the claim count equals the manifest",
       "ok": true,
-      "detail": "{\"srcLine\":\"Manifest: 450 verified claims. Last retrieved: December 24, 2026.\",\"expectDate\":\"December 24, 2026\",\"shownCount\":450,\"manifest\":450,\"checkedAt\":\"Thu Dec 24 2026 11:10:18 GMT-0600 (Central Standard Time)\"}"
+      "detail": "{\"srcLine\":\"Manifest: 465 verified claims. Last retrieved: December 24, 2026.\",\"expectDate\":\"December 24, 2026\",\"shownCount\":465,\"manifest\":465,\"checkedAt\":\"Thu Dec 24 2026 14:24:18 GMT-0600 (Central Standard Time)\"}"
     },
     {
       "name": "t163 #3: every page says 'quoted, published source'; the locked AI line uses the new wording; the old phrase is gone",
@@ -1919,12 +1924,12 @@
     {
       "name": "t179 (390px): Roadmap shows the new fee sentence and the GRS link",
       "ok": true,
-      "detail": "{\"found\":true,\"text\":\"As of December 24, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 24, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
+      "detail": "{\"found\":true,\"text\":\"DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[23] DAR says years are entered as four digits.[23] DAR requires an application fee plus first-year dues.[28] Ask your chapter registrar for current amounts.\",\"grs\":\"DAR Ancestor"
     },
     {
       "name": "t179 (1280px): Roadmap shows the new fee sentence and the GRS link",
       "ok": true,
-      "detail": "{\"found\":true,\"text\":\"As of December 24, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 24, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
+      "detail": "{\"found\":true,\"text\":\"DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[23] DAR says years are entered as four digits.[23] DAR requires an application fee plus first-year dues.[28] Ask your chapter registrar for current amounts.\",\"grs\":\"DAR Ancestor"
     },
     {
       "name": "t180 #2: generations 1 to 3 need 'complete dates and places' on Substitute Evidence, the Roadmap table and the worksheet page; 'birth and death' wording gone from those three sentences",

@@ -10,7 +10,7 @@ import { join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { norm, normJoin, stripHtml } from "./lib/normalize.mjs";
-import { decideSourceCheck, loadLastPassed, recordPass } from "./lib/source-pass.mjs";
+import { decideSourceCheck, loadLastPassed, recordPass, browserCheckFor } from "./lib/source-pass.mjs";
 import { loadClaimMatches, recordClaimMatches, checkFallbackClaims, saveClaimMatches } from "./lib/claim-match.mjs";
 import { loadHeldBack, saveHeldBack, restoreHeld } from "./lib/held-back.mjs";
 import { isNysedHost, nysedGet, nysedAvailable } from "./lib/nysed-tls.mjs";
@@ -102,6 +102,7 @@ const lastPassedStore = loadLastPassed(LAST_PASSED_PATH);
 const CLAIM_MATCH_PATH = join(ROOT, "manifest/claim-last-matched.json");
 const claimMatchStore = loadClaimMatches(CLAIM_MATCH_PATH);
 const linkReport = [];
+const BROWSER_CHECKS = JSON.parse(readFileSync(join(ROOT, "manifest/browser-checks.json"), "utf8"));
 const passedUrls = new Set();
 if (LINKS) {
   const urls = [...new Set(manifest.claims.map((c) => c.source_url))];
@@ -156,7 +157,7 @@ if (LINKS) {
       warnings.push(`${u}: first read was a bot-check page; ${isChallenge(body) ? "every re-read was too, so its quotes cannot be found" : "re-read with curl and quote-checked"}`);
     }
     if (status !== 200) {
-      const d = decideSourceCheck({ status, errorMessage: fetchError, lastPassedAt: lastPassedStore.sources[u] || null });
+      const d = decideSourceCheck({ status, errorMessage: fetchError, lastPassedAt: lastPassedStore.sources[u] || null, browserCheckedAt: browserCheckFor(BROWSER_CHECKS, u, manifest.claims.filter((c) => c.source_url === u).map((c) => c.quote_excerpt)) });
       if (d.outcome === "fallback") {
         warnings.push(`${u}: ${d.warning}`);
         // t128u: a fallback only covers claims whose exact quote really matched this page before, with no new uses since.

@@ -1,7 +1,7 @@
 // Service Window Checker suite: original 25 scenarios + 9 punch-list scenarios (36 with the Nov 5 statute rules). Exits non-zero unless all pass. Wired into `npm test` / `prebuild`.
 import { checkServiceWindow, checkWidowActs, MSG, WIDOW_MSG, FIELD_HELP, NEXT_STEP_LINKS, nextSteps, plural, widowSummary, TERMS, WIDOW_ACTS, NO_ACTION } from "../src/tools/tool-a.js";
 import { parseDate } from "../src/tools/tool-a.js";
-import { encodeDate, decodeDate, dateRange, dateProblem, rangeWords, CERTAINTY, LIMIT_LO, LIMIT_HI } from "../src/tools/dates.js";
+import { encodeDate, decodeDate, dateRange, dateProblem, rangeWords, dateLabel, CERTAINTY, LIMIT_LO, LIMIT_HI } from "../src/tools/dates.js";
 import { readFileSync } from "node:fs";
 const manifest = JSON.parse(readFileSync(new URL("../manifest/claims.json", import.meta.url), "utf8"));
 const manifestUrls = new Set(manifest.claims.map((c) => c.source_url));
@@ -112,7 +112,7 @@ const U = [
   ["Widow check: empty form -> 'Fill in the form above' first", nextSteps(null, null)[0].title.startsWith("Fill in the form above")],
   ["Site link points at the widow checker, not the retired service-date page", NEXT_STEP_LINKS === undefined || !JSON.stringify(NEXT_STEP_LINKS).includes("service-window-checker")],
   ["Audit 2: 1836 'doesn't fit' says why in plain words (her marriage date vs. the end of his service, and the rule)", (() => { const r = checkWidowActs({ serviceEnd: "1779-10", marriage: "1790", serviceMonths: 20 }).find((x) => x.act === "act1836");
-    return r.status === "inconsistent" && /1790/.test(r.message) && /1779-10/.test(r.message) && /marriage came after his service ended/.test(r.message) && /came before his last period of service ended/.test(r.message); })()],
+    return r.status === "inconsistent" && /1790/.test(r.message) && /October 1779/.test(r.message) && /marriage came after his service ended/.test(r.message) && /came before his last period of service ended/.test(r.message); })()],
   ["Audit 2: 1836 with under 6 months says how many months were typed, singular when 1", (() => { const r = checkWidowActs({ serviceEnd: "1779", marriage: "1775", serviceMonths: 1 }).find((x) => x.act === "act1836");
     return r.status === "inconsistent" && /You typed 1 month of service/.test(r.message) && /6 months/.test(r.message); })()],
   ["Audit 2: 1838 'doesn't fit' names the typed marriage date and the cutoff", /You typed a marriage date of 1795\. This law's rule is a marriage before January 1, 1794/.test(checkWidowActs({ marriage: "1795" }).find((x) => x.act === "act1838").message)],
@@ -198,6 +198,8 @@ const U = [
   ["Dates: Before ends the day before the year/month/day begins and starts at 1600; After starts the day after it ends and runs to 1900", (() => {
     const b = parseDate("<1780"), bm = parseDate("<1780-05"), bd = parseDate("<1780-05-04"), a = parseDate(">1780"), am = parseDate(">1780-05");
     return b.lo === LIMIT_LO && b.hi === Date.UTC(1780, 0, 1) - 1 && bm.hi === Date.UTC(1780, 4, 1) - 1 && bd.hi === Date.UTC(1780, 4, 4) - 1 && a.lo === Date.UTC(1781, 0, 1) && a.hi === LIMIT_HI && am.lo === Date.UTC(1780, 5, 1); })()],
+  ["Dates: results show plain dates (1777, May 1777, May 4, 1777), never the stored form", dateLabel("1777") === "1777" && dateLabel("1777-05") === "May 1777" && dateLabel("1777-05-04") === "May 4, 1777" && dateLabel("~1780-05") === "about May 1780"
+    && !/\d{4}-\d{2}/.test(checkWidowActs({ marriage: "1777-05", serviceEnd: "1778-03", serviceMonths: 20 }).map((x) => x.message).join(" "))],
   ["Dates: saved values (1777, 1777-05, 1777-05-04) load into Month / Day / Year as 'Exactly' and re-save unchanged", ["1777", "1777-05", "1777-05-04", "~1780", "<1780-05", ">1781-10-19"].every((v) => { const p = decodeDate(v); return !p.bad && encodeDate(p) === v; })
     && decodeDate("1777-05").cert === "exact" && decodeDate("1777-05").month === "5" && decodeDate("1777-05").year === "1777"],
   ["Dates: field checks: year exactly 4 digits and 1600-1900; day 1-31 and real for the month; a day needs a month", dateProblem({ year: "177" }) && dateProblem({ year: "17777" }) && dateProblem({ year: "1599" }) && dateProblem({ year: "1780", month: "2", day: "30" }) && dateProblem({ year: "1780", day: "4" }) && !dateProblem({ year: "1780", month: "2", day: "29" }) && !dateProblem({ year: "1780" }) && !dateProblem({})],

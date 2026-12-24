@@ -21,8 +21,8 @@ A lineage application is a chain. Each link is one generation, and each link hol
 If you don't know your patriot yet, start with yourself and work back one generation at a time; a name found in a patriot database is a lead until your documented line connects to it. To search for your patriot's name, use the tools below.
 
 - **Start with what you know.** DAR's first research step is to ask what you already know about your family history and lineage. [[claim:dar-join-gather]]
-- **Search DAR's free Genealogical Research System.** DAR offers it free to help with research and with the membership process; it is linked from [DAR's How to Join page](https://www.dar.org/discover/become-member/how-join). [[claim:dar-join-grs]] [[claim:dar-grs-purpose]]
-- **Search the pension papers.** [DAR's index to Revolutionary War pension papers](https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list) lists the pensioner or widow and also other people named in the papers. [[claim:prp-pension-index]] The [National Archives says](https://www.archives.gov/research/military/american-revolution) the pension files are online free on FamilySearch (login needed). [[claim:nara-amrev-familysearch]]
+- **Search DAR's free Genealogical Research System.** DAR offers it free to help with research and with the membership process; it is linked from [DAR's How to Join page](https://www.dar.org/discover/become-member/how-join). [[claim:dar-join-grs]] [[claim:dar-grs-purpose]] DAR says the system is temporarily unavailable, so use the other searches below for now and check [DAR's notice](https://www.dar.org/discover/notice-regarding-dar-online-services) for updates. [[claim:dar-grs-outage]]
+- **Search the pension papers.** DAR's index to Revolutionary War pension papers lists the pensioner or widow and also other people named in the papers. [[claim:prp-pension-index]] It's part of the same DAR system, so it's temporarily unavailable too; [DAR's guide to the system](https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs) explains what it holds. [[claim:dar-grs-pension-index]] The [National Archives says](https://www.archives.gov/research/military/american-revolution) the pension files are online free on FamilySearch (login needed). [[claim:nara-amrev-familysearch]]
 - **Treat a family story as a lead, not proof.** SAR does not accept family tradition about an ancestor's service as proof. [[claim:sar-tradition]]
 - **Stuck?** DAR's Membership Interest Form connects you to a chapter. [[claim:dar-join-interest]]
 
@@ -30,7 +30,7 @@ If you don't know your patriot yet, start with yourself and work back one genera
 
 Work down this list. A name that doesn't appear in one place isn't a dead end.
 
-1. **[DAR Ancestor Search](https://www.dar.org/research) — free.** It searches the patriots DAR has already established in its GRS, and the GRS lists only patriots someone has joined DAR through or had a supplemental application verified, so a missing name doesn't mean your ancestor didn't serve. [[claim:dar-ancestor-search]] [[claim:dar-grs-only-joined]]
+1. **[DAR Ancestor Search](https://www.dar.org/research) — free, but temporarily unavailable.** It searches the patriots DAR has already established in its GRS, and the GRS lists only patriots someone has joined DAR through or had a supplemental application verified, so a missing name doesn't mean your ancestor didn't serve. [[claim:dar-ancestor-search]] [[claim:dar-grs-only-joined]] [[claim:dar-grs-outage]]
 2. **[SAR Patriot Research System](https://sarpatriots.sar.org/).** A useful second check, but SAR says it isn't a comprehensive list of everyone who served and isn't acceptable as proof of service for an application. [[claim:sar-prs-not-complete]] [[claim:sar-prs-not-proof]]
 3. **[FamilySearch pension index](https://www.familysearch.org/search/collection/1417475): free with a FamilySearch login.** Search it for a federal pension or bounty-land file. [[claim:nara-amrev-fs-m804]]
 4. **[The National Archives](https://www.archives.gov/research/military/american-revolution) — free to search; copies cost money.** You can search within the pension series for a name in its online catalog, and order copies of pension and bounty-land applications with NATF Form 85 or online. [[claim:nara-mission-search-within]] [[claim:nara-pensions-natf85-online]] It does not hold state militia records, so for those, see [Revolutionary War Records by State](/guides/records-by-state/). [[claim:nara-gen-nomilitia]]
@@ -44,6 +44,7 @@ Once you have a name, the free [Lineage Evidence Matrix](/tools/lineage-matrix/)
 If DAR has already accepted your patriot, an earlier member's approved application can help with your research and can also be used as documentation for your own application. [[claim:dar-lib-record-copy-use]]
 DAR calls these copies "record copies," and you can download them online. [[claim:dar-linres-record-copies]]
 Older applications may include little information, so check what each one actually proves. [[claim:dar-linres-little-info]]
+
 DAR doesn't accept another hereditary society's application, such as a brother's SAR application, as proof. [[claim:dar-faq-other-societies]]
 SAR also offers record copies of approved applications. [[claim:sar-record-copy]]
 Ask your chapter registrar which of your generations still need proof.

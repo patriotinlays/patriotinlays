@@ -20,8 +20,10 @@ Points attributed to the 2023 Ohio Society SAR presentation come from that talk,
 
 A DAR staff genealogist describes sorting six men named Thomas Gillespie in South Carolina. [[claim:darblog-gillespie]]
 In the end only four of them had properly sourced service. [[claim:darblog-gillespie-four]]
+
 DAR names multiple people of the same name in an area as a common reason to re-examine a patriot's service. [[claim:darblog-multiple]]
 It also checks whether another ancestor of the same name has been established since, to make sure there are two distinct people. [[claim:darblog-same-name]]
+
 A 2023 Ohio Society SAR presentation said weak parent-to-child proof, including unresolved naming conflicts, is among the most common reasons applications are pended. [[claim:ohsar-naming]]
 
 ## How the federal files handle same-name veterans
@@ -33,6 +35,7 @@ So search every spelling, then open every same-name file for the state, not just
 ## The disambiguation checklist
 
 Work through these for each candidate record. Every "no" is a reason the record may belong to someone else.
+NSCDA is The National Society of the Colonial Dames of America, another lineage society. [[claim:nscda-name-national]] [[claim:nscda-members-colonial]]
 
 | Test | What to compare | Why it matters |
 |---|---|---|
