@@ -1,7 +1,7 @@
 {
   "live_source_check": "NOT RUN",
   "live_source_check_line": "Live-source check: NOT RUN",
-  "checkedAt": "Wed Dec 23 2026 20:59:50 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 23 2026 22:13:09 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -55,7 +55,7 @@
       "unmarked": 0
     },
     "src/content/records-by-state.md": {
-      "units": 67,
+      "units": 69,
       "marked": 50,
       "unmarked": 0
     },
@@ -145,7 +145,7 @@
       "unmarked": 0
     }
   },
-  "sentences": 1095,
+  "sentences": 1097,
   "markedSentences": 540,
   "manifestClaims": 447,
   "referencedClaims": 447,
@@ -155,7 +155,7 @@
   "errors": [],
   "warnings": [],
   "last_live_source_check": {
-    "checkedAt": "Wed Dec 23 2026 20:56:50 GMT-0600 (Central Standard Time)",
+    "checkedAt": "Wed Dec 23 2026 22:11:31 GMT-0600 (Central Standard Time)",
     "result": "PASSED",
     "manifestClaims": 447,
     "errors": 0,

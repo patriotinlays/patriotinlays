@@ -1,7 +1,7 @@
 {
   "live_source_check": "NOT RUN",
   "live_source_check_line": "Live-source check: NOT RUN",
-  "checkedAt": "Wed Dec 23 2026 20:57:48 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 23 2026 22:12:26 GMT-0600 (Central Standard Time)",
   "htmlFiles": 24,
   "internalLinks": 1533,
   "externalUnique": 97,
@@ -360,8 +360,8 @@
     },
     {
       "url": "https://www.familysearch.org/search/collection/1417475",
-      "status": "error",
-      "err": "fetch failed",
+      "status": 403,
+      "err": null,
       "pages": 1,
       "via": "fetch",
       "fallback": false
@@ -787,7 +787,7 @@
     {
       "from": "/guides/lineage-proof-roadmap/index.html",
       "link": "https://www.familysearch.org/search/collection/1417475",
-      "why": "fetch_error"
+      "why": "http_403: unreachable and no successful last-pass record"
     },
     {
       "from": "/guides/records-by-state/index.html",

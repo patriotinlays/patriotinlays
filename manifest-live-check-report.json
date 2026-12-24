@@ -1,7 +1,7 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Wed Dec 23 2026 20:56:50 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Wed Dec 23 2026 22:11:31 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -55,7 +55,7 @@
       "unmarked": 0
     },
     "src/content/records-by-state.md": {
-      "units": 67,
+      "units": 69,
       "marked": 50,
       "unmarked": 0
     },
@@ -145,7 +145,7 @@
       "unmarked": 0
     }
   },
-  "sentences": 1095,
+  "sentences": 1097,
   "markedSentences": 540,
   "manifestClaims": 447,
   "referencedClaims": 447,
@@ -747,13 +747,13 @@
     "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2021/02/26/why-was-his-service-removed: Node fetch got 403/429; verified with curl instead",
-    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=48.43; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=48.48; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
     "https://www.dar.org/library/search.cfm: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/library/collections/dar-lineage-resources: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/chapter-locator: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/how-join: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/what-dar: Node fetch got 403/429; verified with curl instead",
-    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=21.57; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
+    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=21.62; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
     "https://blog.dar.org/using-ancestor-tab-grs: Node fetch got 403/429; verified with curl instead",
     "https://nysl.nysed.gov/genealogy/precivil: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://nysl.nysed.gov/genealogy/vitrec: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
