@@ -1038,7 +1038,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
 // ---- t147: SAR policy re-sourcing, patriot-generation split, the owner's caveat, two In Short edits (390px and 1280px) ----
 { const H7 = (p) => readFileSync(join(DIST, p, "index.html"), "utf8").replace(/&#39;|&apos;/g, "'");
   const lp7 = JSON.parse(readFileSync(join(ROOT, "manifest/source-last-passed.json"), "utf8")).sources; const ld7 = (t) => chicagoLongDate(t);
-  const GCP = "https://www.sar.org/app/uploads/NSSAR-Genealogy-Policy-Manual-2026-12-5.pdf", APG = "https://www.sar.org/app/uploads/APG-07-June-2026.pdf";
+  const GCP = "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf", APG = "https://www.sar.org/app/uploads/APG-07-June-2026.pdf";
   const ap = H7("guides/application-problems"); const apT = ap.replace(/<[^>]+>/g, "");
   const want = [["sar-gcp-replace-once", GCP, "SAR's genealogy policies say an applicant may replace a pended application with another patriot ancestor one time without paying an additional fee."],
     ["sar-gcp-replacements-all-once", GCP, "SAR's genealogy policies say replacements were reduced to once for all applications."],

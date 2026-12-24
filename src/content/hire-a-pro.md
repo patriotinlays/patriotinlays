@@ -36,6 +36,34 @@ Society volunteers help with the application; that's not the same as doing your 
 
 A pro can find, copy and interpret records you can't get to yourself, and help you work out which records will prove a link. A pro can't guarantee acceptance: the society decides what it will and won't accept as proof, "so there's never a guarantee." [[claim:ll-no-guarantee]]
 
+## Before You Hire: What AI Can And Can't Do
+
+AI chat tools can save you some work before you pay anyone. They can't tell you what's true about your family, so treat every answer as a lead to check, not as proof.
+
+Where AI can help:
+
+- Reading old handwriting. The Coalition for Responsible AI in Genealogy says AI tools can help transcribe old documents. [[claim:craig-transcribe]] Try one clear page of a pension file or a will at a time, and check every name and date against the original.
+- Explaining old terms. Ask what a legal or military word meant at the time, then confirm it in a reference book or a guide from an archive.
+- Learning your way around the records. Even people applying for the Certified Genealogist credential may use AI for general background, such as how a set of records works or which archives serve a county. [[claim:bcg-ai-background]]
+- Sorting what you have. Give it your notes and ask for a timeline, or a list of what's missing between one generation and the next.
+- Writing to an archive or courthouse. Ask for a short, clear request that names the person, the place, the years and the record you want.
+
+Where AI falls short:
+
+- It can make things up. Principles the National Genealogical Society adopted in May 2025 say AI "can generate false, biased, or incorrect content," and that genealogists check it against other records. [[claim:ngs-ai-adopted]] [[claim:ngs-ai-false]] Watch for a source that sounds real but doesn't exist, or an ancestor no record names. Open every source yourself.
+- It can blend two people with the same name into one. Our guide to [telling same-name patriots apart](/guides/same-name/) shows how to separate them.
+- It can't go to the courthouse. If a record hasn't been scanned or indexed, someone still has to visit, write or call. That's often where a pro earns the fee.
+- It can't prove your line. DAR asks for documentation of each name, date, place and relationship. [[claim:dar-each-relationship]] SAR doesn't accept documents that state a conclusion when no acceptable source for it can be found. [[claim:sar-gcp-35006]] An AI answer isn't a record, so find the record and cite that.
+
+We looked for a public AI policy covering membership applications from DAR and SAR, and didn't find one. Ask your registrar before you rely on AI for any part of yours.
+
+What the professional groups say:
+
+- The Board for Certification of Genealogists (BCG) says it recognizes the benefits of AI and encourages thoughtful, responsible use. [[claim:bcg-ai-benefits]] Its October 19, 2026 guidance covers one situation: a person's first application for the Certified Genealogist credential. [[claim:bcg-ai-scope]] There, the analysis must be the applicant's own, and AI shouldn't be used to write or check citations. [[claim:bcg-ai-analysis]] [[claim:bcg-ai-citations]]
+- The Association of Professional Genealogists (APG): APG's board supports responsible-AI principles. [[claim:apg-ai-vote]] Under its 2024 Code of Ethics, members agree to use evidence from reliable, fully cited sources. [[claim:apg-code-sources]]
+
+Two habits worth keeping: leave living people's private details out of AI tools, since using them can expose private information, [[claim:ngs-ai-privacy]] and ask any pro you hire whether they use AI and how they check it. The same principles call for saying so when AI has materially shaped the work. [[claim:ngs-ai-disclose]]
+
 ## What It Costs
 
 These are published examples, not standard prices. Rates vary by researcher and change over time.
