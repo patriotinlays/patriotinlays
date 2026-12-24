@@ -350,7 +350,7 @@ export function actionPlan(rows = [], patriot = null) {
   steps.push(...patriotSteps(patriot));
   if (real.length) steps.push({ title: "Records to find or fix, generation by generation", text: "Each item says where to look. Sort out any records you flagged as disagreeing before relying on them.", claims: ["dar-each-relationship"], links: [],
     items: groupGaps(real, pg).map((grp) => ({ text: grp.title, sub: grp.items.map((x) => ({ text: x.short, brief: x.brief || null, add: x.add || null, gen: x.gen, where: x.where, conflict: x.priority === 0, who: grp.gen ? `Gen ${grp.gen}` : "", fact: x.fact, anyOf: /birth or death/.test(x.short || "") })) })) });
-  else if (rows.length >= 2) steps.push({ title: "Records", text: "Nothing is missing by this tool's rules. A society's genealogists still review every record.", claims: ["dar-review-staff"], links: [] });
+  else if (rows.length >= 2) steps.push({ title: "Records", text: "Nothing is missing by this tool's rules. The society you apply to still has to review your records.", claims: ["dar-review-staff"], links: [] });
   steps.push(CONTACT_STEP, APPLY_STEP);
   return steps;
 }

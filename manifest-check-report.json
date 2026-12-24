@@ -1,7 +1,7 @@
 {
   "live_source_check": "NOT RUN",
   "live_source_check_line": "Live-source check: NOT RUN",
-  "checkedAt": "Wed Dec 23 2026 22:13:09 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Thu Dec 24 2026 11:12:55 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -90,7 +90,7 @@
       "unmarked": 0
     },
     "src/pages/faq.md": {
-      "units": 52,
+      "units": 54,
       "marked": 18,
       "unmarked": 0
     },
@@ -145,19 +145,19 @@
       "unmarked": 0
     }
   },
-  "sentences": 1097,
+  "sentences": 1099,
   "markedSentences": 540,
-  "manifestClaims": 447,
-  "referencedClaims": 447,
+  "manifestClaims": 450,
+  "referencedClaims": 450,
   "links": "not run (use --links)",
   "plainLinks": "not run (use --links)",
   "heldBack": null,
   "errors": [],
   "warnings": [],
   "last_live_source_check": {
-    "checkedAt": "Wed Dec 23 2026 22:11:31 GMT-0600 (Central Standard Time)",
+    "checkedAt": "Thu Dec 24 2026 11:10:18 GMT-0600 (Central Standard Time)",
     "result": "PASSED",
-    "manifestClaims": 447,
+    "manifestClaims": 450,
     "errors": 0,
     "fallbacks": [
       "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",

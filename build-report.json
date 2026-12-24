@@ -1,27 +1,27 @@
 {
-  "builtAt": "Wed Dec 23 2026 22:11:38 GMT-0600 (Central Standard Time)",
+  "builtAt": "Thu Dec 24 2026 11:12:09 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "sources": 16
     },
     {
       "slug": "guides/bounty-land-warrants",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://www.sar.org/step-1/",
       "sources": 13
     },
     {
       "slug": "guides/census-bridge",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
       "sources": 19
     },
     {
       "slug": "guides/hire-a-pro",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://www.sar.org/step-1/",
       "sources": 20
     },
@@ -33,19 +33,19 @@
     },
     {
       "slug": "guides/patriot-or-loyalist",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
       "sources": 14
     },
     {
       "slug": "guides/patriotic-service",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
       "sources": 16
     },
     {
       "slug": "guides/read-pension-file",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://www.sar.org/step-1/",
       "sources": 18
     },
@@ -57,13 +57,13 @@
     },
     {
       "slug": "guides/same-name",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://blog.dar.org/2021/02/26/why-was-his-service-removed",
       "sources": 15
     },
     {
       "slug": "guides/substitute-evidence",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
       "sources": 19
     }
@@ -138,7 +138,7 @@
       "description": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
       "cornerstone": "1",
       "path": "/guides/lineage-proof-roadmap/",
-      "words": 1265,
+      "words": 1264,
       "claims": 91,
       "sources": 27,
       "tools": [
@@ -190,8 +190,8 @@
       "description": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
       "cornerstone": "4",
       "path": "/guides/records-by-state/",
-      "words": 1392,
-      "claims": 94,
+      "words": 1389,
+      "claims": 96,
       "sources": 33,
       "tools": [
         "patriot"
@@ -241,7 +241,7 @@
       "slug": "about",
       "description": "What patriotinlays.com does, who it helps, what it doesn't do, and how its facts are checked.",
       "path": "/about/",
-      "words": 472,
+      "words": 471,
       "claims": 0,
       "sources": 0,
       "tools": []
@@ -261,7 +261,7 @@
       "slug": "contact",
       "description": "How to contact patriotinlays.com with corrections, suggestions and questions.",
       "path": "/contact/",
-      "words": 119,
+      "words": 118,
       "claims": 0,
       "sources": 0,
       "tools": []
@@ -271,7 +271,7 @@
       "slug": "faq",
       "description": "Plain-English answers about joining DAR or SAR, what a patriot is, which records count, how this site's tools work, and where your information goes.",
       "path": "/faq/",
-      "words": 951,
+      "words": 973,
       "claims": 22,
       "sources": 9,
       "tools": []
@@ -291,7 +291,7 @@
       "slug": "walkthroughs",
       "description": "Step-by-step examples of the Widow Pension Law Checker and the Lineage Evidence Matrix, using a made-up family and the tools' real results.",
       "path": "/walkthroughs/",
-      "words": 1127,
+      "words": 1141,
       "claims": 16,
       "sources": 10,
       "tools": []
