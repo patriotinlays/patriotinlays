@@ -20,7 +20,7 @@ For people who lived before modern vital records, DAR asks for at least one docu
 Generations 1 to 3 are different: DAR expects complete dates and places for you, your parents and your grandparents. [[claim:dar-gen-1-3]]
 In practice, deal first with any missing record in the three most recent generations, then work on the older links.
 
-Another society's standard puts the goal plainly: NSCDA's South Carolina society's standards say existence and parentage must be proven in each generation. [[claim:nscda-existence]]
+NSCDA is The National Society of the Colonial Dames of America, another lineage society. [[claim:nscda-name-national]] [[claim:nscda-members-colonial]] NSCDA's South Carolina society's standards say existence and parentage must be proven in each generation. [[claim:nscda-existence]]
 The same standards say not all lineage societies have the same proof requirements, so check the one you are applying to. [[claim:nscda-not-same]]
 
 ## Era-by-era substitute matrix
@@ -57,7 +57,7 @@ A practical method:
 - Note which records state the relationship and which only imply it.
 - Flag any record that disagrees, rather than leaving it out.
 
-That is what the direct/indirect toggle and conflict flag in the Lineage Evidence Matrix are for. The tool records your reasoning; it does not grade it.
+That is what "Does the record say it in words, or only hint at it?" and the conflict flag in the Lineage Evidence Matrix are for. The tool records your reasoning; it does not grade it.
 
 ## Death dates without a death certificate
 

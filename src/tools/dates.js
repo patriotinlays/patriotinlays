@@ -61,8 +61,8 @@ const fmtDay = (t) => { const x = new Date(t); return `${MONTHS[x.getUTCMonth()]
 // "May 1780", "May 4, 1780", "1780"
 export const plainDate = ({ year, month, day }) => month ? `${MONTHS[month - 1]} ${day ? `${+day}, ` : ""}${year}` : String(year);
 const CERT_WORD = { exact: "", about: "about ", before: "before ", after: "after " };
-// Short words for a stored value, e.g. "about May 1780"; the old ISO text for exact dates.
-export function dateLabel(s) { const p = decodeDate(s); if (p.bad) return p.bad; if (!p.year) return ""; return p.cert === "exact" ? String(s).trim() : `${CERT_WORD[p.cert]}${plainDate({ ...p, day: p.cert === "about" ? "" : p.day })}`; }
+// Short words for a stored value, e.g. "about May 1780"; "May 1777" for an exact one.
+export function dateLabel(s) { const p = decodeDate(s); if (p.bad) return p.bad; if (!p.year) return ""; return `${CERT_WORD[p.cert]}${plainDate({ ...p, day: p.cert === "about" ? "" : p.day })}`; }
 // The range in words, e.g. "About 1780 is treated as January 1, 1778 to December 31, 1782."
 export function rangeWords(s) {
   const p = decodeDate(s); if (p.bad || !p.year || dateProblem(p)) return "";

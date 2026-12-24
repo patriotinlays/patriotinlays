@@ -5443,7 +5443,12 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "census-bridge",
+        "lineage-matrix",
         "partial:glossary",
+        "records-by-state",
+        "same-name",
+        "substitute-evidence",
         "tool:tool-b.js"
       ],
       "notes": "",
@@ -5462,7 +5467,12 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
-        "partial:glossary"
+        "census-bridge",
+        "lineage-matrix",
+        "partial:glossary",
+        "records-by-state",
+        "same-name",
+        "substitute-evidence"
       ],
       "notes": "",
       "source_scope": "national"
@@ -5683,7 +5693,6 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
-        "records-by-state",
         "tool:places.js"
       ],
       "notes": "",
@@ -7249,6 +7258,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "records-by-state",
         "tool:places.js"
       ],
       "notes": "",
@@ -7267,6 +7277,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "records-by-state",
         "tool:places.js"
       ],
       "notes": "",
@@ -7379,62 +7390,6 @@
       ],
       "notes": "",
       "source_scope": "national"
-    },
-    {
-      "claim_id": "ny-lib-capitol-fire",
-      "claim_text": "Many New York Revolutionary War records were destroyed in the 1911 Capitol fire.",
-      "source_url": "https://nysl.nysed.gov/genealogy/precivil",
-      "source_title": "New York State Library — Military records before the Civil War",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "although many of those records were destroyed in the Capitol fire of 1911",
-      "page_ref": null,
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
-      "used_on": [
-        "records-by-state",
-        "tool:places.js"
-      ],
-      "notes": "",
-      "source_scope": "state"
-    },
-    {
-      "claim_id": "ny-lib-roster",
-      "claim_text": "New York in the Revolution as Colony and State includes an alphabetical roster of state troops drawn from muster rolls.",
-      "source_url": "https://nysl.nysed.gov/genealogy/precivil",
-      "source_title": "New York State Library — Military records before the Civil War",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "This work includes an alphabetical roster of State troops and other details extracted from muster rolls.",
-      "page_ref": null,
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
-      "used_on": [
-        "records-by-state",
-        "tool:places.js"
-      ],
-      "notes": "",
-      "source_scope": "state"
-    },
-    {
-      "claim_id": "ny-lib-pension-not-held",
-      "claim_text": "The pension and bounty-land warrant files indexed in that work are not in the New York State Library.",
-      "source_url": "https://nysl.nysed.gov/genealogy/precivil",
-      "source_title": "New York State Library — Military records before the Civil War",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-10-31",
-      "quote_excerpt": "The pension and bounty land warrant files indexed in this book are not in the New York State Library.",
-      "page_ref": null,
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
-      "used_on": [
-        "tool:places.js"
-      ],
-      "notes": "",
-      "source_scope": "state"
     },
     {
       "claim_id": "ny-vital-1880-1881",
@@ -8413,6 +8368,337 @@
       ],
       "notes": "",
       "source_scope": "state"
+    },
+    {
+      "claim_id": "dar-grs-outage",
+      "claim_text": "DAR says its Genealogical Research System (GRS) is temporarily unavailable.",
+      "source_url": "https://www.dar.org/discover/notice-regarding-dar-online-services",
+      "source_title": "DAR — Notice Regarding DAR Online Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The DAR Genealogical Research System (GRS), eMembership, Prospective Member Database (PMD), Chapter and State Reports, Chapter Master Reports, and certain other online services remain temporarily unavailable.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap",
+        "records-by-state",
+        "tool:patriot.js",
+        "tool:tool-b.js"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-grs-pension-index",
+      "claim_text": "DAR's GRS includes the Patriot Records Project Index and the Revolutionary War Pension Index.",
+      "source_url": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+      "source_title": "DAR — Using the Genealogical Research System (GRS)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the corresponding Patriot Records Project Index and images, the Revolutionary War Pension Index",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap",
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "nysa-1911-fire",
+      "claim_text": "Most New York state records of Continental Line and militia service were damaged or destroyed in the 1911 Capitol fire.",
+      "source_url": "https://www.archives.nysed.gov/research/military-service-records-pathfinder",
+      "source_title": "New York State Archives — Military Service Records Pathfinder",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Most state records relating to Continental Line and militia service were damaged or destroyed in the 1911 New York State Capitol building fire.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state",
+        "tool:places.js"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nysa-a0200-abstracted",
+      "claim_text": "The Revolutionary War Accounts and Claims (A0200) were abstracted and indexed before the fire in New York in the Revolution as Colony and State.",
+      "source_url": "https://www.archives.nysed.gov/research/military-service-records-pathfinder",
+      "source_title": "New York State Archives — Military Service Records Pathfinder",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "were abstracted and indexed prior to the fire in New York in the Revolution as Colony and State",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state",
+        "tool:places.js"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nysa-a0200-what",
+      "claim_text": "New York's A0200 records document the service of, and pay due to, soldiers and others who supplied the state during the war.",
+      "source_url": "https://www.archives.nysed.gov/research/series-overview-A0200",
+      "source_title": "New York State Archives — Index to the Revolutionary War Accounts and Claims (A0200)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The records document the service of and compensation due to soldiers and others who provided goods or services to the State during the war.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nysa-a0447-grants",
+      "claim_text": "New York's A0447 covers land grants based on bounty rights first issued to officers and soldiers of the New York Continental regiments.",
+      "source_url": "https://www.archives.nysed.gov/research/series-overview-A0447",
+      "source_title": "New York State Archives — Index to Military Patents (A0447)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Grants were made to individuals holding land bounty rights originally issued to commissioned officers and private soldiers who served in New York Continental regiments during the Revolutionary War.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state",
+        "tool:places.js"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nysa-a0447-british",
+      "claim_text": "New York's A0447 also includes land grants to British veterans of the Seven Years' War.",
+      "source_url": "https://www.archives.nysed.gov/research/series-overview-A0447",
+      "source_title": "New York State Archives — Index to Military Patents (A0447)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Series also includes records of land grants to demobilize British officers and private soldiers who had served in America during the Seven Years' War.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nysl-digitized",
+      "claim_text": "The New York State Library lists Revolutionary War publications it has digitized.",
+      "source_url": "https://nysl.nysed.gov/scandocs/revolution",
+      "source_title": "New York State Library — American Revolutionary War, 1775-1783 (digitized books)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "publications that have been digitized from items/volumes in the New York State Library's collection",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "msa-s1422-what",
+      "claim_text": "Maryland's S1422 is a card index to pay abstracts, muster rolls, military returns and bounty lists, among other papers.",
+      "source_url": "https://guide.msa.maryland.gov/pages/series.aspx?ID=S1422",
+      "source_title": "Maryland State Archives — Revolutionary War Papers, Index (S1422)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Card index to pay abstracts, muster rolls, military returns, bounty lists, ships' manifests, and Association of Freemen signers",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "msa-s1423-what",
+      "claim_text": "Maryland's S1423 is a card index to state financial records from the Revolution; not all of them concern military service.",
+      "source_url": "https://guide.msa.maryland.gov/pages/series.aspx?ID=S1423",
+      "source_title": "Maryland State Archives — Revolutionary War Records, Index (S1423)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Card index to financial records created by various state agencies during and immediately following the Revolution. Not all accounts concern military service.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "lva-state-pensions",
+      "claim_text": "The Library of Virginia has images of 646 state pension files.",
+      "source_url": "https://lva-virginia.libguides.com/revolutionary-pensions",
+      "source_title": "Library of Virginia — Revolutionary War Virginia State Pensions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "This collection of 646 pension files provides digital images of the documents submitted for pension claims",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "lva-state-pensions-only",
+      "claim_text": "The Library of Virginia's state pension collection holds only state pension records.",
+      "source_url": "https://lva-virginia.libguides.com/revolutionary-pensions",
+      "source_title": "Library of Virginia — Revolutionary War Virginia State Pensions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Only state pension records are in this collection",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "unh-rev-rolls",
+      "claim_text": "The University of New Hampshire has published rolls of New Hampshire's Revolutionary War soldiers online.",
+      "source_url": "https://scholars.unh.edu/revolutionary_rolls/",
+      "source_title": "University of New Hampshire — Revolutionary Rolls (State and Provincial Papers of New Hampshire)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Rolls and documents relating to soldiers in the revolutionary war",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "third-party"
+    },
+    {
+      "claim_id": "ky-warrants-4748",
+      "claim_text": "Kentucky's database covers 4,748 bounty-land warrants Virginia issued to Revolutionary War veterans.",
+      "source_url": "https://www.sos.ky.gov/land/military/revwar/Pages/default.aspx",
+      "source_title": "Kentucky Secretary of State — Revolutionary War Warrants Database",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "4,748 bounty land warrants issued by Virginia to veterans of the Revolutionary War",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "ky-warrants-search",
+      "claim_text": "Kentucky's warrants can be searched by the veteran's name.",
+      "source_url": "https://www.sos.ky.gov/land/military/revwar/Pages/default.aspx",
+      "source_title": "Kentucky Secretary of State — Revolutionary War Warrants Database",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "by veteran's name, warrant number and immediate assignee",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nc-pay-vouchers",
+      "claim_text": "The State Archives of North Carolina's Treasurer's and Comptroller's Papers include Revolutionary pay vouchers, 1779-1782.",
+      "source_url": "https://archives.ncdcr.gov/about/america-250-state-archives",
+      "source_title": "State Archives of North Carolina — America 250 at the State Archives",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Treasurer’s and Comptroller’s Papers, Military Papers, Revolutionary Pay Vouchers, 1779-1782",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-rev-digitized",
+      "claim_text": "The Pennsylvania State Archives' overview gives roll numbers for records that have been digitized.",
+      "source_url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
+      "source_title": "Pennsylvania State Archives (PHMC) — Revolutionary War Overview",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "(digitized rolls 4444-4497)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-roa",
+      "claim_text": "NSCDA's Register of Ancestors lists more than 10,000 eligible ancestors from its 13 Colonial State Societies.",
+      "source_url": "https://nscda.org/register-of-ancestors/",
+      "source_title": "NSCDA — Register of Ancestors",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "lists eligible ancestors from the 13 Colonial State Societies and includes over 10,000 ancestors",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "national"
     }
   ]
 }

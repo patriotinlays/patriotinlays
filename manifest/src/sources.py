@@ -101,6 +101,20 @@ SOURCES = {
  # Dec 23, 2026: Records By State expansion (Maine State Archives digital archive; Vermont State Archives collection guide).
  "ME_RW_LAND": ("https://digitalarchives.maine.gov/collection/2633/revolutionary-war-land-grant-application-records", "Maine State Archives Digital Archives — Revolutionary War Land Grant Application Records", "me_rw_land.html"),
  "VT_STEVENS": ("https://outside.vermont.gov/dept/sos/VSARA/Publications/Vermont_StevensCollection_Guide_pub.pdf", "Vermont State Archives and Records Administration — A Guide to the Henry Stevens, Sr. Collection at the Vermont State Archives", "vt_stevens.pdf"),
+ # Dec 24, 2026: Records By State portals and the DAR outage pages.
+ "DAR_GRS": ("https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs", "DAR — Using the Genealogical Research System (GRS)", "dar_grs.html"),
+ "DAR_NOTICE": ("https://www.dar.org/discover/notice-regarding-dar-online-services", "DAR — Notice Regarding DAR Online Services", "dar_notice.html"),
+ "NYSA_PATH": ("https://www.archives.nysed.gov/research/military-service-records-pathfinder", "New York State Archives — Military Service Records Pathfinder", "nysa_path.html"),
+ "NYSA_A0200": ("https://www.archives.nysed.gov/research/series-overview-A0200", "New York State Archives — Index to the Revolutionary War Accounts and Claims (A0200)", "nysa_a0200.html"),
+ "NYSA_A0447": ("https://www.archives.nysed.gov/research/series-overview-A0447", "New York State Archives — Index to Military Patents (A0447)", "nysa_a0447.html"),
+ "NYSL_BOOKS": ("https://nysl.nysed.gov/scandocs/revolution", "New York State Library — American Revolutionary War, 1775-1783 (digitized books)", "nysl_books.html"),
+ "MSA_S1422": ("https://guide.msa.maryland.gov/pages/series.aspx?ID=S1422", "Maryland State Archives — Revolutionary War Papers, Index (S1422)", "msa_s1422.html"),
+ "MSA_S1423": ("https://guide.msa.maryland.gov/pages/series.aspx?ID=S1423", "Maryland State Archives — Revolutionary War Records, Index (S1423)", "msa_s1423.html"),
+ "LVA_PENS": ("https://lva-virginia.libguides.com/revolutionary-pensions", "Library of Virginia — Revolutionary War Virginia State Pensions", "lva_pens.html"),
+ "UNH_ROLLS": ("https://scholars.unh.edu/revolutionary_rolls/", "University of New Hampshire — Revolutionary Rolls (State and Provincial Papers of New Hampshire)", "unh_rolls.html"),
+ "KY_WARRANTS": ("https://www.sos.ky.gov/land/military/revwar/Pages/default.aspx", "Kentucky Secretary of State — Revolutionary War Warrants Database", "ky_warrants.html"),
+ "NC_250": ("https://archives.ncdcr.gov/about/america-250-state-archives", "State Archives of North Carolina — America 250 at the State Archives", "nc_250.html"),
+ "NSCDA_ROA": ("https://nscda.org/register-of-ancestors/", "NSCDA — Register of Ancestors", "nscda_roa.html"),
 }
 
 # ---- t127u standing rule: every source is tagged by who publishes it. ----
@@ -126,3 +140,4 @@ SCOPE.update({
     # t193: SAR/DAR national pages; everything else on the hire-a-pro guide and the Cloudflare page is third-party.
     "SAR_RESEARCH_CONTACT": "national", "DAR_LIB_SEARCHSVC": "national", "SAR_LIB_RESEARCH": "national",
     "ICAPGEN_COST": "third-party", "MAYFLOWER_RS": "third-party", "LLC_LINEAGE": "third-party", "BCG_HOME": "third-party", "BCG_ABOUT": "third-party", "APG_ABOUT": "third-party", "ICAPGEN_FIND": "third-party", "CF_WA": "third-party"})
+SCOPE.update({"DAR_GRS": "national", "DAR_NOTICE": "national", "NYSA_PATH": "state", "NYSA_A0200": "state", "NYSA_A0447": "state", "NYSL_BOOKS": "state", "MSA_S1422": "state", "MSA_S1423": "state", "LVA_PENS": "state", "UNH_ROLLS": "third-party", "KY_WARRANTS": "state", "NC_250": "state", "NSCDA_ROA": "national"})

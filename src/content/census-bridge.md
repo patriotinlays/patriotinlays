@@ -21,7 +21,10 @@ The 1810 census, for example, used brackets such as "of sixteen, and under twent
 NARA's guidance is that these brackets let you track a head of household from one census to the next, especially when other men share the name. [[claim:nara-census-ballpark]]
 Any family composition you infer from them has to be confirmed from other records. [[claim:nara-census-confirm]]
 
-The 1850 and 1860 free-population schedules name each household member; enslaved people were counted on separate schedules, generally without names. [[claim:nara-1850-free-names]] [[claim:nara-1850-slave-schedule]] [[claim:nara-1860-free-names]] [[claim:nara-1860-slave-schedule]] The 1870 census names every household member. [[claim:nara-1870-every]] NSCDA's South Carolina society's standards say the 1850–1870 censuses do not state relationships and treat them as supporting evidence only. [[claim:nscda-census-1850-1870]] SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]]
+The 1850 and 1860 free-population schedules name each household member; enslaved people were counted on separate schedules, generally without names. [[claim:nara-1850-free-names]] [[claim:nara-1850-slave-schedule]] [[claim:nara-1860-free-names]] [[claim:nara-1860-slave-schedule]] The 1870 census names every household member. [[claim:nara-1870-every]]
+
+NSCDA is The National Society of the Colonial Dames of America, another lineage society. [[claim:nscda-name-national]] [[claim:nscda-members-colonial]] NSCDA's South Carolina society's standards say the 1850–1870 censuses do not state relationships and treat them as supporting evidence only. [[claim:nscda-census-1850-1870]] SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]]
+
 The same standards consider them case by case or as part of a body of evidence. [[claim:nscda-census-case]]
 DAR lists census records from 1850 or later as usually acceptable, evaluated in the context of the whole lineage. [[claim:dar-usually-acceptable]]
 
@@ -61,6 +64,7 @@ Use this as a checklist for each candidate household. It is arithmetic, not a so
 NARA's Prologue magazine describes Daniel Ide, whose parents were not in a published family genealogy. An affidavit in a relative's pension file closed the gap: Daniel swore it on March 1, 1839. [[claim:prologue-ide-affidavit]]
 His stated age of 56 gave a birth year of 1783, which matched his death record. [[claim:prologue-ide-age]]
 The file was easy to miss because the relative had served from Massachusetts, not from Vermont where the family lived. [[claim:prologue-ide-ma]]
+
 The lesson for the bridge: search the pension files of every man of the surname in the area, not only the one you think is the father.
 
 ## Dates you can estimate along the way

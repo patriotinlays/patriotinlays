@@ -24,6 +24,15 @@ export function classifyFailure({ status, errorMessage = "", quoteMissing = fals
   return { kind: "ok", fallbackEligible: false };
 }
 
+// Browser checks (manifest/browser-checks.json): a listed page that answers the checker with 403 but loads in a normal
+// browser may rest on a recorded reading of it in a browser for 90 days. 403 only; it must cover every quote in use.
+// It never changes the "last checked" date shown on the site.
+export const BROWSER_CHECK_MAX_DAYS = 90;
+export function browserCheckFor(store, url, quotes = null) {
+  const b = store?.sources?.[url]; if (!b || !Number.isFinite(Date.parse(b.checkedAt))) return null;
+  return quotes && !quotes.every((q) => (b.quotes || []).includes(q)) ? null : b.checkedAt;
+}
+
 export function lastPassAgeDays(lastPassedAt, now = new Date()) {
   if (!lastPassedAt) return null;
   const t = Date.parse(lastPassedAt);
@@ -31,7 +40,7 @@ export function lastPassAgeDays(lastPassedAt, now = new Date()) {
   return (now.getTime() - t) / 864e5;
 }
 
-export function decideSourceCheck({ status, errorMessage = "", quoteMissing = false, lastPassedAt = null, now = new Date() } = {}) {
+export function decideSourceCheck({ status, errorMessage = "", quoteMissing = false, lastPassedAt = null, browserCheckedAt = null, now = new Date() } = {}) {
   if (!quoteMissing && status === 200) {
     return { outcome: "pass", updateLastPassed: true, warning: null, error: null };
   }
@@ -44,6 +53,12 @@ export function decideSourceCheck({ status, errorMessage = "", quoteMissing = fa
     return { outcome: "block", updateLastPassed: false, warning: null, error: why, failureKind: fail.kind };
   }
   const age = lastPassAgeDays(lastPassedAt, now);
+  const bAge = fail.kind === "http_403" ? lastPassAgeDays(browserCheckedAt, now) : null;
+  if (age != null && age >= maxFallbackDays(fail.kind) && bAge != null && bAge >= 0 && bAge < BROWSER_CHECK_MAX_DAYS) {
+    const endsAt = new Date(Date.parse(browserCheckedAt) + BROWSER_CHECK_MAX_DAYS * 864e5).toISOString();
+    return { outcome: "fallback", updateLastPassed: false, error: null, failureKind: fail.kind, lastPassedAt, maxDays: BROWSER_CHECK_MAX_DAYS, fallbackEndsAt: endsAt, browserCheckedAt,
+      warning: `FALLBACK: HTTP 403 to the checker; accepted on a recorded browser reading. browserChecked=${browserCheckedAt}; ageDays=${bAge.toFixed(2)}; lastPassed=${lastPassedAt}; read it again in a browser before ${chicagoISO(new Date(endsAt))}.` };
+  }
   if (age == null) {
     return { outcome: "block", updateLastPassed: false, warning: null, error: `${fail.kind}: unreachable and no successful last-pass record`, failureKind: fail.kind };
   }

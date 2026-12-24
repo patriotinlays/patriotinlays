@@ -1,4 +1,4 @@
-import { classifyFailure, decideSourceCheck, lastPassAgeDays, FALLBACK_MAX_DAYS, UNREACHABLE_MAX_DAYS, maxFallbackDays, fallbackEndsAt, loadLastPassed, recordPass } from "./lib/source-pass.mjs";
+import { classifyFailure, decideSourceCheck, lastPassAgeDays, FALLBACK_MAX_DAYS, UNREACHABLE_MAX_DAYS, maxFallbackDays, fallbackEndsAt, loadLastPassed, recordPass, browserCheckFor, BROWSER_CHECK_MAX_DAYS } from "./lib/source-pass.mjs";
 import { chicagoISO } from "./lib/chicago-date.mjs";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -70,6 +70,17 @@ t("lastPassAgeDays null when missing", lastPassAgeDays(null, now) == null);
   t("fallback HOLDS a claim moved to another source", r4.held.length === 1 && /different source/.test(r4.held[0].reason));
   const r5 = checkFallbackClaims([{ ...old, used_on: ["census-bridge", "substitute-evidence", "tool:tool-b.js"] }], loadClaimMatches(f));
   t("fallback reports new uses of a matched claim (warning)", r5.newUses.length === 1 && r5.newUses[0].added.join() === "substitute-evidence,tool:tool-b.js"); }
+
+// ---- Browser checks: a listed 403 page may rest on a recorded browser reading for 90 days ----
+{ const at = (d) => new Date(Date.parse(fresh) + d * 864e5), browser = fresh, passed = stale;
+  const d = (o) => decideSourceCheck({ status: 403, lastPassedAt: passed, browserCheckedAt: browser, now: at(40), ...o });
+  t("browser check: a 403 page past its 30 days is accepted on a browser reading under 90 days old, with a warning, and the last-pass date is not refreshed", d({}).outcome === "fallback" && /browser reading/.test(d({}).warning) && d({}).lastPassedAt === passed && !d({}).updateLastPassed);
+  t("browser check: runs out at 90 days", BROWSER_CHECK_MAX_DAYS === 90 && d({ now: at(89.9) }).outcome === "fallback" && d({ now: at(90) }).outcome === "block");
+  t("browser check: never helps a 404, a changed quote, a certificate error, a missing or future-dated reading, or a page that never passed", d({ status: 404 }).outcome === "block" && d({ status: 200, quoteMissing: true }).outcome === "block"
+    && d({ status: "error", errorMessage: "UNABLE_TO_VERIFY_LEAF_SIGNATURE" }).outcome === "block" && d({ browserCheckedAt: null }).outcome === "block" && d({ browserCheckedAt: at(50).toISOString() }).outcome === "block" && d({ lastPassedAt: null }).outcome === "block");
+  const store = JSON.parse(readFileSync(new URL("../manifest/browser-checks.json", import.meta.url), "utf8")); const urls = Object.keys(store.sources); const claims = JSON.parse(readFileSync(new URL("../manifest/claims.json", import.meta.url), "utf8")).claims;
+  t("browser check: only listed pages count, and every quote in use must have been read", browserCheckFor(store, "https://other.example/") === null && urls.every((u) => browserCheckFor(store, u, claims.filter((c) => c.source_url === u).map((c) => c.quote_excerpt))) && browserCheckFor(store, urls[0], ["a quote nobody read"]) === null);
+  t("browser check: Rhode Island is the only page listed", urls.length === 1 && urls[0].startsWith("https://sosri.access.preservica.com/")); }
 
 console.log(`Source-pass rules: ${ok}/${ok + fail} passed.`);
 process.exit(fail ? 1 : 0);

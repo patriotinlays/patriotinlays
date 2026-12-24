@@ -1,5 +1,5 @@
 {
-  "builtAt": "Thu Dec 24 2026 11:12:09 GMT-0600 (Central Standard Time)",
+  "builtAt": "Thu Dec 24 2026 14:12:10 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
@@ -29,7 +29,7 @@
       "slug": "guides/lineage-proof-roadmap",
       "date": "2026-11-05",
       "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
-      "sources": 27
+      "sources": 29
     },
     {
       "slug": "guides/patriot-or-loyalist",
@@ -53,7 +53,7 @@
       "slug": "guides/records-by-state",
       "date": "2026-11-05",
       "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
-      "sources": 33
+      "sources": 46
     },
     {
       "slug": "guides/same-name",
@@ -101,8 +101,8 @@
       "description": "Connect an ancestor named in the 1850 census to a Revolutionary-era household listed only by its head, using age brackets, pension clues and supporting records.",
       "cornerstone": "6",
       "path": "/guides/census-bridge/",
-      "words": 884,
-      "claims": 56,
+      "words": 898,
+      "claims": 58,
       "sources": 19,
       "tools": [
         "lineage-matrix"
@@ -125,8 +125,8 @@
       "description": "Organize the evidence for each generation of a DAR or SAR line in your browser, flag conflicts, and print a gap report.",
       "tool": "lineage-matrix",
       "path": "/tools/lineage-matrix/",
-      "words": 1455,
-      "claims": 68,
+      "words": 1430,
+      "claims": 70,
       "sources": 21,
       "tools": [
         "lineage-matrix"
@@ -138,9 +138,9 @@
       "description": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
       "cornerstone": "1",
       "path": "/guides/lineage-proof-roadmap/",
-      "words": 1264,
-      "claims": 91,
-      "sources": 27,
+      "words": 1309,
+      "claims": 94,
+      "sources": 29,
       "tools": [
         "lineage-matrix"
       ]
@@ -190,9 +190,9 @@
       "description": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
       "cornerstone": "4",
       "path": "/guides/records-by-state/",
-      "words": 1389,
-      "claims": 96,
-      "sources": 33,
+      "words": 1742,
+      "claims": 115,
+      "sources": 46,
       "tools": [
         "patriot"
       ]
@@ -203,8 +203,8 @@
       "description": "A disambiguation checklist for proving that a Revolutionary War record belongs to your ancestor and not to someone else with the same name.",
       "cornerstone": "8",
       "path": "/guides/same-name/",
-      "words": 763,
-      "claims": 46,
+      "words": 777,
+      "claims": 48,
       "sources": 15,
       "tools": [
         "lineage-matrix"
@@ -216,8 +216,8 @@
       "description": "What to use when a generation has no birth record, era by era, and how lineage societies weigh substitutes.",
       "cornerstone": "2",
       "path": "/guides/substitute-evidence/",
-      "words": 986,
-      "claims": 68,
+      "words": 1003,
+      "claims": 70,
       "sources": 19,
       "tools": [
         "lineage-matrix"
@@ -229,7 +229,7 @@
       "description": "See which federal Revolutionary War widow pension and bounty-land laws (1836 to 1878) a widow's marriage date and her husband's service fit, and where her pension file would be kept, so you can request it.",
       "tool": "widow",
       "path": "/tools/widow-pension-checker/",
-      "words": 1556,
+      "words": 1545,
       "claims": 82,
       "sources": 18,
       "tools": [

@@ -39,24 +39,33 @@ Each law had its own rules, though, and it's hard to tell from the law books whi
 The 1836 act required the widow to have married the veteran before his last period of service expired. [[claim:nara-act-1836]]
 It relied on the service rules of the 1832 act, which covered veterans with at least 6 months of service. [[claim:nara-act-1832]]
 The 1832 act covered service in the Continental Line or State troops, volunteers or militia. [[claim:nara-act-1832-categories]] Naval and marine officers and enlisted men were also included. [[claim:nara-act-1832-navy]]
+
 The checker tests the 1836 marriage date, the 6 months and his kind of service against those categories; if you don't give his kind of service, the 1836 law stays "Still possible". [[claim:nara-act-1832-categories]]
 The 1836 act paid the widow only while she stayed unmarried. [[claim:stat-1836-unmarried]]
+
 The 1838 act granted 5-year pensions to widows married before January 1, 1794. [[claim:nara-act-1838]]
 The 1838 act's own text adds two rules: his service had to be the kind described in the act of June 7, 1832, and the marriage had to come after his last period of service ended. [[claim:stat-1838-1832-service]] [[claim:stat-1838-after-service]]
+
 So the checker asks about his months and kind of service for the 1838 law too, and a marriage before his service ended rules the 1838 law out (that widow falls under the 1836 law instead). [[claim:stat-1838-after-service]] [[claim:nara-act-1836]]
 The 1838 pension stopped if she married again. [[claim:stat-1838-remarriage]]
+
 The July 1848 act granted life pensions to widows married before January 2, 1800. [[claim:nara-act-1848]]
 Its own text names the service it covered: the Continental line, State troops, volunteers, militia or the naval service. [[claim:stat-1848-service]]
 It was paid during her widowhood, and a widow already receiving a pension could not get a further one under it. [[claim:stat-1848-widowhood]] [[claim:stat-1848-no-second]]
+
 Acts in 1853 and 1855 removed the marriage-date restrictions. [[claim:nara-act-1853-1855]]
 The 1853 act's own text covered widows of officers, non-commissioned officers, musicians and privates of the Revolutionary army who were married after January 1800. [[claim:stat-1853-army]] [[claim:stat-1853-after-1800]]
 They were pensioned in the same manner as widows married before that date. [[claim:stat-1853-same-manner]]
 The Act of February 28, 1855 (ch. 126, sec. 3, 10 Stat. 616) did the same for widows of navy officers, marines and mariners of the Revolutionary War married since January 1, 1800, in the same manner as army widows under the 1853 act. [[claim:stat-1855feb-navy]] [[claim:stat-1855feb-1800]] [[claim:stat-1855feb-same]]
+
 So the checker tests the marriage date and his kind of service for both laws. The 1853 text doesn't say whether militia service counted as the Revolutionary army, so for militia the 1853 law stays "Still possible" and the checker suggests asking your society's registrar. [[claim:stat-1853-army]]
+
 The 1878 act covered widows of soldiers who served as few as 14 days or were in any engagement. [[claim:nara-act-1878]] [[claim:stat-1878-14-days-a]] [[claim:stat-1878-14-days-b]]
 The act also says that widows' pensions ended if they married again, and that it did not apply to anyone already receiving a pension of $8 a month or more. [[claim:stat-1878-remarriage]] [[claim:stat-1878-eight-dollars]]
+
 The March 1855 bounty-land act covered veterans with as few as 14 days of service, and their widows and minor children. [[claim:nara-bounty-1855]]
 Its own text says no warrant was issued for under 14 days of service unless he was actually in a battle, and it extended the act to Revolutionary War soldiers, their widows and minor children. [[claim:stat-1855-14-days]] [[claim:stat-1855-revwar]]
+
 It also required militia, volunteers or State troops to have been regularly mustered, with the service paid by the United States, and it refused a warrant if the muster rolls showed he deserted or was dishonorably discharged. [[claim:stat-1855-mustered]] [[claim:stat-1855-deserted]]
 A widow who had married again could still get the warrant if she was a widow when she applied. [[claim:stat-1855-widow-at-application]]
 
@@ -72,8 +81,8 @@ The checker shows what your answers allow it to check and labels what stays open
 - "Still possible: need …": Nothing rules this law out yet; the missing detail is listed. The result names what would settle it, and the answer line names the one question that settles the most laws, with a link to each box that answers it.
 - "Can't check here": This tool doesn't cover this law's rules; ask a registrar. The result says what to do next, such as reading the widow's own pension papers or asking your society's registrar.
 
-## Where did the service-date check go?
+## Checking a patriot's service dates
 
-Typing a patriot's service dates on their own told you little, so that check now lives in the patriot step of the [Lineage Evidence Matrix](/tools/lineage-matrix/). There it checks your patriot's dates against the period DAR accepts for your patriot's type of service [[claim:dar-window-core]], points you to the records for your patriot's state and type of service, and can pass your patriot's service end date to this checker.
+To check a patriot's service dates, use the patriot step of the [Lineage Evidence Matrix](/tools/lineage-matrix/). There it checks your patriot's dates against the period DAR accepts for your patriot's type of service [[claim:dar-window-core]], points you to the records for your patriot's state and type of service, and can pass your patriot's service end date to this checker.
 
 Related guides: [How to Read a Pension File](/guides/read-pension-file/), [Bounty Land Warrants](/guides/bounty-land-warrants/).

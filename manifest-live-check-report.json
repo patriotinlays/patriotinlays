@@ -1,7 +1,7 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Thu Dec 24 2026 11:10:18 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Thu Dec 24 2026 14:11:02 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -20,8 +20,8 @@
       "unmarked": 0
     },
     "src/content/census-bridge.md": {
-      "units": 60,
-      "marked": 28,
+      "units": 62,
+      "marked": 30,
       "unmarked": 0
     },
     "src/content/hire-a-pro.md": {
@@ -31,12 +31,12 @@
     },
     "src/content/lineage-matrix.md": {
       "units": 75,
-      "marked": 31,
+      "marked": 33,
       "unmarked": 0
     },
     "src/content/lineage-proof-roadmap.md": {
-      "units": 84,
-      "marked": 47,
+      "units": 87,
+      "marked": 50,
       "unmarked": 0
     },
     "src/content/patriot-or-loyalist.md": {
@@ -55,18 +55,18 @@
       "unmarked": 0
     },
     "src/content/records-by-state.md": {
-      "units": 69,
-      "marked": 50,
+      "units": 75,
+      "marked": 55,
       "unmarked": 0
     },
     "src/content/same-name.md": {
-      "units": 46,
-      "marked": 17,
+      "units": 48,
+      "marked": 19,
       "unmarked": 0
     },
     "src/content/substitute-evidence.md": {
-      "units": 56,
-      "marked": 28,
+      "units": 58,
+      "marked": 30,
       "unmarked": 0
     },
     "src/content/widow-pension-checker.md": {
@@ -120,12 +120,12 @@
       "unmarked": 0
     },
     "src/partials/limits-matrix.md": {
-      "units": 7,
+      "units": 8,
       "marked": 1,
       "unmarked": 0
     },
     "src/partials/limits-widow.md": {
-      "units": 7,
+      "units": 8,
       "marked": 0,
       "unmarked": 0
     },
@@ -145,10 +145,10 @@
       "unmarked": 0
     }
   },
-  "sentences": 1099,
-  "markedSentences": 540,
-  "manifestClaims": 450,
-  "referencedClaims": 450,
+  "sentences": 1116,
+  "markedSentences": 556,
+  "manifestClaims": 465,
+  "referencedClaims": 465,
   "links": [
     {
       "url": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
@@ -431,7 +431,7 @@
     {
       "url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
       "status": 200,
-      "quotesFound": 4,
+      "quotesFound": 5,
       "quotesMissing": 0
     },
     {
@@ -566,7 +566,24 @@
       "failureKind": "http_403",
       "claimsCoveredByEarlierMatch": 2,
       "claimsHeld": [],
-      "newUses": []
+      "newUses": [
+        {
+          "claim_id": "ri-pres-transcripts",
+          "added": [
+            "records-by-state"
+          ],
+          "matchedAt": "2026-12-02T13:15:04.041Z",
+          "reason": "new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state"
+        },
+        {
+          "claim_id": "ri-pres-first-regiment",
+          "added": [
+            "records-by-state"
+          ],
+          "matchedAt": "2026-12-02T13:15:04.041Z",
+          "reason": "new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state"
+        }
+      ]
     },
     {
       "url": "https://blog.dar.org/using-ancestor-tab-grs",
@@ -590,12 +607,6 @@
       "url": "https://www.archives.gov/research/military/army/pensions",
       "status": 200,
       "quotesFound": 1,
-      "quotesMissing": 0
-    },
-    {
-      "url": "https://nysl.nysed.gov/genealogy/precivil",
-      "status": 200,
-      "quotesFound": 3,
       "quotesMissing": 0
     },
     {
@@ -717,6 +728,84 @@
       "status": 200,
       "quotesFound": 1,
       "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/discover/notice-regarding-dar-online-services",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.archives.nysed.gov/research/military-service-records-pathfinder",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.archives.nysed.gov/research/series-overview-A0200",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.archives.nysed.gov/research/series-overview-A0447",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://nysl.nysed.gov/scandocs/revolution",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://guide.msa.maryland.gov/pages/series.aspx?ID=S1422",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://guide.msa.maryland.gov/pages/series.aspx?ID=S1423",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://lva-virginia.libguides.com/revolutionary-pensions",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://scholars.unh.edu/revolutionary_rolls/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sos.ky.gov/land/military/revwar/Pages/default.aspx",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://archives.ncdcr.gov/about/america-250-state-archives",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://nscda.org/register-of-ancestors/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
     }
   ],
   "plainLinks": [
@@ -747,17 +836,24 @@
     "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2021/02/26/why-was-his-service-removed: Node fetch got 403/429; verified with curl instead",
-    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=49.02; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=49.15; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
     "https://www.dar.org/library/search.cfm: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/library/collections/dar-lineage-resources: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/chapter-locator: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/how-join: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/what-dar: Node fetch got 403/429; verified with curl instead",
-    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=22.16; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
+    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=22.29; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
+    "NEW USE ri-pres-transcripts: https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/ is on fallback; quote matched 2026-12-02T13:15:04.041Z but new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state were never read against the page. Review or hold back.",
+    "NEW USE ri-pres-first-regiment: https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/ is on fallback; quote matched 2026-12-02T13:15:04.041Z but new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state were never read against the page. Review or hold back.",
     "https://blog.dar.org/using-ancestor-tab-grs: Node fetch got 403/429; verified with curl instead",
-    "https://nysl.nysed.gov/genealogy/precivil: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://nysl.nysed.gov/genealogy/vitrec: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://www.dar.org/library/services/search-services: Node fetch got 403/429; verified with curl instead",
+    "https://www.dar.org/discover/notice-regarding-dar-online-services: Node fetch got 403/429; verified with curl instead",
+    "https://www.dar.org/research/genealogy-resources/using-genealogical-research-system-grs: Node fetch got 403/429; verified with curl instead",
+    "https://www.archives.nysed.gov/research/military-service-records-pathfinder: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
+    "https://www.archives.nysed.gov/research/series-overview-A0200: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
+    "https://www.archives.nysed.gov/research/series-overview-A0447: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
+    "https://nysl.nysed.gov/scandocs/revolution: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run."
   ],
   "result": "PASSED"

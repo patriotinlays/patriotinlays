@@ -87,12 +87,15 @@ function inline(text, ctx) {
   // t124u #10: "{{asof:claim-id}}" opens a sentence about a society's fees, file formats, review times or other rules with
   // "As of <date>," where <date> is that claim's source's last recorded live pass (manifest/source-last-passed.json).
   // A source with no record stops the build: a date is never invented.
-  s = s.replace(/\{\{asof:([a-z0-9-]+)\}\}/g, (_, id) => {
+  s = s.replace(/\{\{asof:([a-z0-9-]+)\}\}\s*/g, (_, id) => {
     const c = claims.get(id); if (!c) throw new Error(`build: asof: unknown claim ${id}`);
     // t127u: "As of [date]," only for official national or state sources, never chapter-local or third-party ones.
     if (!asofAllowed(c)) throw new Error(`build: asof ${id}: its source is ${c.source_scope || "untagged"}; the "As of" format is only for national or state sources`);
     const t = LAST_PASSED[c.source_url]; if (!(t && !Number.isNaN(Date.parse(t)))) throw new Error(`build: asof ${id}: no last-passed record for ${c.source_url}; run the live-source check (never invent a date)`);
-    ctx.asof = (ctx.asof || 0) + 1; return `As of <span data-asof="${esc(id)}">${longDate(t)}</span>,`;
+    // Each source is dated once per page, at its first dated sentence; repeats of the same source drop the prefix.
+    // The source list at the foot of the page still shows every source's own last-checked date.
+    ctx.asofSeen ||= new Set(); if (ctx.asofSeen.has(c.source_url)) return ""; ctx.asofSeen.add(c.source_url);
+    ctx.asof = (ctx.asof || 0) + 1; return `As of <span data-asof="${esc(id)}">${longDate(t)}</span>, `;
   });
   s = s.replace(/\s*\[\[claim:([a-z0-9-]+)\]\]/g, (_, id) => {
     const c = claims.get(id); if (!c) throw new Error(`build: unknown claim ${id}`);
@@ -105,7 +108,7 @@ function inline(text, ctx) {
 }
 const WIDOW_FULL = `<section class="tool" data-tool="widow" aria-labelledby="ta-h">
 <h2 id="ta-h">Use the checker</h2>
-<div class="howto"><p><strong>How this works.</strong> This checker does not search any records or databases. You type the marriage date and what you know about his service. It tests them against the date rules in the major federal widow pension and bounty-land laws, as the National Archives describes them, and shows the result law by law. Nothing you type leaves your device; it is saved only in this browser.</p>
+<div class="howto"><p><strong>How this works.</strong> This checker does not search any records or databases. Nothing you type leaves your device; it is saved only in this browser.</p>
 <p class="tool-actions"><button type="button" class="secondary" data-load-example>Load an example</button> <button type="button" class="secondary" data-from-worksheet>Fill in from my worksheet's patriot</button> <button type="button" class="secondary" data-clear="toolA" data-start-over>Clear the form</button></p>
 <p class="small" data-example-msg aria-live="polite">"Load an example" fills in a made-up couple so you can see a result right away. "Clear the form" empties the form and deletes this checker's saved data.</p><p class="small" data-worksheet-msg aria-live="polite"></p><p class="small saved-msg" data-saved-msg hidden></p></div>
 <h3 class="step"><span class="num">1</span> Type what you know about the widow and her husband</h3>
@@ -134,10 +137,10 @@ const PATRIOT_CARD = `<aside class="card" data-tool-card="patriot"><strong>Recor
 <p><a href="/tools/lineage-matrix/#tb-patriot">Open the patriot step</a> · <a href="/tools/widow-pension-checker/">Widow Pension Law Checker</a></p></aside>`;
 const TOOL_B_FULL = `<section class="tool" data-tool="lineage-matrix" aria-labelledby="tb-h"><h2 id="tb-h">Use the worksheet</h2>
 <p class="purpose" data-purpose><strong>What it's for:</strong> a to-do list of the records you still need for each generation, from you back to your patriot, and where to look for each one.</p>
-<div class="howto"><p><strong>How this works.</strong> This worksheet does not search any records or databases. You type in the records you already have for each person in your line. It shows what is still missing for each generation and where to look for it. Nothing you type leaves your device; it is saved only in this browser.</p>
+<div class="howto"><p><strong>How this works.</strong> This worksheet does not search any records or databases. Nothing you type leaves your device; it is saved only in this browser.</p>
 </div>
 <p class="form-note" data-form-note>You can skip any field for now and come back later. Rough dates and states are enough to start.</p>
-<div class="ws-start" data-ws-start><div class="ws-choices"><p class="ws-choice" data-ws-begin-wrap><button type="button" class="big" data-ws-begin>Start with just the patriot and me</button> <span class="small ws-rec">Recommended</span></p><p class="ws-choice"><button type="button" class="secondary" data-load-example>See a filled-in example</button></p></div><div data-name-checklist></div></div>
+<div class="ws-start" data-ws-start><div class="ws-choices"><p class="ws-choice" data-ws-begin-wrap><button type="button" class="big" data-ws-begin>Start with just the patriot and me</button> <span class="small ws-rec">Recommended</span></p><p class="ws-choice"><button type="button" class="secondary" data-load-example>See a filled-in example</button></p></div><p class="small" data-start-msg aria-live="polite"></p><div data-name-checklist></div></div>
 <div data-ws-body>
 <details class="ws-group" data-group="patriot" open><summary><h3 class="step" id="tb-patriot"><span class="num">1</span> Your patriot</h3></summary>
 <p class="small">Your patriot's state, type of service and rough dates shape the advice below. The worksheet checks those dates against the period DAR accepts for that type of service.</p>
@@ -185,7 +188,9 @@ function md(body, ctx) {
       const rows = []; while (i < lines.length && lines[i].startsWith("|")) rows.push(lines[i++]);
       const cells = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
       const head = cells(rows[0]); const bodyRows = rows.slice(2).map(cells);
-      out.push(`<div class="table-wrap"><table><thead><tr>${head.map((c) => `<th scope="col">${inline(c, ctx)}</th>`).join("")}</tr></thead><tbody>${bodyRows.map((r) => `<tr>${r.map((c) => `<td>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      // Tables with three or more columns stack into labeled cards on phones (site.css, table.stack).
+      const labels = head.map((c) => esc(c.replace(/\[\[claim:[^\]]+\]\]/g, "").replace(/[*_`]/g, "").trim()));
+      out.push(`<div class="table-wrap"><table${head.length > 2 ? ' class="stack"' : ""}><thead><tr>${head.map((c) => `<th scope="col">${inline(c, ctx)}</th>`).join("")}</tr></thead><tbody>${bodyRows.map((r) => `<tr>${r.map((c, k) => `<td${head.length > 2 ? ` data-label="${labels[k] || ""}"` : ""}>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
       continue;
     }
     if (/^- /.test(l)) { const items = []; while (i < lines.length && /^- /.test(lines[i])) items.push(lines[i++].slice(2)); out.push(`<ul>${items.map((t) => `<li>${inline(t, ctx)}</li>`).join("")}</ul>`); continue; }
@@ -220,7 +225,7 @@ function page({ title, description, path, body, noindex = false }) {
 <link rel="canonical" href="${abs}">${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><meta name="theme-color" content="#13294b">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Patriot, In Lay Terms"><meta property="og:title" content="${esc(docTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs}"><meta property="og:image" content="${img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Patriot, In Lay Terms logo: an open book"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(docTitle)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
-<link rel="stylesheet" href="/assets/site.css"></head><body>${NAV}<main><div class="wrap">${body}</div></main>${FOOT}<script src="/assets/js/open-details.js" defer></script></body></html>`;
+<link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip-link" href="#main">Skip to content</a>${NAV.replace(`<a href="${path}">`, `<a href="${path}" aria-current="page">`)}<main id="main" tabindex="-1"><div class="wrap">${body}</div></main>${FOOT}<script src="/assets/js/open-details.js" defer></script></body></html>`;
 }
 function write(path, html) { const f = join(OUT, path, "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, versionUrls(markExternal(html))); }
 const sitemap = []; const built = []; const guideChecked = [];
@@ -320,7 +325,7 @@ ${HOME.sources}` }));
 sitemap.unshift("/");
 // Sources & methodology page
 const bySource = new Map(); for (const c of manifest.claims) { if (!bySource.has(c.source_url)) bySource.set(c.source_url, { t: c.source_title, n: 0 }); bySource.get(c.source_url).n++; }
-write("sources", page({ title: "Sources & Methodology", description: "How every fact on this site is tied to an official source.", path: "/sources/",
+write("sources", page({ title: "Sources & Methodology", description: "How every fact on this site is tied to a published source.", path: "/sources/",
   body: `<h1>Sources &amp; Methodology</h1><p>Every factual sentence on this site carries a reference to an entry in a Source Manifest. Each entry quotes the exact passage from a published source. When the site is built, a script fetches every source and confirms that each quoted passage still appears in it. If a quote cannot be found, or a factual sentence has no entry, the build fails and the page is not published. Statements that cannot be verified this way are left out.</p>
 <p>Written with AI assistance and reviewed by the site's owner. See the <a href="/ai-disclosure/">AI disclosure</a>.</p><h2>Sources in the manifest</h2><ol class="sources">${[...bySource].map(([u, v]) => `<li><a href="${esc(u)}">${esc(v.t)}</a> (${v.n} ${v.n === 1 ? "claim" : "claims"}). <span class="source-use" data-source-use>Used for: ${esc(SOURCE_TOPICS[u].def)}.</span> <span class="url">${esc(u)}</span></li>`).join("")}</ol><p class="small" data-last-retrieved>Manifest: ${manifest.claims.length} verified claims. Last retrieved: ${LAST_RETRIEVED || "not recorded (no full live-source check in this tree)"}.</p>${START_HERE}` }));
 sitemap.push("/sources/");

@@ -222,7 +222,7 @@ export function parseDate(s) {
   }
   const p = decodeDate(t); const r = dateRange(p);
   if (r.hi < r.lo) throw new Error(`"${dateLabel(t)}" falls outside the years this tool checks (${MIN_YEAR} to ${MAX_YEAR}).`);
-  return { lo: r.lo, hi: r.hi, precision: r.precision, cert: p.cert, raw: p.cert === "exact" ? m[0].replace(/^[~<>]/, "") : dateLabel(t) };
+  return { lo: r.lo, hi: r.hi, precision: r.precision, cert: p.cert, raw: dateLabel(t) };
 }
 
 const day = (iso, end) => { const t = Date.parse(iso + "T00:00:00Z"); return end ? t + 86399999 : t; };

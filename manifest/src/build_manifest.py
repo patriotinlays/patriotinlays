@@ -25,6 +25,8 @@ FIRST_MATCHED = {"sar-gcp-window": "2026-11-13", "sar-gcp-34001": "2026-11-13", 
     "me-rw-land-service": "2026-12-23", "vt-stevens-rw-rolls": "2026-12-23",
     # Dec 24, 2026: first matched in the Pennsylvania cell live check.
     "pa-rev-abstract-cards": "2026-12-24", "pa-rev-militia-officers": "2026-12-24", "pa-rev-pension-files": "2026-12-24",
+    # Dec 24, 2026: first matched in the Records By State portals check.
+    **{k: "2026-12-24" for k in ["dar-grs-outage", "dar-grs-pension-index", "nysa-1911-fire", "nysa-a0200-abstracted", "nysa-a0200-what", "nysa-a0447-grants", "nysa-a0447-british", "nysl-digitized", "msa-s1422-what", "msa-s1423-what", "lva-state-pensions", "lva-state-pensions-only", "unh-rev-rolls", "ky-warrants-4748", "ky-warrants-search", "nc-pay-vouchers", "pa-rev-digitized", "nscda-roa"]},
     **{k: "2026-11-19" for k in ["sar-rc-helpers", "sar-rc-rate", "darlib-search-member", "darlib-search-nonmember", "sarlib-copies-15", "icapgen-50-200", "mayflower-app-prep", "ll-no-guarantee", "bcg-find", "bcg-award", "apg-professional-org", "apg-2000-members", "icapgen-directory", "cf-wa-no-cookies"]}}
 def retrieved(cid): return FIRST_MATCHED.get(cid) or ("2026-11-05" if cid in NOV5 else "2026-10-31")
 missing_scope = [k for k in SOURCES if k not in SCOPE]

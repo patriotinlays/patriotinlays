@@ -21,6 +21,7 @@ In plain terms, a bounty-land warrant was a right to free land in the public dom
 A Continental Congress resolution of September 16, 1776 was the basic law for federal Revolutionary War bounty-land warrants until 1855. [[claim:m804-bl-1776]]
 It gave 100 acres to each noncommissioned officer and soldier. [[claim:m804-bl-100]]
 A 1780 resolution extended grants to generals: 850 acres for a brigadier general and 1,100 acres for a major general. [[claim:m804-bl-generals]]
+
 The act of March 3, 1855 offered 160-acre warrants to veterans who served as few as 14 days or fought in any battle, and covered their widows and minor children. [[claim:nara-bounty-1855]]
 An 1856 act extended that to naval and marine personnel. [[claim:m804-1856]]
 Bounty-land files relate to wartime service between 1775 and March 3, 1855. [[claim:nara-gen-bl-range]]
@@ -41,6 +42,7 @@ Because many holders sold instead, a land entry far from home is not, on its own
 
 Many bounty-land files for Revolutionary War and War of 1812 service were combined with the pension files, so search M804 first. [[claim:nara-gen-combined]]
 A separate unindexed series includes disapproved applications based on Revolutionary War service. [[claim:nara-gen-unindexed]]
+
 On the envelope, B. L. Wt. marks a bounty-land file [[claim:m804-blwt]], and a trailing "55" marks a warrant under the 1855 act. [[claim:m804-55]]
 Warrants used in the Ohio military district under the acts of 1788, 1803 and 1806 are a separate federal series, M829. [[claim:nara-m829]]
 NARA orders pension and pre-1856 bounty-land files with NATF Form 85. [[claim:nara-natf85]]
@@ -50,9 +52,11 @@ NARA orders pension and pre-1856 bounty-land files with NATF Form 85. [[claim:na
 States granted their own bounty land as well. Virginia began after a 1779 legislative act. [[claim:lva-1779]]
 Its grants called for at least three years of continuous Continental or state service. [[claim:lva-3yrs]]
 Militia service earned no Virginia state bounty land. [[claim:lva-militia]]
+
 Grants ran from 100 acres for a soldier or sailor to 15,000 acres for a major general. [[claim:lva-acreage]]
 Virginia issued 9,926 certificates between 1782 and 1876. [[claim:lva-9926]]
 Heirs kept filing for decades, so a late claim can still name children and grandchildren. [[claim:lva-heirs]]
+
 Claimants proved service with discharge papers or affidavits from officers and fellow soldiers. [[claim:lva-proof]]
 Virginia bounty land lay in present-day Kentucky or Ohio. [[claim:lva-ky-oh]]
 Warrants later surrendered for federal scrip are held by the National Archives with their application records. [[claim:lva-scrip]]

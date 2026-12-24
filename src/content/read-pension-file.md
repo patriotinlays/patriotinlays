@@ -18,9 +18,12 @@ A pension file is often the single richest record for a Revolutionary War ancest
 
 The pension and bounty-land files are microfilm publication M804, and the National Archives Catalog holds them as NAID 300022. [[claim:nara-amrev-m804]]
 The same files are on FamilySearch, free with a login. [[claim:nara-amrev-familysearch]]
+
 NARA also publishes volunteer transcriptions of digitized pension pages as bulk downloads. [[claim:nara-bulk]]
 The selected records from the bigger files were also filmed as a separate, shorter publication, Selected Records From Revolutionary War Pension and Bounty-Land-Warrant Application Files. [[claim:m805-selected]] That publication is Microcopy 805 (M805 for short). [[claim:m805-number]]
+
 If you would rather have copies from the National Archives itself, its NATF Form 85 orders copies of federal military pension files for service from 1775. [[claim:nara-natf85-order]] An order can be for a pre-Civil War file, such as a Revolutionary War file; see [the National Archives' ordering page](https://www.archives.gov/veterans/military-service-records/pre-ww-1-records). [[claim:nara-natf85-revwar]]
+
 The National Archives says the files number around eighty thousand. [[claim:nara-amrev-80k]]
 The National Park Service counts a little higher: the microfilm photographed more than 2.3 million documents in more than 83,000 files. [[claim:nps-scale]]
 
@@ -82,8 +85,10 @@ The Widow Pension Law Checker uses NARA's wording.
 
 A veteran's application normally gives his age or date of birth, his residence, and sometimes his birthplace. [[claim:m804-veteran-info]]
 A widow's application may give her age, residence, maiden name, marriage date and place, and her husband's date and place of death. [[claim:m804-widow-info]]
+
 Family-record pages from Bibles give dates of birth, marriage and death. [[claim:m804-bible-pages]]
 Final payment vouchers sometimes give the pensioner's date and place of death and the names of heirs. [[claim:m804-voucher]]
+
 The 1832 declarations answered standard War Department questions, such as where the veteran was living when called into service. [[claim:nps-questions]]
 Veterans themselves acknowledged that they might mix up a date or the order of events, so treat old testimony as evidence to test, not as settled fact. [[claim:nps-memory]]
 

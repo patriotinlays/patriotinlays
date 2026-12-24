@@ -47,7 +47,11 @@ Under the dates you'll see a small result box. For this example it says:
 
 ::quote worksheet-dates Your patriot's dates fall inside the period DAR accepts for this type of service. This is not a ruling: your society decides.
 
-The next step is yourself, then your parent, your grandparent, and so on back to your patriot. Generation 1 is you, the applicant. [[claim:dar-gen1-applicant]] Your parents are generation 2, your grandparents generation 3. [[claim:dar-gen-numbering]] For each person, add a rough birth year and state, press "Add a record", and answer the four short questions: what the record shows, what kind of record it is, whether it says it in words or only hints at it, and where you found it. The example's first two generations each have two records filled in, so you can see how the answers look. The best label any record earns is "Evidence Entered — Review Required", because the worksheet can't approve evidence: at DAR, for example, all documentation is subject to review and interpretation by its genealogy staff. [[claim:dar-review-staff]]
+The next step is yourself, then your parent, your grandparent, and so on back to your patriot. Generation 1 is you, the applicant. [[claim:dar-gen1-applicant]] Your parents are generation 2, your grandparents generation 3. [[claim:dar-gen-numbering]]
+
+For each person, add a rough birth year and state, press "Add a record", and answer the four short questions: what the record shows, what kind of record it is, whether it says it in words or only hints at it, and where you found it. The example's first two generations each have two records filled in, so you can see how the answers look.
+
+The best label any record earns is "Evidence Entered — Review Required", because the worksheet can't approve evidence: at DAR, for example, all documentation is subject to review and interpretation by its genealogy staff. [[claim:dar-review-staff]]
 
 Then comes the part the worksheet is really for: the gaps. For this example family it lists six, in plain words. For instance:
 

@@ -1,7 +1,7 @@
 {
   "live_source_check": "NOT RUN",
   "live_source_check_line": "Live-source check: NOT RUN",
-  "checkedAt": "Thu Dec 24 2026 11:12:55 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Thu Dec 24 2026 14:12:03 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
@@ -20,8 +20,8 @@
       "unmarked": 0
     },
     "src/content/census-bridge.md": {
-      "units": 60,
-      "marked": 28,
+      "units": 62,
+      "marked": 30,
       "unmarked": 0
     },
     "src/content/hire-a-pro.md": {
@@ -31,12 +31,12 @@
     },
     "src/content/lineage-matrix.md": {
       "units": 75,
-      "marked": 31,
+      "marked": 33,
       "unmarked": 0
     },
     "src/content/lineage-proof-roadmap.md": {
-      "units": 84,
-      "marked": 47,
+      "units": 87,
+      "marked": 50,
       "unmarked": 0
     },
     "src/content/patriot-or-loyalist.md": {
@@ -55,18 +55,18 @@
       "unmarked": 0
     },
     "src/content/records-by-state.md": {
-      "units": 69,
-      "marked": 50,
+      "units": 75,
+      "marked": 55,
       "unmarked": 0
     },
     "src/content/same-name.md": {
-      "units": 46,
-      "marked": 17,
+      "units": 48,
+      "marked": 19,
       "unmarked": 0
     },
     "src/content/substitute-evidence.md": {
-      "units": 56,
-      "marked": 28,
+      "units": 58,
+      "marked": 30,
       "unmarked": 0
     },
     "src/content/widow-pension-checker.md": {
@@ -120,12 +120,12 @@
       "unmarked": 0
     },
     "src/partials/limits-matrix.md": {
-      "units": 7,
+      "units": 8,
       "marked": 1,
       "unmarked": 0
     },
     "src/partials/limits-widow.md": {
-      "units": 7,
+      "units": 8,
       "marked": 0,
       "unmarked": 0
     },
@@ -145,19 +145,19 @@
       "unmarked": 0
     }
   },
-  "sentences": 1099,
-  "markedSentences": 540,
-  "manifestClaims": 450,
-  "referencedClaims": 450,
+  "sentences": 1116,
+  "markedSentences": 556,
+  "manifestClaims": 465,
+  "referencedClaims": 465,
   "links": "not run (use --links)",
   "plainLinks": "not run (use --links)",
   "heldBack": null,
   "errors": [],
   "warnings": [],
   "last_live_source_check": {
-    "checkedAt": "Thu Dec 24 2026 11:10:18 GMT-0600 (Central Standard Time)",
+    "checkedAt": "Thu Dec 24 2026 14:11:02 GMT-0600 (Central Standard Time)",
     "result": "PASSED",
-    "manifestClaims": 450,
+    "manifestClaims": 465,
     "errors": 0,
     "fallbacks": [
       "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",

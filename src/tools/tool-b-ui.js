@@ -48,7 +48,7 @@ function select(name, options, value, label, id, skip = null) {
 // Blank records get a plain prompt instead of a label; they are never labelled or counted.
 const statusFor = (c) => isEmptyCell(c) ? [el("div", { class: "small hint", "data-blank": "", text: "Empty record: answer A to D, or remove it." })] : statusKids(evaluateCell(c));
 const statusKids = (ev) => [el("span", { class: `badge ${labelClass(ev.label)}`, text: ev.label }),
-  ev.label === LABELS.entered ? el("div", { class: "small", "data-entered-note": "", text: "You've entered evidence; a society registrar decides whether it's enough." }) : null,
+  ev.label === LABELS.entered ? el("div", { class: "small", "data-entered-note": "", text: "You've entered evidence; the society you apply to decides whether it's enough." }) : null,
   ...ev.issues.map((i) => el("div", { class: "small issue still-needed", "data-still-needed": "", text: i })), ...ev.cautions.map((k) => el("div", { class: "small caution", text: k.text }))];
 
 // "Where to look" block shared by the editor and the report. Notes carry the era- and state-specific facts.
@@ -64,7 +64,7 @@ export function whereBlock(w, seen = null) {
 const ADD_TEXT = { birth: "+ Add a birth or death record", death: "+ Add a death record", parentage: "+ Add a record that links them", marriage: "+ Add a marriage record", residence: "+ Add a record" };
 function renderGaps(state, seen = null, refFor = null) {
   const list = gaps(state.generations, state.patriot);
-  if (!list.length) return el("p", { class: "small", text: "Nothing missing by the tool's rules. That is not a proof: a society's genealogist still reviews every entry." });
+  if (!list.length) return el("p", { class: "small", text: "Nothing missing by the tool's rules. That is not a proof: the society you apply to still has to review your records." });
   // Each generation is listed once, in order, with its items under it.
   return el("ol", { class: "gaps" }, ...groupGaps(list, patriotGen(state.generations, state.patriot)).map((grp) => el("li", { class: "gap-gen", "data-gap-gen": grp.gen ?? "" }, el("strong", { class: "gap-gen-h", text: grp.title }),
     el("ul", { class: "gap-items" }, ...grp.items.map((g) => el("li", { class: g.priority === 0 ? "conflict" : "" }, el("div", { class: "gap-text", text: g.short }),
@@ -167,7 +167,7 @@ function nameChecklistEl(open = true) {
         document.querySelectorAll(`[data-name-check="${it.id}"]`).forEach((x) => { x.checked = e.target.checked; }); } }), " ", it.text)))),
     el("p", { class: "small" }, "More detail: ", el("a", { href: "/guides/lineage-proof-roadmap/#step-0-find-your-patriot-s-name", text: "Step 0 of our Roadmap guide: how to find your patriot's name" }), ".")];
   return open ? el("div", { class: "name-check", "data-name-box": "" }, el("p", {}, el("strong", { text: "Don't know your patriot's name yet? " }), "That's where most people start. A short checklist:"), ...body)
-    : el("details", { class: "name-check", "data-name-box": "" }, el("summary", { text: "Don't know your patriot's name yet? A short checklist" }), ...body);
+    : el("details", { class: "name-check", "data-name-box": "" }, el("summary", { text: "A short checklist for finding your patriot's name" }), ...body);
 }
 // t130 #2c: key questions (A to D) first; the less-used "disagrees with another record" box sits under "More details".
 const moreOpen = new Set();
@@ -289,11 +289,13 @@ function mountEditor(root) {
     const hasData = state.generations.some((g) => g.cells.length || (g.who || "").trim() || g.born || g.died || g.state) || hasPatriot(state.patriot);
     if (hasData && !confirm("Loading the example replaces your current entries. Continue?")) return;
     const ex = EXAMPLE(); state.generations = ex.generations; state.patriot = ex.patriot; openGens = new Set([ex.generations.length]); save(state); open(); rerender();
+    const top = root.querySelector("[data-start-msg]"); if (top) top.textContent = "Example loaded: a made-up family, filled in below.";
     if (msg) msg.textContent = "Example loaded: a made-up Virginia militiaman and four generations after him. Scroll down to see what's missing and where to look.";
   });
   root.querySelector("[data-clear=toolB]").addEventListener("click", () => {
     if (!confirm("Delete your saved entries? This can't be undone.")) return;
     store.clear(); const fresh = blank(); state.generations = fresh.generations; state.patriot = fresh.patriot; openGens = new Set([1]); rerender();
+    const top = root.querySelector("[data-start-msg]"); if (top) top.textContent = "";
     msg.textContent = "All matrix data was deleted from this browser.";
   });
   rerender();
@@ -308,7 +310,7 @@ function mountCard(root) {
 }
 function patriotSummary(p, gens = null) {
   const k = kindOf(p.kind);
-  const rows = [["Name", p.name], ["State or colony your patriot served for", stateName(p.state)], ["Unit or company", p.unit], ["Type of service", k?.label], ["Service dates", p.start ? `${p.start}${p.end && p.end !== p.start ? ` to ${p.end}` : ""}` : ""]];
+  const rows = [["Name", p.name], ["State or colony your patriot served for", stateName(p.state)], ["Unit or company", p.unit], ["Type of service", k?.label], ["Service dates", p.start ? `${dateLabel(p.start)}${p.end && p.end !== p.start ? ` to ${dateLabel(p.end)}` : ""}` : ""]];
   return el("div", { class: "patriot-summary" }, el("dl", {}, ...rows.flatMap(([a, b]) => [el("dt", { text: a }), el("dd", { text: b || "—" })])), patriotCheckEl(p, gens));
 }
 // "Where to look" index for the report: the general advice and each state/census note become separate lettered

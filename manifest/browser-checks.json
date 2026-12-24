@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "note": "Sources that load in a normal browser but answer this site's checker with HTTP 403. Only the pages listed here count. Each entry records a real reading of the page in a browser: when, and the exact quotes seen. It covers only those quotes, only for a 403, and only for 90 days. A new reading replaces checkedAt; never change the date without reading the page again.",
+  "sources": {
+    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/": {
+      "checkedAt": "2026-12-24T14:02:10-06:00",
+      "checkedBy": "Claude, in Chrome",
+      "quotes": [
+        "Revolutionary War Military Records transcripts: Volume 1",
+        "Revolutionary War Record Book, First Rhode Island Regiment"
+      ]
+    }
+  }
+}

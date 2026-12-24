@@ -14,8 +14,6 @@ A free worksheet for proving your line back to a Revolutionary War patriot, one 
 
 ::partial tool-terms
 
-**What it is.** A free worksheet for proving your line back to a Revolutionary War patriot, one generation at a time. It does not search any records; it organizes the ones you have and tells you what's still missing.
-
 **Who it helps.** Anyone preparing a DAR or SAR application, whether you're starting with nothing but a family story or already have a folder of certificates. Experienced researchers can use it as a quick checklist.
 
 **The problem it solves.** DAR asks for documentation of each name, date, place and relationship in your line. [[claim:dar-each-relationship]]
@@ -56,7 +54,7 @@ Your patriot's service end date can also be passed to the free [Widow Pension La
 
 Each record you add is judged on four things together: what kind of record it is, what it shows (birth, death, marriage, the parent–child link, or where the person lived), whether it says that in words or only hints at it, and whether you have flagged that it disagrees with another record. The kind of record alone never changes the label.
 
-"Says it in words" means the record states the fact outright, like a birth certificate that names the parents. "Only hints at it" means you are working it out from clues, like a child listed in a household on an 1850–1870 census, which NSCDA's South Carolina society's standards say does not state relationships. [[claim:nscda-census-1850-1870]] SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]]
+NSCDA is The National Society of the Colonial Dames of America, another lineage society. [[claim:nscda-name-national]] [[claim:nscda-members-colonial]] "Says it in words" means the record states the fact outright, like a birth certificate that names the parents. "Only hints at it" means you are working it out from clues, like a child listed in a household on an 1850–1870 census, which NSCDA's South Carolina society's standards say does not state relationships. [[claim:nscda-census-1850-1870]] SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]]
 
 ## Where to look, by era and state
 
