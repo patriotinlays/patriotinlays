@@ -527,4 +527,8 @@ C = [
 # ---- Dec 23, 2026: Records By State expansion, Maine and Vermont (quotes matched live that day) ----
 ("me-rw-land-service", "ME_RW_LAND", "These records contain registers of the applications, the applications that detail the veteran's military service, and the certificates granted.", "The Maine State Archives' Revolutionary War land grant application records contain registers of the applications, the applications that detail the veteran's military service, and the certificates granted.", None),
 ("vt-stevens-rw-rolls", "VT_STEVENS", "The series also includes a number of pay and muster rolls of companies of rangers and volunteers which reveal the diversified makeup of the American forces.", "The Vermont State Archives' guide to the Henry Stevens, Sr. Collection says its Revolutionary War Papers include pay and muster rolls of companies of rangers and volunteers.", None),
+# ---- Dec 24, 2026: Records By State, Pennsylvania "What they hold" cell rewritten to list holdings ----
+("pa-rev-abstract-cards", "PA_REV", "Revolutionary War Military Abstract Card File", "The Pennsylvania State Archives lists a Revolutionary War Military Abstract Card File.", None),
+("pa-rev-militia-officers", "PA_REV", "Militia Officers Index Cards", "The Pennsylvania State Archives lists Militia Officers Index Cards.", None),
+("pa-rev-pension-files", "PA_REV", "Revolutionary War Pension Files and Related Accounts", "The Pennsylvania State Archives lists Revolutionary War Pension Files and Related Accounts.", None),
 ]

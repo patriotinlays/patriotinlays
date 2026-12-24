@@ -6032,7 +6032,6 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
-        "records-by-state",
         "tool:places.js"
       ],
       "notes": "",
@@ -8355,6 +8354,60 @@
       "page_ref": null,
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-23 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-rev-abstract-cards",
+      "claim_text": "The Pennsylvania State Archives lists a Revolutionary War Military Abstract Card File.",
+      "source_url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
+      "source_title": "Pennsylvania State Archives (PHMC) — Revolutionary War Overview",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Revolutionary War Military Abstract Card File",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-rev-militia-officers",
+      "claim_text": "The Pennsylvania State Archives lists Militia Officers Index Cards.",
+      "source_url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
+      "source_title": "Pennsylvania State Archives (PHMC) — Revolutionary War Overview",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Militia Officers Index Cards",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "records-by-state"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-rev-pension-files",
+      "claim_text": "The Pennsylvania State Archives lists Revolutionary War Pension Files and Related Accounts.",
+      "source_url": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/revolutionary-war-overview",
+      "source_title": "Pennsylvania State Archives (PHMC) — Revolutionary War Overview",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Revolutionary War Pension Files and Related Accounts",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "records-by-state"
       ],

@@ -365,7 +365,7 @@ function mountReport(root) {
   const patLine = hasPatriot(s.patriot) ? `${s.patriot.name || "Not named"}${s.patriot.state ? `, ${stateName(s.patriot.state)}` : ""}${k ? `, ${k.label.toLowerCase()}` : ""}${s.patriot.start ? `, ${dateLabel(s.patriot.start)}${s.patriot.end && s.patriot.end !== s.patriot.start ? ` to ${dateLabel(s.patriot.end)}` : ""}` : ""}${pg ? ` (generation ${pg})` : ""}.${pd ? ` Date check: ${dateWarnings(s.generations, s.patriot).some((w) => w.patriot && w.kind === "impossible") && pd.status !== "invalid" ? "the patriot's birth year and service dates don't add up (see \"Check these dates first\")" : PATRIOT_BADGE[pd.status] || pd.status}.` : ""}` : "Not filled in yet.";
   const summary = el("section", { class: "report-summary", "data-summary": "" },
     el("h2", { text: "Summary" }),
-    el("p", { class: "small", text: `Saved ${s.updated ? new Date(s.updated).toLocaleString() : ""}. Your own worksheet, not a decision: a society's genealogists review every entry.` }),
+    el("p", { class: "small", text: `Saved ${s.updated ? new Date(s.updated).toLocaleString() : ""}. Your own worksheet, not a decision: the society you apply to reviews your records.` }),
     el("p", {}, el("strong", { text: "The patriot: " }), patLine),
     el("p", {}, el("strong", { text: "Where you are: " }), `${plural(s.generations.length, "generation")}, ${plural(n, "evidence entry", "evidence entries")}, ${plural(missing, "thing")} still missing or flagged.`),
     el("h3", { text: "What to Do Next" }), plan);

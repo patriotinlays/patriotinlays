@@ -1,5 +1,5 @@
 {
-  "ranAt": "Wed Dec 23 2026 22:13:46 GMT-0600 (Central Standard Time)",
+  "ranAt": "Thu Dec 24 2026 11:13:29 GMT-0600 (Central Standard Time)",
   "browser": "/usr/bin/google-chrome (headless) via playwright-core 1.59.1",
   "passed": 436,
   "total": 436,
@@ -299,7 +299,7 @@
     {
       "name": "Report (audit 4 #1): the summary says his birth year and service don't add up, and never 'dates fit'",
       "ok": true,
-      "detail": "SummarySaved . Your own worksheet, not a decision: a society's genealogists review every entry.The patriot: Test, Virginia, state troops, volunteers or militia, 1777 to 1779 (generation 4). Date check"
+      "detail": "SummarySaved . Your own worksheet, not a decision: the society you apply to reviews your records.The patriot: Test, Virginia, state troops, volunteers or militia, 1777 to 1779 (generation 4). Date che"
     },
     {
       "name": "t130 #2a: the default start shows only 'Your patriot' and Generation 1 (you); older generations stay hidden until added; saved worksheet has 1 generation",
@@ -844,7 +844,7 @@
     {
       "name": "t123u #2: each guide's 'Sources last checked' date is the oldest recorded live pass among its own listed sources (every source has a record; nothing invented)",
       "ok": true,
-      "detail": "lineage-proof-roadmap=2026-11-05 substitute-evidence=2026-12-23 read-pension-file=2026-12-23 records-by-state=2026-11-05 bounty-land-warrants=2026-12-23 census-bridge=2026-12-23 patriotic-service=2026-12-23 same-name=2026-12-23 patriot-or-loyalist=2026-12-23 application-problems=2026-12-23 hire-a-pro=2026-12-23"
+      "detail": "lineage-proof-roadmap=2026-11-05 substitute-evidence=2026-12-24 read-pension-file=2026-12-24 records-by-state=2026-11-05 bounty-land-warrants=2026-12-24 census-bridge=2026-12-24 patriotic-service=2026-12-24 same-name=2026-12-24 patriot-or-loyalist=2026-12-24 application-problems=2026-12-24 hire-a-pro=2026-12-24"
     },
     {
       "name": "t124u #1 (390px): every Sources entry on every page (18 pages, 374 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
@@ -1034,7 +1034,7 @@
     {
       "name": "t146 #2 / t128u #3: DAR record copies, the birth certificate and the date format are re-sourced to SAR's national Application Preparation Guide ('SAR's application guide says', As of its last pass); the Ohio wording for them is gone",
       "ok": true,
-      "detail": "December 23, 2026"
+      "detail": "December 24, 2026"
     },
     {
       "name": "t128u #1 (restored Dec 2): no held-back uses remain; the DAR FAQ/Step-by-step rewordings are back on the substitute-evidence and census-bridge pages",
@@ -1344,7 +1344,7 @@
     {
       "name": "t149: Same Name's 'Residence vs. Service' row keeps DAR's point and then has the SAR residency sentence ('As of' its date); 'Right Age' has only the alive-and-of-age sentence",
       "ok": true,
-      "detail": "{\"res\":\"Residence vs. serviceWhere your patriot lived and where the service was performedA residence and service location that do not match is a standard DAR review trigger. As of December 23, 2026, SAR's application guide says the patriot's residence during the Revolution must agree with the service being \",\"age\":\"Right ageBirth range vs. serviceAs of December 23, 2026, SAR's application guide says that if the patriot's birth date can't be found, you cite a proven fact showing the patriot was living at the time of the service and of age for it\"}"
+      "detail": "{\"res\":\"Residence vs. serviceWhere your patriot lived and where the service was performedA residence and service location that do not match is a standard DAR review trigger. As of December 24, 2026, SAR's application guide says the patriot's residence during the Revolution must agree with the service being \",\"age\":\"Right ageBirth range vs. serviceAs of December 24, 2026, SAR's application guide says that if the patriot's birth date can't be found, you cite a proven fact showing the patriot was living at the time of the service and of age for it\"}"
     },
     {
       "name": "t149 (390px): Same Name fits the screen (no sideways scroll)",
@@ -1704,7 +1704,7 @@
     {
       "name": "t163 #1: Application Returned explanation quotes SAR verbatim on the birth-certificate-or-court-order rule, when a court order may be needed, and on short-form certificates",
       "ok": true,
-      "detail": "Applicant birth certificate questioned (SAR) As of December 23, 2026 , SAR's application guide says \"Birth certificate or court order is required for all new applicants that specifies his gender as male.\" [4] It says \"The applicant may need a court order if the birth certificate fails to identify the applicant's gender as male.\" [4] \"Short-form birth certificates that do not identify the parents are insufficient.\" [4] Get a birth certificate that names your parents and identifies you as male. [4] If yours doesn't identify you as male, ask your registrar about a court order. [4] Parent-child link questioned A 2023 Ohio Society SAR presentation said inadequate proof of parent-to-child connecti"
+      "detail": "Applicant birth certificate questioned (SAR) As of December 24, 2026 , SAR's application guide says \"Birth certificate or court order is required for all new applicants that specifies his gender as male.\" [4] It says \"The applicant may need a court order if the birth certificate fails to identify the applicant's gender as male.\" [4] \"Short-form birth certificates that do not identify the parents are insufficient.\" [4] Get a birth certificate that names your parents and identifies you as male. [4] If yours doesn't identify you as male, ask your registrar about a court order. [4] Parent-child link questioned A 2023 Ohio Society SAR presentation said inadequate proof of parent-to-child connecti"
     },
     {
       "name": "t163 #1: the suggested fix is the same two verbatim SAR sentences (court-order condition and short-form), with no Ohio maiden-name or 'order a long-form' advice",
@@ -1714,7 +1714,7 @@
     {
       "name": "t163 #2: Sources 'Last retrieved' is the Central-time date of the most recent full live-source check, and the claim count equals the manifest",
       "ok": true,
-      "detail": "{\"srcLine\":\"Manifest: 447 verified claims. Last retrieved: December 23, 2026.\",\"expectDate\":\"December 23, 2026\",\"shownCount\":447,\"manifest\":447,\"checkedAt\":\"Wed Dec 23 2026 22:11:31 GMT-0600 (Central Standard Time)\"}"
+      "detail": "{\"srcLine\":\"Manifest: 450 verified claims. Last retrieved: December 24, 2026.\",\"expectDate\":\"December 24, 2026\",\"shownCount\":450,\"manifest\":450,\"checkedAt\":\"Thu Dec 24 2026 11:10:18 GMT-0600 (Central Standard Time)\"}"
     },
     {
       "name": "t163 #3: every page says 'quoted, published source'; the locked AI line uses the new wording; the old phrase is gone",
@@ -1919,12 +1919,12 @@
     {
       "name": "t179 (390px): Roadmap shows the new fee sentence and the GRS link",
       "ok": true,
-      "detail": "{\"found\":true,\"text\":\"As of December 23, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 23, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
+      "detail": "{\"found\":true,\"text\":\"As of December 24, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 24, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
     },
     {
       "name": "t179 (1280px): Roadmap shows the new fee sentence and the GRS link",
       "ok": true,
-      "detail": "{\"found\":true,\"text\":\"As of December 23, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 23, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
+      "detail": "{\"found\":true,\"text\":\"As of December 24, 2026, DAR says e-application uploads are JPG files only, so convert PDFs and phone scans before you start.[21] As of December 24, 2026, DAR says years are entered as four digits.[21] DAR requires an application fee plus first-year dues.[26] Ask your chapter r"
     },
     {
       "name": "t180 #2: generations 1 to 3 need 'complete dates and places' on Substitute Evidence, the Roadmap table and the worksheet page; 'birth and death' wording gone from those three sentences",

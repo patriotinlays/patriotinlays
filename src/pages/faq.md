@@ -9,7 +9,7 @@ If you're new to this, you're in the right place. These are the questions people
 
 ## Am I eligible to join?
 
-DAR is open to women 18 or older who can prove they descend from an ancestor who aided in achieving American independence. [[claim:dar-join-eligible]] SAR is open to men who can prove they descend from a patriot of the American Revolution. [[claim:sar-about-age]] [[claim:sar-about-eligible]] The word "prove" is doing the work in both sentences: the society's own genealogists review what you send, not this site. [[claim:dar-review-staff]]
+DAR is open to women 18 or older who can prove they descend from an ancestor who aided in achieving American independence. [[claim:dar-join-eligible]] SAR is open to men who can prove they descend from a patriot of the American Revolution. [[claim:sar-about-age]] [[claim:sar-about-eligible]] The word "prove" is doing the work in both sentences: the society reviews what you send, not this site. At DAR, for example, all documentation is subject to review by its genealogy staff. [[claim:dar-review-staff]]
 
 ## What exactly is a patriot?
 
@@ -41,7 +41,7 @@ The guides and both tools are free, and there is no account to create. What you 
 
 ## Does this site search records for me, or decide whether I qualify?
 
-Neither. The tools organize what you already have and compare dates with published rules. The societies decide membership, and only their genealogists review your records. [[claim:dar-review-staff]] This site also isn't affiliated with DAR, SAR or any lineage society, and it isn't professional genealogical advice.
+Neither. The tools organize what you already have and compare dates with published rules. The societies, not this site, decide membership. At DAR, for example, all documentation is subject to review by its genealogy staff. [[claim:dar-review-staff]] This site also isn't affiliated with DAR, SAR or any lineage society, and it isn't professional genealogical advice.
 
 ## How can I trust what's written here?
 

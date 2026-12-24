@@ -13,6 +13,6 @@ If you find an error, or have an idea for a tool or guide that would help, pleas
 
 For a correction, please include the page address, the sentence in question, and the official source that shows the correction.
 
-This site cannot review individual lineage applications or tell you whether an ancestor will be approved; only a lineage society's genealogists can do that.
+This site cannot review individual lineage applications or tell you whether an ancestor will be approved; only the lineage society can do that.
 
 Every guide lists the official sources it relies on, so you can check any statement directly against them.
