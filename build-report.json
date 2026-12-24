@@ -1,5 +1,5 @@
 {
-  "builtAt": "Thu Dec 24 2026 14:12:10 GMT-0600 (Central Standard Time)",
+  "builtAt": "Thu Dec 24 2026 14:24:25 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
@@ -190,7 +190,7 @@
       "description": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
       "cornerstone": "4",
       "path": "/guides/records-by-state/",
-      "words": 1742,
+      "words": 1736,
       "claims": 115,
       "sources": 46,
       "tools": [
