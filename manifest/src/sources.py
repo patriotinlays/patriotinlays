@@ -91,7 +91,6 @@ SOURCES = {
  "DAR_LIB_SEARCHSVC": ("https://www.dar.org/library/services/search-services", "DAR Library — Search Services (fees)", "dar_lib_searchsvc.html"),
  "SAR_LIB_RESEARCH": ("https://library.sar.org/research/research-services/", "SAR Genealogical Research Library — Research Services", "sar_lib_research.html"),
  "ICAPGEN_COST": ("https://icapgen.org/what-will-it-cost/", "ICAPGen — What Will It Cost?", "icapgen_cost.html"),
- "MAYFLOWER_RS": ("https://themayflowersociety.org/wp-content/uploads/2024/10/Research-Services_FAQ_Final.pdf", "General Society of Mayflower Descendants — Research Services FAQ (October 2024)", "mayflower_rs.pdf"),
  "LLC_LINEAGE": ("https://lisalouisecooke.com/2017/11/18/professional-genealogist-help-apply-lineage-societies/", "Lisa Louise Cooke, Genealogy Gems (Legacy Tree Genealogists guest post) — Professional Genealogist Help to Apply to Lineage Societies", "llc_lineage.html"),
  "BCG_HOME": ("https://bcgcertification.org/", "Board for Certification of Genealogists — Home", "bcg_home.html"),
  "BCG_ABOUT": ("https://bcgcertification.org/about", "Board for Certification of Genealogists — About", "bcg_about.html"),
@@ -121,6 +120,55 @@ SOURCES = {
  "CRAIG_PRIV": ("https://craigen.org/examples/protecting-privacy-when-using-ai/", "Coalition for Responsible AI in Genealogy — Protecting Privacy When Using AI", "craig_priv.html"),
  "APG_ENEWS": ("https://www.apgen.org/docs/APG_eNews_June_2025-final.pdf", "Association of Professional Genealogists — APG eNews (June 2025)", "apg_enews.html"),
  "APG_CODE": ("https://www.apgen.org/code_of_ethics.php", "Association of Professional Genealogists — Code of Ethics and Professional Practices (2024)", "apg_code.html"),
+ # Dec 24, 2026 (Round 6): fees and review times, and the Other Lineage Societies guide.
+ "SAR_COST": ("https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf", "SAR — Membership Cost Manual (2024)", "sar_cost.pdf"),
+ "SAR_FAQ_COST": ("https://www.sar.org/faq/how-much-does-it-cost-to-join/", "SAR — FAQ: How Much Does It Cost to Join?", "sar_faq_cost.html"),
+ "SAR_CAR_WAIVER": ("https://www.sar.org/announcement-from-the-registrar-general-application-fee-and-national-dues-waived-for-eligible-c-a-r-members/", "SAR — Application Fee and National Dues Waived for Eligible C.A.R. Members (Aug 7, 2026)", "sar_car_waiver.html"),
+ "SAR_PRS_SITE": ("https://sarpatriots.sar.org/", "SAR — Patriot Research System", "sar_prs_site.html"),
+ "SAR_GRS_RATE": ("https://www.sar.org/genealogical-research-services/", "SAR — Genealogical Research Services", "sar_grs_rate.html"),
+ "DAR_TUCSON": ("https://tucson.arizonadar.org/dues-renewal/", "Tucson Chapter, NSDAR — Dues Renewal (2026–2027)", "dar_tucson.html"),
+ "DAR_DENVER": ("https://denverchapterdar.org/denver-chapter-new-member-fees/", "Denver Chapter, NSDAR — New Members Application Fees", "dar_denver.html"),
+ "MDSSAR": ("https://mdssar.org/fees-and-dues", "Maryland Society SAR — Membership Fees and Dues", "mdssar.html"),
+ "MAYFLOWER_RATES": ("https://themayflowersociety.org/genealogy/research-services/", "General Society of Mayflower Descendants — Research Services", "mayflower_rates.html"),
+ "GSMD_JOIN": ("https://themayflowersociety.org/join/join/", "General Society of Mayflower Descendants — Join", "gsmd_join.html"),
+ "GSMD_GUIDE": ("https://themayflowersociety.org/wp-content/uploads/2026/02/Mayflower-Research-Guide-updated-2-17-26.pdf", "General Society of Mayflower Descendants — Mayflower Research Guide (Feb 2026)", "gsmd_guide.pdf"),
+ "MD_MAYFLOWER_APP": ("https://marylandmayflower.org/membership/application", "Maryland Mayflower Society — The Application Process", "md_mayflower_app.html"),
+ "MD_MAYFLOWER_FEES": ("https://marylandmayflower.org/membership/fees", "Maryland Mayflower Society — Fees and Dues", "md_mayflower_fees.html"),
+ "MD_MAYFLOWER_DOCS": ("https://marylandmayflower.org/membership/documentation", "Maryland Mayflower Society — Documentation", "md_mayflower_docs.html"),
+ "MI_MAYFLOWER": ("https://michiganmayflower.org/membership/application-overview/", "Society of Mayflower Descendants in Michigan — Application Overview", "mi_mayflower.html"),
+ "NSCDA_DC": ("https://www.nscdadc.org/membership", "NSCDA in the District of Columbia — Membership Eligibility", "nscda_dc.html"),
+ "NSCDA_RI": ("https://nscdari.org/membership/", "NSCDA in Rhode Island — Prospective Members", "nscda_ri.html"),
+ "NSCDA_NY": ("https://www.nscdny.org/pay-my-bill", "NSCDA in the State of New York — Dues", "nscda_ny.html"),
+ "CINC": ("https://www.societyofthecincinnati.org/applying-for-membership/", "Society of the Cincinnati — Applying for Membership", "cinc.html"),
+ "CINC_PA": ("https://pasocietyofthecincinnati.org/membership-criteria/", "State Society of the Cincinnati of Pennsylvania — Membership Criteria", "cinc_pa.html"),
+ "CINC_PA_GEN": ("https://pasocietyofthecincinnati.org/genealogical-requirements/", "State Society of the Cincinnati of Pennsylvania — Genealogical Requirements", "cinc_pa_gen.html"),
+ "CINC_MA": ("https://ma-soc.org/Membership", "Massachusetts Society of the Cincinnati — Membership", "cinc_ma.html"),
+ "CINC_NJ": ("https://njcincinnati.org/eligibility/", "Society of the Cincinnati in the State of New Jersey — Eligibility", "cinc_nj.html"),
+ "CINC_VA": ("https://www.vasocietycincinnati.org/membership-1", "Society of the Cincinnati in the State of Virginia — Membership", "cinc_va.html"),
+ "CINC_NC": ("https://ncsocietycincinnati.org/membership/", "North Carolina Society of the Cincinnati — Membership", "cinc_nc.html"),
+ "CAR_JOIN": ("https://www.nscar.org/CAR/NSCAR/Join/Membership.aspx", "C.A.R. — Membership", "car_join.html"),
+ "CAR_FAQ": ("https://www.nscar.org/CAR/NSCAR/AboutCAR/FAQs.aspx", "C.A.R. — FAQs", "car_faq.html"),
+ "CAR_FEES": ("https://www.nscar.org/CAR/NSCAR/Join/Genealogy_Guidance.aspx?hkey=032148d9-b953-4a24-8081-ba0843594670", "C.A.R. — Application and Guidance", "car_fees.html"),
+ "CAR_PACKET": ("https://www.nscar.org/common/Uploaded%20files/nationalprogrampacket/2026-2027NationalPacket_v1.1.pdf", "C.A.R. — 2026–2027 National Packet", "car_packet.pdf"),
+ "CAR_GUIDE": ("https://www.nscar.org/common/Uploaded%20files/CARGuidelines2026.pdf", "C.A.R. — Application Guidelines (Aug 2026)", "car_guide.pdf"),
+ "CAR_NEWPAT": ("https://www.nscar.org/common/Uploaded%20files/ProvingNewPatriot2024.pdf", "C.A.R. — Proving a New Patriot", "car_newpat.pdf"),
+ "SR_JOIN": ("https://sr1776.org/become-a-member/", "General Society Sons of the Revolution — Become a Member", "sr_join.html"),
+ "SR_INSTR": ("https://sr1776.org/wp-content/uploads/2025/10/GSSR-Application-Instructions-revised-2025.pdf", "General Society Sons of the Revolution — Application Instructions (2025)", "sr_instr.pdf"),
+ "SR_PA": ("https://amrev.org/becoming-a-member/", "Pennsylvania Society of Sons of the Revolution — Becoming a Member", "sr_pa.html"),
+ "SR_VA": ("https://srvirginia.org/dues/", "Sons of the Revolution in the State of Virginia — Dues", "sr_va.html"),
+ # Dec 24, 2026 (Round 7): brick walls, DNA and held applications; DAR's C.A.R. fee waiver.
+ "SAR_HARD": ("https://www.sar.org/wp-content/uploads/2020/03/Documenting-Difficult-Cases-Rev1-2020-03-30.pdf", "SAR — Documenting Difficult Cases (March 30, 2020)", "sar_hard.pdf"),
+ "DAR_TERMS": ("https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx", "DAR Electronic Application — Terminology", "dar_terms.html"),
+ "DAR_DNA": ("https://www.dar.org/national-society/genealogy/dna-and-dar-applications", "DAR — DNA and DAR Applications", "dar_dna.html"),
+ "DAR_DNA_FAQ": ("https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf", "DAR — DNA and DAR Applications: Frequently Asked Questions", "dar_dna_faq.pdf"),
+ "DAR_DNA_GUIDE": ("https://www.dar.org/sites/default/files/GuidelinesUsingDNAEvidenceDARApplications.pdf", "DAR — Guidelines: Using DNA Evidence for DAR Applications (January 2014)", "dar_dna_guide.pdf"),
+ "DAR_DNA_TEST": ("https://www.dar.org/sites/default/files/DNATestRequirements.pdf", "DAR — DNA Test Requirements (January 2014)", "dar_dna_test.pdf"),
+ "DAR_DNA_FORM": ("https://www.dar.org/sites/default/files/Autosomal%20DNA%20Report%20-%20Beyond%20Generation%203.pdf", "DAR — Autosomal DNA Match Report, Beyond Generation 3 (form)", "dar_dna_form.pdf"),
+ "DAR_2006": ("https://isdar.org/members/ISDAR_Committee_Files/RGG-2000.pdf", "Iowa DAR copy of DAR's Application Papers: Instructions for Their Preparation (October 2006, older)", "dar_2006.pdf"),
+ "DAR_UT_2017": ("https://utahdar.org/members/wp-content/uploads/sites/11/2018/03/2017-State-Newsletter-Summer.pdf", "Utah DAR — State Newsletter (Summer 2017, older)", "dar_ut_2017.pdf"),
+ "DAR_SUPP_2023": ("https://blog.dar.org/2023/05/09/new-supplemental-application-review-process", "Today's DAR — New Supplemental Application Review Process (May 9, 2023)", "dar_supp_2023.html"),
+ "DAR_REG_2010": ("https://www.dar.org/sites/default/files/members/darnet/forms/RGG-3003.pdf", "DAR — Registrar Guide (December 2010, older)", "dar_reg_2010.pdf"),
+ "DAR_PACKET_2022": ("https://www.dar.org/sites/default/files/members/darnet/forms/NIP-2022-1001.pdf", "DAR — National Information Packet (2022)", "dar_packet_2022.pdf"),
 }
 
 # ---- t127u standing rule: every source is tagged by who publishes it. ----
@@ -145,6 +193,10 @@ SCOPE.update({
     "NYPL": "third-party", "UELAC": "third-party", "FOLD3_PENSION": "third-party",
     # t193: SAR/DAR national pages; everything else on the hire-a-pro guide and the Cloudflare page is third-party.
     "SAR_RESEARCH_CONTACT": "national", "DAR_LIB_SEARCHSVC": "national", "SAR_LIB_RESEARCH": "national",
-    "ICAPGEN_COST": "third-party", "MAYFLOWER_RS": "third-party", "LLC_LINEAGE": "third-party", "BCG_HOME": "third-party", "BCG_ABOUT": "third-party", "APG_ABOUT": "third-party", "ICAPGEN_FIND": "third-party", "CF_WA": "third-party"})
+    "ICAPGEN_COST": "third-party", "LLC_LINEAGE": "third-party", "BCG_HOME": "third-party", "BCG_ABOUT": "third-party", "APG_ABOUT": "third-party", "ICAPGEN_FIND": "third-party", "CF_WA": "third-party"})
 SCOPE.update({"DAR_GRS": "national", "DAR_NOTICE": "national", "NYSA_PATH": "state", "NYSA_A0200": "state", "NYSA_A0447": "state", "NYSL_BOOKS": "state", "MSA_S1422": "state", "MSA_S1423": "state", "LVA_PENS": "state", "UNH_ROLLS": "third-party", "KY_WARRANTS": "state", "NC_250": "state", "NSCDA_ROA": "national"})
 SCOPE.update({"BCG_AI": "third-party", "NGS_AI": "third-party", "CRAIG_PRIV": "third-party", "APG_ENEWS": "third-party", "APG_CODE": "third-party"})
+# Round 6. national = that society's own national site; state = one state's society; chapter-local = one DAR chapter.
+SCOPE.update({"SAR_COST": "national", "SAR_FAQ_COST": "national", "SAR_CAR_WAIVER": "national", "SAR_PRS_SITE": "national", "SAR_GRS_RATE": "national", "DAR_TUCSON": "chapter-local", "DAR_DENVER": "chapter-local", "MDSSAR": "state", "MAYFLOWER_RATES": "national", "GSMD_JOIN": "national", "GSMD_GUIDE": "national", "MD_MAYFLOWER_APP": "state", "MD_MAYFLOWER_FEES": "state", "MD_MAYFLOWER_DOCS": "state", "MI_MAYFLOWER": "state", "NSCDA_DC": "state", "NSCDA_RI": "state", "NSCDA_NY": "state", "CINC": "national", "CINC_PA": "state", "CINC_PA_GEN": "state", "CINC_MA": "state", "CINC_NJ": "state", "CINC_VA": "state", "CINC_NC": "state", "CAR_JOIN": "national", "CAR_FAQ": "national", "CAR_FEES": "national", "CAR_PACKET": "national", "CAR_GUIDE": "national", "CAR_NEWPAT": "national", "SR_JOIN": "national", "SR_INSTR": "national", "SR_PA": "state", "SR_VA": "state"})
+# Round 7. The 2006, 2010 and 2017 documents are older: page wording must give the year and never state them as current rules.
+SCOPE.update({"SAR_HARD": "national", "DAR_TERMS": "national", "DAR_DNA": "national", "DAR_DNA_FAQ": "national", "DAR_DNA_GUIDE": "national", "DAR_DNA_TEST": "national", "DAR_DNA_FORM": "national", "DAR_2006": "state", "DAR_UT_2017": "state", "DAR_SUPP_2023": "national", "DAR_REG_2010": "national", "DAR_PACKET_2022": "national"})

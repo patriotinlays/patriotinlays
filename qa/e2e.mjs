@@ -5,12 +5,15 @@
 // Serves dist/ on 127.0.0.1, drives both tools, checks localStorage isolation, network silence, mobile overflow,
 // print CSS and console errors, and saves screenshots to qa/screens/.
 import { createServer } from "node:http";
-import { readFileSync, existsSync, statSync, mkdirSync, writeFileSync } from "node:fs";
+import { readFileSync as readRaw, existsSync, statSync, mkdirSync, writeFileSync } from "node:fs";
 import { join, extname } from "node:path";
 import { createRequire } from "node:module";
 import { chicagoDate, chicagoLongDate } from "../scripts/lib/chicago-date.mjs";
 import { blockBeacon, isBeacon } from "./lib/block-beacon.mjs";
 const require = createRequire(import.meta.url);
+// Round 5: dates in the built pages sit inside <time datetime="...">. The wording checks below read page text, so they read the
+// HTML without that wrapper; the wrapper itself has its own checks (Round 5 block), which use readRaw.
+const readFileSync = (f, enc) => { const x = readRaw(f, enc); return typeof x === "string" && String(f).endsWith(".html") ? x.replace(/<\/?time\b[^>]*>/g, "") : x; };
 let chromium;
 try { ({ chromium } = require("playwright-core")); }
 catch { console.error("playwright-core is not installed. Run: npm install --no-save playwright-core@1.64.1"); process.exit(2); }
@@ -86,7 +89,7 @@ const rows = await page.$$eval('[data-out=widow] tbody tr', (trs) => trs.map((tr
 const r1853 = rows.find((r) => r[0].includes("1853")); const r1855 = rows.find((r) => r[0].includes("February 28, 1855"));
 check("Widow checker (Nov 5, statute text): a 1780 marriage rules out the 1853 and Feb-1855 acts by the dates (they covered marriages after January 1800)", r1853?.[1].includes("Ruled out by the dates") && r1855?.[1].includes("Ruled out by the dates") && /January 1800/.test(r1853?.[1]), `${r1853?.[1].slice(0, 30)} | ${r1855?.[1].slice(0, 30)}`);
 const next1853 = await page.$$eval('[data-out=widow] tbody tr', (trs) => trs.find((tr) => tr.cells[0].textContent.includes("1853")).cells[2].textContent);
-check("Widow checker: the ruled-out 1853 row gives the rule from the law's text and says no action is needed", /Revolutionary army, married after January 1800/.test(next1853) && /No action needed/.test(next1853), next1853.slice(0, 80));
+check("Widow checker: the ruled-out 1853 row gives the rule from the law's text and its one next step", /Revolutionary army, married after January 1800/.test(next1853) && /If something you typed is wrong, fix it and check again/.test(next1853) && !/No action needed/.test(next1853), next1853.slice(0, 80));
 await fillDate(page, "tw-m", "1790"); await fillDate(page, "tw-e", "1779-10"); await page.fill("#tw-mo", "20"); await page.fill("#tw-d", ""); await page.click('form[data-form=widow] button[type=submit]');
 const r1836 = await page.$$eval('[data-out=widow] tbody tr', (trs) => trs.find((tr) => tr.cells[0].textContent.includes("1836")).cells[1].textContent);
 check("Widow checker (audit 2): 1836 'Ruled out by the dates' says why: married 1790, service ended October 1779, and the rule", /Ruled out by the dates/.test(r1836) && /1790/.test(r1836) && /October 1779/.test(r1836) && !/1779-10/.test(r1836) && /marriage came after his service ended/.test(r1836), r1836.slice(0, 160));
@@ -101,7 +104,7 @@ check("Widow checker (audit 3 #1): married 1790, service ended 1779, no months t
     v("1836") === "Ruled out by the dates" && v("1838") === "Still possible: need whether he served 6 months or more, and his kind of service" && v("1848") === "Still possible: need his kind of service" && v("Bounty-land act").startsWith("Still possible: need how many days he served, or whether he was in a battle") && v("1878").startsWith("Still possible") && v("February 3, 1853") === "Ruled out by the dates" && v("February 28, 1855") === "Ruled out by the dates"
     && d.rows.filter((r) => /^Fits/.test(r[1])).length === 0, JSON.stringify(d.rows.map((r) => r[1])));
   const out1836 = await page.$$eval("[data-out=widow] tbody tr", (trs) => trs.find((tr) => tr.cells[0].textContent.includes("1836")).cells[2].textContent);
-  check("Widow checker (audit 4 #3): the ruled-out 1836 row says no action is needed and no longer says 'find out what kind of unit'", /No action needed for this law/.test(out1836) && !/find out/i.test(out1836), out1836.slice(0, 160));
+  check("Widow checker (audit 4 #3): the ruled-out 1836 row gives its one next step (Round 5: search the pension index anyway, not 'No action needed') and no longer says 'find out what kind of unit'", /so search the pension index anyway/.test(out1836) && !/No action needed/.test(out1836) && !/find out/i.test(out1836), out1836.slice(0, 160));
   await page.click("[data-out=widow] [data-ask-link]");
   check("Widow checker, dates only: asks the one question that settles the most (his kind of service) and its link, named for the box, goes to that box", d.key === "kind" && d.href === "#tw-k" && /What kind of service was it\?/.test(d.ask) && (await page.evaluate(() => document.activeElement?.id)) === "tw-k", d.ask);
   await page.selectOption("#tw-k", "militia"); await page.click('form[data-form=widow] button[type=submit]');
@@ -428,8 +431,8 @@ const homeOrder = await page.evaluate(() => [...document.querySelectorAll("main 
     && /organize the records that connect you to a Revolutionary War patriot/.test(hm.text) && /Widow Pension Law Checker/.test(hm.text) && /Lineage Evidence Matrix/.test(hm.text) && /what you type into the tools stays in your own browser\./.test(hm.text), JSON.stringify({ ...hm, text: hm.text.slice(0, 80) }));
   check("Home (Nov 5 lock, SAR line updated by t125u): the exact AI line, the exact SAR line (sourced), no unsourced 'most people get stuck' / 'give up' / guarantee lines", hm.ai === "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there."
     && /SAR's local sponsor can guide you through the application\./.test(hm.text) && !/most people get stuck|give up|so that doesn't happen to you|make sure you walk/i.test(hm.text) && !/No person reviews/i.test(await page.textContent("main")), hm.ai); }
-const firstLinks = await page.$$eval("main a", (as) => as.map((a) => a.getAttribute("href")).filter((h) => !h.startsWith("#src-")).slice(0, 3));
-check("Home: the first links (after source notes) are the worksheet, the widow checker and the Roadmap guide", firstLinks[0] === "/tools/lineage-matrix/" && firstLinks[1] === "/tools/widow-pension-checker/" && firstLinks[2] === "/guides/lineage-proof-roadmap/", firstLinks.join(" "));
+const firstLinks = await page.$$eval("main a", (as) => as.filter((a) => !a.closest("[data-diy]")).map((a) => a.getAttribute("href")).filter((h) => !h.startsWith("#src-")).slice(0, 3));
+check("Home: the first links (after source notes and the owner's hiring-guide link) are the worksheet, the widow checker and the Roadmap guide", firstLinks[0] === "/tools/lineage-matrix/" && firstLinks[1] === "/tools/widow-pension-checker/" && firstLinks[2] === "/guides/lineage-proof-roadmap/", firstLinks.join(" "));
 const navLinks = await page.$$eval("header.site nav a", (as) => as.map((a) => [a.getAttribute("href"), a.textContent]));
 check("Navigation: 'Start here' (the Roadmap) comes first, then the widow-pension check", navLinks[0][0] === "/guides/lineage-proof-roadmap/" && navLinks[0][1] === "Start Here" && navLinks[1][0] === "/tools/widow-pension-checker/", navLinks.map((x) => x[1]).join(" | "));
 // The beginner's three clicks: the big button -> Roadmap, whose top has "How to join" and "Step 0"
@@ -444,14 +447,14 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
 const glossTerms = ["DAR:", "SAR:", "NSCDA:", "Lineage society:", "Patriot:", "Bounty land:", "Stat.:"];
 check("Home glossary also explains 'Bounty land' and 'Stat.', each sourced", ["Bounty land:", "Stat.:"].every((k) => gloss.includes(k)) && /Statutes at Large/.test(gloss) && /free land in the public domain/.test(gloss));
 const defsBad = [];
-for (const gp of ["/guides/lineage-proof-roadmap/", "/guides/substitute-evidence/", "/guides/read-pension-file/", "/guides/records-by-state/", "/guides/bounty-land-warrants/", "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/", "/tools/widow-pension-checker/", "/tools/lineage-matrix/"]) {
+for (const gp of ["/guides/lineage-proof-roadmap/", "/guides/substitute-evidence/", "/guides/read-pension-file/", "/guides/records-by-state/", "/guides/bounty-land-warrants/", "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/", "/guides/other-lineage-societies/", "/guides/brick-walls/", "/tools/widow-pension-checker/", "/tools/lineage-matrix/"]) {
   const h = readFileSync(join(DIST, gp, "index.html"), "utf8"); const d = (h.match(/<details class="defs"[\s\S]*?<\/details>/) || [""])[0];
   const isTool = gp.startsWith("/tools/");
   // Guides: defs sit right under the title (t146: after the "In Short" box). Tool pages: title, purpose, limits, then tool; glossary sits below the tool.
   const isEnd = h.indexOf("</aside>", h.indexOf("data-in-short")) + 8;
   const posOk = isTool ? (d && h.indexOf(d) > h.indexOf("data-tool=")) : (d && h.indexOf("data-in-short") > h.indexOf("</h1>") && h.indexOf(d) === isEnd && h.slice(h.indexOf("</h1>") + 5, h.indexOf("data-in-short")).trim() === '<aside class="in-short"');
   if (!d || !posOk || !glossTerms.every((k) => d.includes(`<strong>${k}</strong>`)) || !/<sup><a href="#src-/.test(d) || !d.includes('href="/#glossary"')) defsBad.push(gp); }
-check("Definitions box (DAR, SAR, NSCDA, lineage society, patriot, bounty land, Stat.) on all 11 guides (under title) and both tools (below the tool), sourced", defsBad.length === 0, defsBad.join(" "));
+check("Definitions box (DAR, SAR, NSCDA, lineage society, patriot, bounty land, Stat.) on all 13 guides (under title) and both tools (below the tool), sourced", defsBad.length === 0, defsBad.join(" "));
 { // Audit 3 #7: plain terms
   const homeHtml = readFileSync(join(DIST, "index.html"), "utf8"); const mainTxt = homeHtml.slice(homeHtml.indexOf("</h1>", homeHtml.indexOf("<main"))).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
   const firstP = mainTxt.search(/patriot/i);
@@ -465,18 +468,18 @@ check("Both reports link to the definitions", ["/tools/widow-pension-checker/rep
 const plainTerms = ["/tools/widow-pension-checker/", "/guides/bounty-land-warrants/"].every((p) => { const h = readFileSync(join(DIST, p, "index.html"), "utf8").replace(/<details[\s\S]*?<\/details>/, ""); return /free land in the public domain/.test(h); })
   && /Statutes at Large/.test(readFileSync(join(DIST, "tools/widow-pension-checker/index.html"), "utf8").replace(/<details[\s\S]*?<\/details>/, ""));
 check("Plain terms: the widow checker page and the bounty-land guide explain 'Stat.' and 'bounty land' in the text too", plainTerms);
-check("No doubled source markers like [1][1] on any page", htmlFiles.every((f) => !/(<sup><a href="#src-(\d+)"[^>]*>\[\d+\]<\/a><\/sup>)<sup><a href="#src-\2"/.test(readFileSync(f, "utf8"))));
+check("No doubled source markers like [1][1] on any page", htmlFiles.every((f) => !/<a href="#src-(\d+)"[^>]*>\[\d+\]<\/a>(?:<\/sup>\s*<sup>)?<a href="#src-\1"/.test(readFileSync(f, "utf8"))));
 { // Logo (A0): every page links the new icons and a share image, all cache-busted; the old "PI" icon is gone.
   const bad = htmlFiles.filter((f) => { const h = readFileSync(f, "utf8");
     return !/<link rel="icon" href="\/favicon\.svg\?v=[0-9a-f]{10}" type="image\/svg\+xml">/.test(h) || !/<link rel="icon" href="\/favicon-32\.png\?v=[0-9a-f]{10}" type="image\/png" sizes="32x32">/.test(h) || !/<link rel="apple-touch-icon" href="\/apple-touch-icon\.png\?v=[0-9a-f]{10}" sizes="180x180">/.test(h)
       || !/<meta property="og:image" content="https:\/\/patriotinlays\.com\/assets\/og-image\.png\?v=[0-9a-f]{10}">/.test(h) || !/<img class="logo" src="\/assets\/logo-horizontal-white\.svg\?v=[0-9a-f]{10}" alt="Patriot, In Lay Terms"/.test(h); });
   const fav = readFileSync(join(DIST, "favicon.svg"), "utf8");
   check(`Logo: all ${htmlFiles.length} pages link the new favicon (SVG + 32/16 PNG), apple-touch-icon and og:image, with the header logo, all cache-busted; the old 'PI' icon is replaced`, bad.length === 0 && !/>PI</.test(fav) && /#0f2444/.test(fav) && ["favicon-32.png", "favicon-16.png", "apple-touch-icon.png", "assets/og-image.png", "assets/logo-horizontal-white.svg"].every((f) => existsSync(join(DIST, f))), bad.map((f) => f.replace(DIST, "")).join(" ")); }
-const guidePaths = ["/guides/lineage-proof-roadmap/", "/guides/substitute-evidence/", "/guides/read-pension-file/", "/guides/records-by-state/", "/guides/bounty-land-warrants/", "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/"];
+const guidePaths = ["/guides/lineage-proof-roadmap/", "/guides/substitute-evidence/", "/guides/read-pension-file/", "/guides/records-by-state/", "/guides/bounty-land-warrants/", "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/", "/guides/other-lineage-societies/", "/guides/brick-walls/"];
 const guideBad = [];
 for (const gp of guidePaths) { const h = readFileSync(join(DIST, gp, "index.html"), "utf8");
   if (!/<h2 id="what-to-do-next">/.test(h) || !h.includes('href="/tools/lineage-matrix/"') || !h.includes('href="/tools/widow-pension-checker/"') || !h.includes("chapter-locator") || !/class="next-guide"/.test(h)) guideBad.push(gp); }
-check("Guides: all 11 end with 'What to do next' (both tools, chapter finder) and a next-guide link", guideBad.length === 0, guideBad.join(" "));
+check("Guides: all 13 end with 'What to do next' (both tools, chapter finder) and a next-guide link", guideBad.length === 0, guideBad.join(" "));
 const toolGuideLinks = ["/tools/widow-pension-checker/", "/tools/lineage-matrix/"].every((p) => /href="\/guides\/[a-z-]+\/"/.test(readFileSync(join(DIST, p, "index.html"), "utf8")));
 check("Tools: each tool page links to matching guides", toolGuideLinks);
 const deadEnds = ["/about/", "/privacy/", "/contact/", "/sources/"].filter((p) => (readFileSync(join(DIST, p, "index.html"), "utf8").match(/data-start-card="/g) || []).length !== 3);
@@ -493,7 +496,7 @@ check("Network: zero requests while using the tools (after page load)", duringIn
 
 // ---- Mobile and desktop rendering ----
 const pagesToCheck = ["/", "/guides/lineage-proof-roadmap/", "/guides/substitute-evidence/", "/guides/read-pension-file/", "/guides/records-by-state/", "/guides/bounty-land-warrants/",
-  "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/",
+  "/guides/census-bridge/", "/guides/patriotic-service/", "/guides/same-name/", "/guides/patriot-or-loyalist/", "/guides/application-problems/", "/guides/hire-a-pro/", "/guides/other-lineage-societies/", "/guides/brick-walls/",
   "/tools/widow-pension-checker/", "/tools/lineage-matrix/", "/tools/widow-pension-checker/report/", "/tools/lineage-matrix/report/", "/about/", "/privacy/", "/contact/", "/sources/", "/faq/", "/walkthroughs/"];
 const mobile = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
 const mp = await mobile.newPage(); const overflow = [];
@@ -657,10 +660,10 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
     sizes[w] = await pg.evaluate(() => { const s = document.querySelector("h1.home-h1 [data-subtitle]"); const cs = getComputedStyle(s); return { fs: parseFloat(cs.fontSize), lines: Math.round(s.getBoundingClientRect().height / parseFloat(cs.lineHeight)) }; });
     await c.close(); }
   globalThis.__homeHeading = sizes;
-  check("t123u #1: on phones the home heading is about 25% smaller (24px -> 18px) and fits in at most 4 lines at 375px and 390px; 600px and wider unchanged (28.8px)",
-    sizes[375].fs === 18 && sizes[390].fs === 18 && sizes[375].lines <= 4 && sizes[390].lines <= 4 && sizes[600].fs === 28.8 && sizes[1280].fs === 28.8, JSON.stringify(sizes)); }
+  check("t123u #1: (size raised in Round 5): on phones the home heading is 24px and fits in at most 4 lines at 375px and 390px; 600px and wider unchanged (28.8px)",
+    sizes[375].fs === 24 && sizes[390].fs === 24 && sizes[375].lines <= 4 && sizes[390].lines <= 4 && sizes[600].fs === 28.8 && sizes[1280].fs === 28.8, JSON.stringify(sizes)); }
 { const lp = JSON.parse(readFileSync(join(ROOT, "manifest/source-last-passed.json"), "utf8")).sources; const bad = []; const seen = [];
-  for (const g of ["lineage-proof-roadmap", "substitute-evidence", "read-pension-file", "records-by-state", "bounty-land-warrants", "census-bridge", "patriotic-service", "same-name", "patriot-or-loyalist", "application-problems", "hire-a-pro"]) {
+  for (const g of ["lineage-proof-roadmap", "substitute-evidence", "read-pension-file", "records-by-state", "bounty-land-warrants", "census-bridge", "patriotic-service", "same-name", "patriot-or-loyalist", "application-problems", "hire-a-pro", "other-lineage-societies", "brick-walls"]) {
     const h = readFileSync(join(DIST, "guides", g, "index.html"), "utf8"); const shown = (h.match(/Sources last checked (\d{4}-\d{2}-\d{2})/) || [])[1];
     const srcs = [...(h.match(/<h2 id="sources">Sources<\/h2><ol class="sources">([\s\S]*?)<\/ol>/) || ["", ""])[1].matchAll(/<span class="url">([^<]+)<\/span>/g)].map((m) => m[1].replace(/&amp;/g, "&"));
     const missing = srcs.filter((u) => !lp[u]); const oldest = srcs.map((u) => lp[u]).filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b))[0]; const want = oldest ? chicagoDate(oldest) : null;
@@ -922,7 +925,7 @@ const { readdirSync: rd132 } = await import("node:fs");
   const hits = all.filter((f) => /collects? nothing|collect nothing|nothing is collected/i.test(readFileSync(f, "utf8")));
   check("t132 #2: no built page says the site 'collects nothing'", hits.length === 0, hits.join(","));
   const ap = text("guides/application-problems"); const claims = JSON.parse(readFileSync(join(ROOT, "manifest/claims.json"), "utf8")); const ids = JSON.stringify(claims);
-  check("t132 #3 / t146 #2: Application Returned's non-refundable line now cites SAR's application guide (re-sourced from the Ohio talk), followed by 'Confirm current fees with your registrar.'; '$100', ohsar-fee and ohsar-nonrefundable are gone (page and manifest)", /SAR's application guide says an applicant's filing fee is not refundable\.\s*\S*\s*Confirm current fees with your registrar\./.test(ap) && !ap.includes("$100") && !all.some((f) => readFileSync(f, "utf8").includes("$100")) && !ids.includes('"ohsar-fee"') && !ids.includes('"ohsar-nonrefundable"') && ids.includes('"sar-apg-fee-nonrefundable"'), ap.match(/not refundable.{0,80}/)?.[0]); }
+  check("t132 #3 / t146 #2: Application Returned's non-refundable line now cites SAR's application guide (re-sourced from the Ohio talk), followed by 'Confirm current fees with your registrar.'; '$100', ohsar-fee and ohsar-nonrefundable are gone (page and manifest)", /SAR's application guide says an applicant's filing fee is not refundable\.\s*\S*\s*Confirm current fees with your registrar\./.test(ap) && !ap.includes("$100") && !all.some((f) => !f.includes("other-lineage-societies") && readFileSync(f, "utf8").includes("$100")) && !ids.includes('"ohsar-fee"') && !ids.includes('"ohsar-nonrefundable"') && ids.includes('"sar-apg-fee-nonrefundable"'), ap.match(/not refundable.{0,80}/)?.[0]); }
 // ---- t133: no page-level About row; phone footer 2-column grid, links on one line; desktop footer unchanged; 'About' label; cards replace 'Ready to start?'; smaller phone gap ----
 { const { readdirSync: rd133 } = await import("node:fs");
   const all = (function walk(d) { return rd133(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(join(d, e.name)) : e.name.endsWith(".html") ? [join(d, e.name)] : []); })(DIST);
@@ -957,7 +960,7 @@ const { readdirSync: rd132 } = await import("node:fs");
       check("t133 #4 (390px): the empty space between the last content and the footer is at most 48px (was 77-126px)", vals.every((v) => v.gap <= 48), JSON.stringify(Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v.gap]))));
       check("t133 #3 (390px): the three cards are stacked on the inner pages", ["/about/", "/privacy/"].every((p) => out[p].cards === 3 && out[p].stacked), JSON.stringify(out["/about/"])); }
     else { await pg.goto(BASE + "/about/"); await pg.evaluate(() => scrollTo(0, document.body.scrollHeight)); await pg.screenshot({ path: join(SHOTS, `t133-about-bottom-${w}.png`) });
-      check("t133 #2 / t134 (1280px): desktop footer unchanged: inline links (block layout, not grid or flex), 14px, 1rem apart, all 7 on one row, 'About' first, footer label now 'Sources', disclaimer 14px", vals.every((v) => v.cols === 0 && v.display === "block" && v.font === "14px" && v.nav === "16px" && v.n === 7 && v.labels[0] === "About" && v.labels.includes("Sources") && v.oneLine && v.pFont === "14px"), JSON.stringify(out["/about/"]));
+      check("t133 #2 / t134 (1280px): desktop footer (Round 5: centered row, 20px apart): 14px, all 7 on one row, 'About' first, footer label now 'Sources', disclaimer 14px", vals.every((v) => v.cols === 0 && v.display === "flex" && v.justify === "center" && v.gapCss === "4px 20px" && v.font === "14px" && v.nav === "0px" && v.n === 7 && v.labels[0] === "About" && v.labels.includes("Sources") && v.oneLine && v.pFont === "14px"), JSON.stringify(out["/about/"]));
       check("t133 #3 (1280px): the three cards sit side by side on the inner pages", ["/about/", "/privacy/"].every((p) => out[p].cards === 3 && out[p].sideBySide), JSON.stringify(out["/about/"])); }
     await cx.close(); } }
 // ---- t138: About page "Why 'Patriot, In Lay Terms'?" section, the owner's exact words, right after the opening description ----
@@ -976,7 +979,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const walk146 = (d) => rd146(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk146(join(d, e.name)) : e.name.endsWith(".html") ? [join(d, e.name)] : []);
   const files = walk146(DIST); const rel = (f) => f.slice(DIST.length);
   const txt146 = (s) => s.replace(/<[^>]+>/g, "").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').trim();
-  const GUIDES = ["lineage-proof-roadmap", "substitute-evidence", "read-pension-file", "records-by-state", "bounty-land-warrants", "census-bridge", "patriotic-service", "same-name", "patriot-or-loyalist", "application-problems", "hire-a-pro"];
+  const GUIDES = ["lineage-proof-roadmap", "substitute-evidence", "read-pension-file", "records-by-state", "bounty-land-warrants", "census-bridge", "patriotic-service", "same-name", "patriot-or-loyalist", "application-problems", "hire-a-pro", "other-lineage-societies", "brick-walls"];
   // #3: one "In Short" box on each guide, under the title and before the glossary, three labelled lines, a working Then-link.
   const isBad = []; const linkBad = []; const boxes = {};
   for (const g of GUIDES) { const h = readFileSync(join(DIST, "guides", g, "index.html"), "utf8");
@@ -990,7 +993,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     for (const u of thenA) { const [path, hash] = u.split("#"); const f = join(DIST, path, "index.html");
       if (!/^\/(tools|guides)\//.test(path) || !existsSync(f)) linkBad.push(`${g}: ${u}`); else if (hash && !readFileSync(f, "utf8").includes(`id="${hash}"`)) linkBad.push(`${g}: ${u} (no #${hash})`); } }
   writeFileSync(join(REL, "in-short-boxes.json"), JSON.stringify(boxes, null, 2));
-  check("t146 #3: all 11 guides have one 'In Short' box right under the title and right before the glossary, with 'This guide helps you / Start by / Then' lines of about 20 words or fewer", isBad.length === 0, isBad.join(","));
+  check("t146 #3: all 13 guides have one 'In Short' box right under the title and right before the glossary, with 'This guide helps you / Start by / Then' lines of about 20 words or fewer", isBad.length === 0, isBad.join(","));
   check("t146 #3: every In Short 'Then' line links to a tool or guide page that exists (and its #anchor, if any)", linkBad.length === 0, linkBad.join(" | "));
   // #4: Title Case for every heading in the built pages, page titles, the menu and the named section links.
   const tcBad = [];
@@ -1107,7 +1110,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
 { const hm = readFileSync(join(DIST, "index.html"), "utf8"); const md10 = readFileSync(join(ROOT, "src/partials/home.md"), "utf8");
   const ids = [...md10.matchAll(/\[\[claim:([a-z0-9-]+)\]\]/g)].map((m) => m[1]);
   const det = (hm.match(/<details class="home-more" data-home-more>[\s\S]*?<\/details>/g) || []);
-  const supCount = (h) => (h.match(/<sup[^>]*><a href="#src-/g) || []).length;
+  const supCount = (h) => (h.match(/<a href="#src-\d+" title="/g) || []).length; // Round 5: neighboring markers share one <sup>, so count the links
   const mission = hm.slice(hm.indexOf("data-mission"), hm.indexOf("</section>", hm.indexOf("data-mission")));
   check("t150: the home page has one 'Why This Site Exists' expand (native details, no 'open' attribute) holding the four longer paragraphs; purpose paragraph, 'It's free' line and AI line stay outside it",
     det.length === 1 && /^<details class="home-more" data-home-more><summary>Why This Site Exists<\/summary>/.test(det[0]) && (det[0].match(/<p>/g) || []).length === 4
@@ -1116,7 +1119,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   // Adjacent markers from the same source render as one citation, so the expected count collapses those runs.
   const srcOf = new Map(JSON.parse(readFileSync(join(ROOT, "manifest/claims.json"), "utf8")).claims.map((c) => [c.claim_id, c.source_url]));
   const want10 = [...md10.matchAll(/(?:\[\[claim:[a-z0-9-]+\]\]\s*)+/g)].reduce((n, m) => n + [...m[0].matchAll(/\[\[claim:([a-z0-9-]+)\]\]/g)].map((x) => srcOf.get(x[1])).filter((u, i, a) => i === 0 || u !== a[i - 1]).length, 0);
-  const titles10 = [...mission.matchAll(/<sup><a href="#src-\d+" title="([^"]+)">/g)].map((m) => m[1]);
+  const titles10 = [...mission.matchAll(/<a href="#src-\d+" title="([^"]+)">/g)].map((m) => m[1]);
   check(`t150: every home-page claim marker in home.md (${ids.length} markers, ${want10} citations) still renders as a citation in the home text (${supCount(mission)}; ${supCount(det[0] || "")} inside the expand), every marker's claim is in the manifest`, ids.length >= 8 && ids.every((id) => srcOf.has(id)) && supCount(mission) === want10 && titles10.length === want10, JSON.stringify({ ids: ids.length, want10, sups: supCount(mission) }));
   const REL10 = join(ROOT, "qa/release-logs/t150"); mkdirSync(REL10, { recursive: true });
   for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); await pg.goto(BASE + "/");
@@ -1439,7 +1442,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     if (missing.length) ogBad.push(`${p}: missing ${missing.map((x) => x instanceof RegExp ? x.source : x).join(" | ")}`);
   }
   check("t157: every page has a unique meta description, 120–155 characters, matching the t157 list and used for og:description and twitter:description",
-    descBad.length === 0 && htmlFiles17.length === 24, descBad.join(" || ") + ` pages=${htmlFiles17.length}`);
+    descBad.length === 0 && htmlFiles17.length === 26, descBad.join(" || ") + ` pages=${htmlFiles17.length}`);
   check("t157: every page <title> is unique, matches its visible heading in Title Case, and keeps the site-name suffix only when the full title is ≤ 60 characters",
     titleBad.length === 0, titleBad.join(" || "));
   check("t157: every page has og:type, og:title, og:description, og:url, og:image (absolute, cache-busted existing share image), twitter:card summary_large_image, twitter:title, twitter:description, twitter:image",
@@ -1452,7 +1455,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     if (d !== expect) smBad.push(`${p}: sitemap ${d} != ${expect}`);
   }
   check("t157: sitemap.xml lastmod on each URL is the Chicago date of that page's last content change (git history of its source files, ignoring template-only and meta-only commits)",
-    urls.length === 21 && smBad.length === 0 && !sm.includes("/report/") && !sm.includes("404"), `n=${urls.length} ${smBad.join(" || ")}`);
+    urls.length === 23 && smBad.length === 0 && !sm.includes("/report/") && !sm.includes("404"), `n=${urls.length} ${smBad.join(" || ")}`);
   // Spot-check that the visible body did not gain search-housekeeping copy: the t156 callout is still the only Roadmap line, home intro is unchanged, no new visible "meta" text.
   for (const p of ["/tools/widow-pension-checker/", "/tools/lineage-matrix/"]) {
     const h = readFileSync(join(DIST, p, "index.html"), "utf8");
@@ -1461,7 +1464,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   }
   const homeH = readFileSync(join(DIST, "index.html"), "utf8");
   check("t157: home page visible intro, AI line, and guide-list blurbs are unchanged (meta lives only in <head>)",
-    homeH.includes("Two free tools and 11 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser.")
+    homeH.includes("Two free tools and 13 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser.")
     && homeH.includes("A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.")
     && !homeH.includes("data-roadmap-callout")
     && (homeH.match(/<meta name="description"/g) || []).length === 1);
@@ -1491,7 +1494,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     const textOk = h.cards.length === 3 && h.cards.every((c, i) => c.title === want[i][0] && c.line === want[i][1] && c.btn === want[i][2] && c.href === want[i][3]);
     const layout = w < 760 ? h.cards.every((c, i) => i === 0 || (c.top > h.cards[i - 1].top && c.left === h.cards[0].left)) : h.cards.every((c) => c.top === h.cards[0].top) && h.cards[1].left > h.cards[0].left;
     check(`t130 #1 (${w}px): under the heading and independent line, the owner's sentence, then the three start cards (${w < 760 ? "stacked" : "side by side"}) with his exact titles, lines and navy buttons, then 'See How The Tools Work', then the longer paragraphs; the 'Ready to get started?' box is gone`,
-      h.intro === "Two free tools and 11 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser." && h.order.every((x, i) => x >= 0 && (i === 0 || x > h.order[i - 1])) && textOk && layout && h.seeHow[0] === "See How The Tools Work" && h.seeHow[1] === "/walkthroughs/" && !h.oldBox && h.sw <= w + 1, JSON.stringify({ order: h.order, cards: h.cards.map((c) => [c.top, c.left]), seeHow: h.seeHow, oldBox: h.oldBox }));
+      h.intro === "Two free tools and 13 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser." && h.order.every((x, i) => x >= 0 && (i === 0 || x > h.order[i - 1])) && textOk && layout && h.seeHow[0] === "See How The Tools Work" && h.seeHow[1] === "/walkthroughs/" && !h.oldBox && h.sw <= w + 1, JSON.stringify({ order: h.order, cards: h.cards.map((c) => [c.top, c.left]), seeHow: h.seeHow, oldBox: h.oldBox }));
     check(`t130 #3 (${w}px): start cards have a soft warm background and navy buttons with white text`, h.cards.every((c) => c.bg === "rgb(19, 41, 75)" && c.color === "rgb(255, 255, 255)" && c.cardBg !== "rgba(0, 0, 0, 0)" && c.cardBg !== "rgb(255, 255, 255)"), JSON.stringify(h.cards.map((c) => [c.bg, c.color, c.cardBg])));
     check(`t130 #3 (${w}px): home guide titles are bolder and larger than their descriptions; more space between sections`, +h.guideTitle[0] >= 700 && +h.guideTitle[0] > +h.guideDesc[0] && h.guideTitle[1] > h.guideDesc[1] && h.gap >= 40, JSON.stringify({ t: h.guideTitle, d: h.guideDesc, gap: h.gap }));
     check(`t130 #3 (${w}px): the top menu is fully visible (wraps, never hidden) in white on navy`, h.navVisible && h.navColor === "rgb(255, 255, 255)" && h.headerBg === "rgb(19, 41, 75)", JSON.stringify({ nav: h.navVisible, c: h.navColor, bg: h.headerBg }));
@@ -1572,7 +1575,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
 }
 
 
-// ---- t170: "based on each person's era and state"; phone footer links do not wrap at 390px; glossary labels stay small-caps ----
+// ---- t170: "based on each person's era and state"; phone footer links do not wrap at 390px; glossary labels ----
 { const REL170 = join(ROOT, "qa/release-logs/t170"); mkdirSync(REL170, { recursive: true });
   const { readdirSync: rd170 } = await import("node:fs");
   const walk170 = (d) => rd170(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk170(join(d, e.name)) : e.name.endsWith(".html") ? [join(d, e.name)] : []);
@@ -1583,7 +1586,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const hasNew = files170.filter((f) => readFileSync(f, "utf8").includes(newPhrase)).map((f) => f.slice(DIST.length));
   check("t170 #3: the old phrase 'fitted to each person's era and state' is gone from every built page; the new 'based on...' wording is present",
     hasOld.length === 0 && hasNew.length > 0, JSON.stringify({ hasOld, hasNew }));
-  // Glossary labels: still "Patriot:" in the HTML (not rewritten), still all-small-caps. Not title-cased as headings.
+  // Glossary labels: still "Patriot:" in the HTML (not rewritten), in the plain bold label style (Round 5). Not title-cased as headings.
   const gPages = ["/guides/same-name/", "/tools/lineage-matrix/", "/"];
   for (const w of [390, 1280]) {
     const cx = await browser.newContext({ viewport: { width: w, height: 900 } });
@@ -1599,16 +1602,16 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
         const cs = getComputedStyle(strong);
         return { ok: true, text: strong.textContent, caps: cs.fontVariantCaps, family: cs.fontFamily };
       });
-      if (!g.ok || g.text !== "Patriot:" || g.caps !== "all-small-caps") gBad.push({ pth, g });
+      if (!g.ok || g.text !== "Patriot:" || g.caps !== "normal") gBad.push({ pth, g });
     }
-    check(`t170 #2 (${w}px): glossary row labels stay 'Patriot:' with all-small-caps (the title-case rule does not apply to them)`,
+    check(`t170 #2 (${w}px): glossary row labels stay 'Patriot:' in the plain bold label style, no small caps (the title-case rule does not apply to them)`,
       gBad.length === 0, JSON.stringify(gBad));
     // Footer wrap: every page, every footer link is one line at 390px. Do not change the footer if any wraps — just report.
     if (w === 390) {
       const pages = ["/","/about/","/ai-disclosure/","/contact/","/faq/","/privacy/","/sources/","/walkthroughs/",
         "/guides/lineage-proof-roadmap/","/guides/substitute-evidence/","/guides/read-pension-file/","/guides/records-by-state/",
         "/guides/bounty-land-warrants/","/guides/census-bridge/","/guides/patriotic-service/","/guides/same-name/",
-        "/guides/patriot-or-loyalist/","/guides/application-problems/","/guides/hire-a-pro/","/tools/widow-pension-checker/","/tools/lineage-matrix/",
+        "/guides/patriot-or-loyalist/","/guides/application-problems/","/guides/hire-a-pro/","/guides/other-lineage-societies/","/guides/brick-walls/","/tools/widow-pension-checker/","/tools/lineage-matrix/",
         "/tools/widow-pension-checker/report/","/tools/lineage-matrix/report/"];
       // 404
       pages.push("/404.html");
@@ -1668,7 +1671,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     && !text("tools/widow-pension-checker").includes("Widows could apply for pensions beginning in 1836.")
     && text("tools/widow-pension-checker").includes("it doesn't decide anything. DAR or SAR decides whether your evidence meets its membership rules.")
     && !text("tools/widow-pension-checker").includes("it never makes a decision about membership or a pension; your society does that")
-    && text("tools/widow-pension-checker").includes("Your dates don't meet this law's checked rules, but a rejected claim may still have left a file. Search the pension index anyway.")
+    && text("tools/widow-pension-checker").includes("A rejected claim may still have left a file, so search the pension index anyway.")
     && !text("tools/widow-pension-checker").includes("No action is needed for that law unless you typed something wrong.")
     && text("tools/widow-pension-checker").includes("Naval and marine officers and enlisted men were also included."));
   const sarCensus = "SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it.";
@@ -1783,8 +1786,8 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const FEE = "DAR requires an application fee plus first-year dues."; // t180: the owner's shorter fee wording
   const ASK = "Ask your chapter registrar for current amounts.";
   const road = text("guides/lineage-proof-roadmap"), probs = text("guides/application-problems"), mat = text("tools/lineage-matrix");
-  check("t179 #3: the owner's fee wording replaces the $75 sentence on the Roadmap; no '$75' and no 'six weeks' on any page; dar-fee and dar-six-weeks are gone from the manifest",
-    road.includes(FEE) && road.includes(ASK) && !/\$75/.test(road + probs) && !/six weeks/i.test(road + probs) && !byId.has("dar-fee") && !byId.has("dar-six-weeks") && byId.get("dar-fee-dues")?.source_url === "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates");
+  check("t179 #3: the owner's fee sentence stays on the Roadmap word for word; Round 6 restores the $75 fee and the six-week figure, now that DAR's FAQ page loads again, both tied to that page",
+    road.includes(FEE) && road.includes(ASK) && !/\$75|six weeks/i.test(probs) && ["dar-fee", "dar-six-weeks"].every((id) => byId.get(id)?.source_url === "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx") && byId.get("dar-fee-dues")?.source_url === "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates");
   check("t179 #1: dar-gen-1-3 and dar-biological are re-sourced to live DAR pages (Registrar General blog, membership FAQ)",
     byId.get("dar-gen-1-3")?.source_url === "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general" && byId.get("dar-gen-1-3").quote_excerpt === "It is a must that the first three generations of the application and supplemental have complete dates and places."
     && byId.get("dar-biological")?.source_url === "https://www.dar.org/national-society/faq/membership" && byId.get("dar-biological").quote_excerpt === "All lineage for DAR membership must be bloodline descent.");
@@ -1809,7 +1812,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   check("t180 #2: generations 1 to 3 need 'complete dates and places' on Substitute Evidence, the Roadmap table and the worksheet page; 'birth and death' wording gone from those three sentences",
     se.includes("Generations 1 to 3 are different: DAR expects complete dates and places for you, your parents and your grandparents.") && rd.includes("Generations 1–3 Complete dates and places for each person") && lm.includes("Generations 1 to 3 need complete dates and places, since DAR asks for them for those generations.")
     && !/birth and death dates and places|places of birth and death for each person|need birth and death evidence/.test(se + rd + lm));
-  check("t180 #1: Roadmap fee sentence is exactly the owner's t180 wording; the t179 'national dues' wording is gone", rd.includes("DAR requires an application fee plus first-year dues.") && rd.includes("Ask your chapter registrar for current amounts.") && !/national dues|add their own/.test(rd));
+  check("t180 #1: Roadmap fee sentence is exactly the owner's t180 wording; the t179 'add their own' wording stays out of it", rd.includes("DAR requires an application fee plus first-year dues.") && rd.includes("Ask your chapter registrar for current amounts.") && !/add their own/.test(rd));
 }
 
 // ---- t182: accuracy batch 2 (census/enslaved, SAR loyalty, SAR proof, trees, DAR 18+, 1820 act, signatures, service source, bracket wording, Step 0, other societies, SAR print) ----
@@ -1911,16 +1914,16 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const raw = (p) => readFileSync(join(DIST, p, "index.html"), "utf8");
   const T = (p) => raw(p).replace(/<script[\s\S]*?<\/script>/g, "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<span class="sr-only">[^<]*<\/span>/g, "").replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;|&rsquo;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").replace(/ ([.,;:])/g, "$1");
   const h = raw("guides/hire-a-pro"), t = T("guides/hire-a-pro");
-  check("t193: /guides/hire-a-pro/ is built with the guide layout (h1, Guide 11 of 11, In Short, glossary, What to do next, Sources with Last checked)",
-    /<h1[^>]*>Should You Hire A Pro\?<\/h1>/.test(h) && /Guide 11 of 11 · Sources last checked \d{4}-\d{2}-\d{2}/.test(h) && h.includes('data-in-short') && h.includes('<details class="defs"') && /<h2 id="what-to-do-next">/.test(h) && /<h2 id="sources">Sources<\/h2>/.test(h) && (h.match(/Last checked \d{4}-\d{2}-\d{2}/g) || []).length >= 10);
+  check("t193: /guides/hire-a-pro/ is built with the guide layout (h1, Guide 11 of 13, In Short, glossary, What to do next, Sources with Last checked)",
+    /<h1[^>]*>Should You Hire A Pro\?<\/h1>/.test(h) && /Guide 11 of 13 · Sources last checked \d{4}-\d{2}-\d{2}/.test(h) && h.includes('data-in-short') && h.includes('<details class="defs"') && /<h2 id="what-to-do-next">/.test(h) && /<h2 id="sources">Sources<\/h2>/.test(h) && (h.match(/Last checked \d{4}-\d{2}-\d{2}/g) || []).length >= 10);
   check("t193: every section heading is the owner's, in Title Case", ["The Short Answer", "Start With The Societies' Own Help", "Signs A Pro Might Be Worth It", "What A Pro Can And Can't Do", "What It Costs", "How To Find A Qualified Pro", "The Smart Order: Free First, Paid When Stuck", "Bring Your Work With You", "Suggestions Welcome"].every((x) => new RegExp(`<h2 id="[^"]+">${x.replace(/[?:.]/g, "\\$&").replace(/'/g, "(?:'|&#39;)")}</h2>`).test(h)));
   check("t193: 'Questions to ask before you hire:' stays a list lead-in paragraph (not a heading), followed by its five questions", /<p>Questions to ask before you hire:<\/p>\s*<ul>/.test(h) && ["Have you worked on DAR or SAR applications?", "Do you know the records in my patriot's state?", "What will it cost, and is there a limit on hours?"].every((q) => t.includes(q)));
   check("t193: the owner's key sentences are on the page word for word, each [S#] rendered as a source marker (no raw [S#] left)", [
     "You may not need to pay anyone.", 'DAR: DAR says, "A member will help guide you through completing and submitting your DAR membership application."',
     "SAR: the chapter registrar is often your local contact, who guides you through the application and can review what you've gathered.",
     'SAR also says: "State SAR Societies have genealogical helpers who assist potential members with application preparation."',
-    "About $15: copies from the SAR Library start at a $15 donation for the first 25 pages.", "the DAR Library's search service charges $50 an hour for DAR members and $75 for non-members.",
-    "A genealogy accrediting body says many charge between $50 and $200 per hour.", "the Mayflower Society charged $2,500 for members and $3,250 for non-members for application preparation.",
+    "About $15: copies from the SAR Library start at a $15 donation for the first 25 pages.", "The DAR Library's search service charges $50 an hour for DAR members and $75 for non-members.",
+    "A genealogy accrediting body says many charge between $50 and $200 per hour.", "the Mayflower Society lists $5,000 for research and putting your application together.",
     "Board for Certification of Genealogists (BCG): awards the Certified Genealogist credential; its directory lists Board-Certified Genealogists.",
     "Association of Professional Genealogists (APG): a professional organization representing more than 2,000 members, with a searchable directory. Membership is not the same as a credential.",
     "Three organizations keep directories, and they mean different things:", 'The worksheet\'s best label is "Evidence Entered — Review Required."',
@@ -1929,7 +1932,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   check("t193: listed with the other guides (home list, worksheet Related guides, guide 10's Next guide, sitemap); canonical is the apex",
     raw("").includes('<a class="guide-title" href="/guides/hire-a-pro/">Should You Hire A Pro?</a>') && /Related guides:[\s\S]{0,600}href="\/guides\/hire-a-pro\/"/.test(raw("tools/lineage-matrix"))
     && /Next guide: <a href="\/guides\/hire-a-pro\/">/.test(raw("guides/application-problems")) && readFileSync(join(DIST, "sitemap.xml"), "utf8").includes("<loc>https://patriotinlays.com/guides/hire-a-pro/</loc>")
-    && h.includes('<link rel="canonical" href="https://patriotinlays.com/guides/hire-a-pro/">') && (raw("").match(/class="guide-title"/g) || []).length === 11);
+    && h.includes('<link rel="canonical" href="https://patriotinlays.com/guides/hire-a-pro/">') && (raw("").match(/class="guide-title"/g) || []).length === 13);
   const priv = T("privacy"), pH = raw("privacy");
   check("t193 #2: Privacy says 'Cloudflare Web Analytics doesn't use cookies to collect usage metrics.' right after the page-visits line, sourced to Cloudflare's Web Analytics page",
     priv.includes("The site uses Cloudflare Web Analytics to count page visits. Cloudflare Web Analytics doesn't use cookies to collect usage metrics.") && pH.includes('href="https://www.cloudflare.com/web-analytics/"') && !/the site doesn't use cookies/i.test(priv));
@@ -1940,6 +1943,82 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     await pg.goto(`${BASE}/privacy/`); await pg.getByText("doesn't use cookies to collect usage metrics").first().scrollIntoViewIfNeeded(); await pg.screenshot({ path: join(REL193, `privacy-cookie-line-${w}.png`) });
     check(`t193 (${w}px): the new guide renders without horizontal overflow or page errors`, !ov && errs.length === 0, errs.join(" | ")); await cx.close(); }
 }
+
+// ---- Round 5 (Dec 24, 2026): typography, dates, footnotes, footer, home line, patriot list, one explanation per widow law ----
+{ const raw = htmlFiles.map((f) => [f.slice(DIST.length), readRaw(f, "utf8")]);
+  const M = "(?:January|February|March|April|May|June|July|August|September|October|November|December)"; const dateRe = new RegExp(`\\b\\d{4}-\\d{2}-\\d{2}\\b|\\b${M} \\d{1,2}, \\d{4}|\\b\\d{1,2} ${M} \\d{4}`);
+  const bare = raw.filter(([, h]) => dateRe.test(h.slice(h.indexOf("<body")).replace(/<(script|style|option|textarea|time)\b[\s\S]*?<\/\1>/g, "").replace(/<span class="url">[^<]*<\/span>/g, "").replace(/<[^>]+>/g, "\u0001"))).map(([p]) => p);
+  const badTime = raw.flatMap(([p, h]) => [...h.matchAll(/<time datetime="([^"]*)">([^<]*)<\/time>/g)].filter((m) => !/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(m[1]) || !m[2].includes(m[1].slice(0, 4))).map((m) => `${p} ${m[0]}`));
+  check("Round 5: every full date in page text is wrapped in <time> with a valid datetime, and none is nested inside an attribute", bare.length === 0 && badTime.length === 0 && raw.every(([, h]) => !/="[^"]*<time/.test(h) && !/<title>[^<]*<time/.test(h)), [...bare, ...badTime].slice(0, 4).join(" | "));
+  const supBad = raw.filter(([, h]) => /\s<sup>/.test(h) || /<\/sup>\s*<sup>/.test(h)).map(([p]) => p);
+  check("Round 5: no space before a footnote marker, and neighboring markers share one <sup>", supBad.length === 0 && raw.some(([, h]) => /\]<\/a><a href="#src-/.test(h)), supBad.slice(0, 4).join(" "));
+  check("Round 5: only the FAQ page's <main> has class faq", raw.filter(([, h]) => /<main[^>]*class="faq"/.test(h)).map(([p]) => p).join() === "/faq/index.html");
+  check("Round 5: the 1878 act is cited from its first page everywhere (20 Stat. 27); no '20 Stat. 29' or '20 Stat. 28' is left", raw.every(([, h]) => !/20 Stat\. 2[89]/.test(h)) && !/20 Stat\. 2[89]/.test(readRaw(join(ROOT, "src/tools/tool-a.js"), "utf8") + readRaw(join(ROOT, "manifest/claims.json"), "utf8") + readRaw(join(ROOT, "qa/walkthroughs/outputs.json"), "utf8")));
+  const lm = readFileSync(join(DIST, "tools/lineage-matrix/index.html"), "utf8").replace(/<sup>[\s\S]*?<\/sup>/g, "").replace(/<[^>]+>/g, "").replace(/&#39;/g, "'"); const n = (x) => lm.split(x).length - 1;
+  check("Round 5: the worksheet page gives SAR's census rule once and the 13-state list once, with no spliced '., and' sentence", n("accept 1850, 1860 and 1870 census households") === 1 && n("Connecticut, Delaware, Georgia, Maryland") === 1 && !/\.\s*, and/.test(lm), `${n("accept 1850, 1860 and 1870 census households")} ${n("Connecticut, Delaware, Georgia, Maryland")}`);
+  for (const w of [390, 820, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); await pg.goto(`${BASE}/`);
+    const h = await pg.evaluate(() => { const mid = (r) => (r.left + r.right) / 2; const lines = (el) => { const rg = document.createRange(); rg.selectNodeContents(el); const m = new Map(); for (const r of rg.getClientRects()) { const k = Math.round(r.top / 4); const o = m.get(k) || { left: 1e9, right: 0 }; m.set(k, { left: Math.min(o.left, r.left), right: Math.max(o.right, r.right) }); } return [...m.values()]; };
+      const p = document.querySelector("footer.site p"), d = document.querySelector("[data-diy]"); const pl = lines(p); const rows = new Map(); for (const a of document.querySelectorAll("footer.site a")) { const r = a.getBoundingClientRect(); const k = Math.round(r.top); const o = rows.get(k) || { left: 1e9, right: 0 }; rows.set(k, { left: Math.min(o.left, r.left), right: Math.max(o.right, r.right) }); }
+      const cards = [...document.querySelectorAll("[data-start-card]")].map((c) => [c.querySelector("h2"), c.querySelector("p"), c.querySelector("a.button-link")].map((e) => Math.round(e.getBoundingClientRect().top)));
+      const bh = [...document.querySelectorAll("[data-start-card] a.button-link")].map((e) => Math.round(e.getBoundingClientRect().height)); const nav = document.querySelector("nav.top").getBoundingClientRect(), logo = document.querySelector("header.site img.logo").getBoundingClientRect();
+      return { pOff: Math.max(...pl.map((r) => Math.abs(mid(r) - document.documentElement.clientWidth / 2))), linkOff: Math.max(...[...rows.values()].map((r) => Math.abs(mid(r) - document.documentElement.clientWidth / 2))), last: Math.round(pl.at(-1).right - pl.at(-1).left), first: Math.round(pl[0].right - pl[0].left),
+        diy: d.textContent, href: d.querySelector("a").getAttribute("href"), diyPrev: d.previousElementSibling.tagName, diyNext: d.nextElementSibling.matches("[data-independent]"), cards, bh, twoRows: nav.top >= logo.bottom, sw: document.documentElement.scrollWidth, iw: innerWidth }; });
+    check(`Round 5 (${w}px): footer links and disclaimer are centered, with no one-word last line`, h.pOff <= 2 && h.linkOff <= 2 && h.last >= h.first * 0.5, JSON.stringify({ pOff: h.pOff, linkOff: h.linkOff, last: h.last, first: h.first }));
+    check(`Round 5 (${w}px): the owner's do-it-yourself line sits directly under the home heading and links to the hiring guide`, h.diy === "A free do-it-yourself guide. We don't do research for hire. If you want a pro, here's how to choose one." && h.href === "/guides/hire-a-pro/" && h.diyPrev === "H1" && h.diyNext, JSON.stringify(h.diy));
+    check(`Round 5 (${w}px): logo row then menu row${w >= 760 ? "; card titles, text and buttons line up across the row" : ""}; no sideways scroll`, h.twoRows && h.sw <= h.iw && (w < 760 || ([0, 1, 2].every((i) => h.cards.every((c) => Math.abs(c[i] - h.cards[0][i]) <= 1)) && new Set(h.bh).size === 1)), JSON.stringify({ cards: h.cards, bh: h.bh }));
+    await cx.close(); }
+  { const cx = await browser.newContext({ viewport: { width: 1280, height: 900 } }); const pg = await cx.newPage(); await pg.goto(`${BASE}/tools/lineage-matrix/`);
+    const opts = (sel) => pg.$$eval(`${sel} option`, (os) => os.map((o) => o.textContent)); await pg.click("[data-load-example]"); const pat = await opts("#pat-state"), gen = await opts("select[id^=state-]"); const val = await pg.$eval("#pat-state", (e) => e.value);
+    const want = ["Connecticut", "Delaware", "Georgia", "Maryland", "Massachusetts", "New Hampshire", "New Jersey", "New York", "North Carolina", "Pennsylvania", "Rhode Island", "South Carolina", "Vermont", "Virginia", "Continental / no single state", "France", "Spain (Gálvez, or Louisiana)"];
+    check("Round 5: the patriot list shows the 13 states and colonies, Vermont, Continental, France and Spain (no Alaska or Hawaii); the example still loads Virginia; later generations keep 50 states plus DC", JSON.stringify(pat.slice(1)) === JSON.stringify(want) && val === "VA" && ["Alaska", "Hawaii", "District of Columbia", "Texas"].every((x) => gen.includes(x)) && new Set(gen).size === 52, `${pat.length} ${new Set(gen).size} ${val}`);
+    const adv = async (state, kind = "") => { await pg.evaluate(([s, k]) => localStorage.setItem("pi.toolB.v1", JSON.stringify({ version: 1, patriot: { name: "", state: s, unit: "", kind: k, start: "1777", end: "1779", gen: "2" }, generations: [{ gen: 1, living: true, cells: [] }, { gen: 2, born: "1750", cells: [] }] })), [state, kind]); await pg.goto(`${BASE}/tools/lineage-matrix/`);
+      const v = await pg.$eval("#pat-state", (e) => [e.value, e.selectedOptions[0]?.textContent]); await pg.goto(`${BASE}/tools/lineage-matrix/report/`); return { v, t: await pg.$eval("[data-report]", (e) => e.textContent) }; };
+    const tx = await adv("TX"), co = await adv("CONT"), fr = await adv("FRANCE"), sp = await adv("SPAIN", "galvez_troops");
+    check("Round 5: a modern state saved earlier stays selected and labelled as the saved answer (nothing is lost)", tx.v[0] === "TX" && tx.v[1] === "Texas (your saved answer)" && /Texas/.test(tx.t), JSON.stringify(tx.v));
+    check("Round 5: Continental, France and Spain get matching records advice, never a state-archive note", /M881/.test(co.t) && [fr, sp].every((x) => /French and Spanish records/.test(x.t)) && [co, fr, sp].every((x) => !/no verified (guide|source) yet (for|on when) (Continental|France|Spain)|Vital Records in (Continental|France|Spain)|records in (Continental|France|Spain)/.test(x.t)) && fr.v[0] === "FRANCE" && sp.v[0] === "SPAIN" && co.v[0] === "CONT" && /Continental \/ no single state/.test(co.t), JSON.stringify([co.v, fr.v, sp.v]));
+    await pg.goto(`${BASE}/tools/widow-pension-checker/`); await pg.click("[data-load-example]");
+    const rows = await pg.$$eval("[data-out=widow] tbody tr", (trs) => trs.map((tr) => ({ law: tr.cells[0].textContent, badge: tr.cells[1].querySelector(".badge").textContent, expl: [...tr.cells[1].querySelectorAll(".small")].map((e) => e.textContent), all: tr.textContent })));
+    const pageText = await pg.textContent("main"); const out = rows.filter((x) => /^Ruled out/.test(x.badge));
+    check("Round 5: each widow-law row has one explanation, and a ruled-out row never says both 'No action needed' and 'search anyway'", rows.length === 7 && rows.every((x) => x.expl.length <= 1 && !x.expl.some((t) => t.startsWith("Ruled out") || t.startsWith("Still possible"))) && out.length === 3 && out.every((x) => x.expl.length === 1 && /search the pension index anyway/.test(x.all)) && !/No action (is )?needed|Ruled out as you typed it/.test(pageText), JSON.stringify(rows.map((x) => [x.badge, x.expl])).slice(0, 700));
+    await cx.close(); } }
+
+// ---- Round 6 (Dec 24, 2026): fees and review times, five FAQ answers, Other Lineage Societies guide, two hiring prices ----
+{ const raw6 = (p) => readFileSync(join(DIST, p, "index.html"), "utf8");
+  const T6 = (p) => raw6(p).replace(/<script[\s\S]*?<\/script>/g, "").replace(/<h2 id="sources">[\s\S]*$/, "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<span class="sr-only">[^<]*<\/span>/g, "").replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").replace(/ ([.,;:])/g, "$1");
+  const fq = T6("faq"), rd = T6("guides/lineage-proof-roadmap"), ol = T6("guides/other-lineage-societies"), hp = T6("guides/hire-a-pro"), all = [fq, rd, ol, hp].join(" ");
+  check("Round 6: the FAQ has the five new answers, and the old 'Does this site search records' answer is folded into one of them", ["What Do DAR And SAR Applications And Membership Cost?", "How Long Does Approval Take?", "Should I Join DAR, SAR Or Both, And What About C.A.R.?", "What If My Patriot Isn't In The DAR Or SAR Database Yet?", "Can This Site Do The Research For Me, And Where Should I Go If I Want Help?"].every((q) => fq.includes(q)) && !fq.includes("Does This Site Search Records For Me") && fq.includes("This site also isn't affiliated with DAR, SAR or any lineage society"));
+  for (const [n, t] of [["FAQ", fq], ["Roadmap", rd]]) check(`Round 6 cautions (${n}): DAR's six weeks is undated and sits with the outage; $75 (never $150) for DAR; 'DAR chapters list' $52; SAR's 2024 manual matches its FAQ; the C.A.R. waiver with its dates and age`,
+    /about six weeks/i.test(t) && /isn't dated/.test(t) && /November 13, 2026/.test(t) && /with no return date/.test(t) && /\$75/.test(t) && /DAR chapters list/.test(t) && /\$52/.test(t) && !/DAR[^.]{0,40}\$150/.test(t.replace(/\| /g, "").replace(/Application fee \$75 \$150/, "")) && /2024/.test(t) && /FAQ gives the same/.test(t) && /August 1, 2026 and June 30, 2027/.test(t) && /22 or younger/.test(t));
+  for (const [n, t] of [["FAQ", fq], ["new guide", ol]]) check(`Round 6 cautions (${n}): C.A.R. dues rise January 1, 2027 ($20 to $30), and the $35 starting cost is flagged to recheck`, /\$20 if paid by December 31, 2026,? and \$30 from January 1, 2027/.test(t) && /\$35/.test(t) && /(check the starting cost again|confirm it) before/.test(t));
+  check("Round 6: hiring guide prices: Mayflower $5,000, or $125/$150 an hour with a 10-hour minimum; SAR 'about $30–$50 an hour; confirm first'; the old prices are gone from the site", hp.includes("$5,000") && hp.includes("$125 for members and $150 for non-members, with a 10-hour minimum") && hp.includes("SAR is about $30–$50 an hour; confirm first") && !/\$2,500|\$3,250/.test(htmlFiles.map((f) => readFileSync(f, "utf8")).join(" ")) && !/\$35 for non-members/.test(all));
+  check("Round 6: the Other Lineage Societies guide covers all five, with the key rules", ["Mayflower Society", "Colonial Dames (NSCDA)", "Society Of The Cincinnati", "Children Of The American Revolution (C.A.R.)", "Sons Of The Revolution (SR)"].every((x) => ol.includes(x)) && /before July 5, 1776/.test(ol) && /By invitation:/.test(ol) && /Usually one member per officer/.test(ol) && /principles of primogeniture/.test(ol) && /up to three members per officer/.test(ol) && /is not the Sons of the American Revolution \(SAR\)/.test(ol) && /are stricter than the SAR\/DAR/.test(ol) && /Guide 12 of 13/.test(ol));
+  check("Round 6: the new guide is wired in: home list (13 guides), hiring guide's Next guide, worksheet Related guides, FAQ, sitemap, canonical", (raw6("").match(/class="guide-title"/g) || []).length === 13 && /Next guide: <a href="\/guides\/other-lineage-societies\/">/.test(raw6("guides/hire-a-pro")) && raw6("tools/lineage-matrix").includes('href="/guides/other-lineage-societies/"') && raw6("faq").includes('href="/guides/other-lineage-societies/"') && readFileSync(join(DIST, "sitemap.xml"), "utf8").includes("<loc>https://patriotinlays.com/guides/other-lineage-societies/</loc>") && raw6("guides/other-lineage-societies").includes('<link rel="canonical" href="https://patriotinlays.com/guides/other-lineage-societies/">'));
+  check("Rounds 6 and 7: no page still says 11 or 12 guides", htmlFiles.every((f) => !/\b1[12] guides|All 1[12] Guides|of 1[12] ·/i.test(readFileSync(f, "utf8"))));
+  const ids6 = new Set([...raw6("faq").matchAll(/ id="([^"]+)"/g), ...raw6("guides/lineage-proof-roadmap").matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
+  check("Round 6: links to a section of the FAQ or the Roadmap land on a real heading", [...raw6("guides/other-lineage-societies").matchAll(/href="\/faq\/#([^"]+)"/g), ...raw6("faq").matchAll(/href="\/guides\/lineage-proof-roadmap\/#([^"]+)"/g)].every((m) => ids6.has(m[1])));
+  for (const w of [390, 820, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); const bad = [];
+    for (const u of ["/guides/other-lineage-societies/", "/faq/", "/guides/lineage-proof-roadmap/", "/guides/hire-a-pro/"]) { await pg.goto(BASE + u); if (await pg.evaluate(() => document.documentElement.scrollWidth > innerWidth)) bad.push(u); }
+    check(`Round 6 (${w}px): the changed pages have no sideways scroll`, bad.length === 0, bad.join(" ")); await cx.close(); } }
+
+// ---- Round 7 (Dec 24, 2026): brick walls, DNA and held applications guide; DAR's C.A.R. application-fee waiver ----
+{ const raw7 = (p) => readFileSync(join(DIST, p, "index.html"), "utf8");
+  const T7 = (h) => h.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<h2 id="sources">[\s\S]*$/, "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<span class="sr-only">[^<]*<\/span>/g, "").replace(/<\/(p|li|td|h\d)>/g, "\u0001").replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").replace(/ ([.,;:?])/g, "$1");
+  const bh = raw7("guides/brick-walls"), b7 = T7(bh);
+  check("Round 7: the guide is built with its sections, in the guide layout (Guide 13 of 13)", ["What Counts As Proved", "Before 1850: Which Records Can Help", "When No Single Record Names The Parent", "Can DNA Prove Your Line?", "No Pension File?", "If Your Application Is On Hold", "What We Couldn't Confirm"].every((x) => b7.includes(x)) && /Guide 13 of 13/.test(b7) && bh.includes("data-in-short") && bh.includes('class="defs"'));
+  const older = { "isdar.org": /2006/, "RGG-3003.pdf": /2010/, "2017-State-Newsletter-Summer.pdf": /2017/ };
+  const srcList = [...bh.slice(bh.indexOf('<h2 id="sources">')).matchAll(/<li id="src-(\d+)">([\s\S]*?)<\/li>/g)].map((m) => [m[1], m[2]]); const oldBad = []; let oldSeen = 0;
+  const body7 = bh.slice(0, bh.indexOf('<h2 id="sources">'));
+  for (const [key, yr] of Object.entries(older)) { const hit = srcList.find(([, t]) => t.includes(key)); if (!hit) { oldBad.push(`${key} not listed`); continue; } if (!/older/i.test(hit[1])) oldBad.push(`${key} not labeled older in Sources`);
+    for (const m of body7.matchAll(/<(li|td|p)\b[^>]*>((?:(?!<\/\1>)[\s\S])*?)<\/\1>/g)) if (m[2].includes(`href="#src-${hit[0]}"`)) { oldSeen++; if (!yr.test(m[2].replace(/<sup>[\s\S]*?<\/sup>/g, ""))) oldBad.push(`${key}: no year beside its use`); } }
+  check("Round 7: every use of an older DAR document (2006, 2010, 2017) gives its year in the text and is labeled older in Sources", oldBad.length === 0 && oldSeen >= 5, oldBad.join(" | ") || `${oldSeen} uses`);
+  check("Round 7: members-only and not-posted warnings are kept", b7.includes("DAR's current Genealogy Guidelines are for members") && (b7.match(/The current rule is members-only\./g) || []).length === 2 && /The current rule isn't posted\. Documents from 2006 and 2010 mention two years/.test(b7) && (b7.match(/Not posted/g) || []).length >= 3 && b7.includes("No public process found") && b7.includes("We found no numbered ranking of record types from either society."));
+  check("Round 7: source conflicts are flagged (free patriot switch, DNA 1,500 vs 1,300 cM, DAR DNA generations, petitions and taxes, DAR's old free switch)", /June 2026 preparation guide says twice, but the October 2026 policy manual is newer, so plan on one/.test(b7) && /Plan on 1,500 cM\..*1,300 cM/.test(b7) && /limits autosomal DNA to the first three generations, yet DAR also posts a separate report form for links beyond generation 3/.test(b7) && b7.includes("The two societies differ on petitions and taxes.") && b7.includes("We couldn't confirm that it still applies"));
+  for (const p of ["faq", "guides/lineage-proof-roadmap", "guides/other-lineage-societies"]) { const h = raw7(p), t = T7(h);
+    check(`Round 7 (${p}): DAR's C.A.R. break covers only the application fee, before the 22nd birthday, and cites DAR's page; SAR's separate waiver is unchanged`, t.includes("DAR says C.A.R. members who have a certificate of good standing and apply before their 22nd birthday can have the DAR application fee waived.") && /(only the application fee, not dues|doesn't mention dues)/.test(t) && h.includes("App_Help_Terminology.aspx") && !/DAR[^.]{0,80}dues waived/.test(t) && /SAR is (also )?waiving its national application fee and dues/.test(t) && /August 1, 2026 and June 30, 2027/.test(t)); }
+  check("Round 7: the guide is wired in: home list (13), guide 12's Next guide, FAQ, Application Returned, worksheet Related guides, sitemap; section links land", (raw7("").match(/class="guide-title"/g) || []).length === 13 && /Next guide: <a href="\/guides\/brick-walls\/">/.test(raw7("guides/other-lineage-societies")) && ["faq", "guides/application-problems", "tools/lineage-matrix"].every((p) => raw7(p).includes('href="/guides/brick-walls/')) && readFileSync(join(DIST, "sitemap.xml"), "utf8").includes("<loc>https://patriotinlays.com/guides/brick-walls/</loc>")
+    && ["faq", "guides/application-problems"].every((p) => [...raw7(p).matchAll(/href="\/guides\/brick-walls\/#([^"]+)"/g)].every((m) => bh.includes(`id="${m[1]}"`))));
+  for (const w of [390, 820, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); await pg.goto(`${BASE}/guides/brick-walls/`); const ov = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    check(`Round 7 (${w}px): the new guide has no sideways scroll`, ov <= 0, String(ov)); await cx.close(); } }
 
 // ---- Cache-busting: every script/CSS reference and every module import carries ?v=<hash> that matches the file ----
 const { createHash } = await import("node:crypto");

@@ -177,10 +177,10 @@ t("audit 4: the 'Don't know your patriot's name yet?' checklist has 4 plain to-d
   t("t125u: Massachusetts uses only the owner's Mass.gov sentence (no 'no verified source yet' note); the failed t124u MA sentences stay out", !ma.noSource && ["birth", "death", "marriage"].every((f) => !vitalNote("MA", f).noSource) && !/city or town where the event happened|Vital Records to 1850|statewide birth, marriage and death records start in 1841/.test(JSON.stringify(STATE_VITAL)));
   const page = readFileSync(new URL("../src/content/lineage-matrix.md", import.meta.url), "utf8");
   const names = (o) => Object.keys(o).map((c) => STATES.find(([k]) => k === c)[1]).sort();
-  const m = /verified birth, death or marriage sources for (\d+) states: ([^.]+)\. It has Revolutionary War service sources for (\d+) states: ([^.]+)\./.exec(page);
+  const m = /verified sources for (\d+) states, covering both birth, death and marriage records and Revolutionary War service records: ([^.]+)\./.exec(page);
   const list = (x) => x.replace(/ and /, ", ").split(", ").map((y) => y.trim()).sort();
-  t("t124u: the worksheet page's state sentence matches the tool exactly (names and counts, vital and service)", m && +m[1] === Object.keys(STATE_VITAL).length && +m[3] === Object.keys(STATE_SERVICE).length
-    && JSON.stringify(list(m[2])) === JSON.stringify(names(STATE_VITAL)) && JSON.stringify(list(m[4])) === JSON.stringify(names(STATE_SERVICE))); }
+  t("t124u: the worksheet page's state sentence matches the tool exactly (one list, printed once: names and count match both the vital and the service data)", m && +m[1] === Object.keys(STATE_VITAL).length && +m[1] === Object.keys(STATE_SERVICE).length
+    && JSON.stringify(list(m[2])) === JSON.stringify(names(STATE_VITAL)) && JSON.stringify(list(m[2])) === JSON.stringify(names(STATE_SERVICE))); }
 // ---- t124u #9: the worksheet's patriot step says "your patriot", not "he/his" ----
 { const ui = readFileSync(new URL("../src/tools/tool-b-ui.js", import.meta.url), "utf8"), pat = readFileSync(new URL("../src/tools/patriot.js", import.meta.url), "utf8");
   const strings = (src) => [...src.replace(/^\s*\/\/.*$/gm, "").matchAll(/"((?:[^"\\]|\\.)*)"/g)].map((x) => x[1]);

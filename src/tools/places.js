@@ -10,7 +10,12 @@ export const STATES = [["AL", "Alabama"], ["AK", "Alaska"], ["AZ", "Arizona"], [
   ["NC", "North Carolina"], ["ND", "North Dakota"], ["OH", "Ohio"], ["OK", "Oklahoma"], ["OR", "Oregon"], ["PA", "Pennsylvania"], ["RI", "Rhode Island"], ["SC", "South Carolina"],
   ["SD", "South Dakota"], ["TN", "Tennessee"], ["TX", "Texas"], ["UT", "Utah"], ["VT", "Vermont"], ["VA", "Virginia"], ["WA", "Washington"], ["WV", "West Virginia"],
   ["WI", "Wisconsin"], ["WY", "Wyoming"]];
-export const stateName = (code) => (STATES.find(([c]) => c === code) || [])[1] || "";
+export const isUsState = (code) => STATES.some(([c]) => c === code);
+// The patriot step's own list: the 13 states and colonies of 1775-1783, Vermont, and service that belonged to no one state.
+// The later generations' "State where they lived" keeps the full modern list above.
+export const SERVICE_PLACES = Object.freeze([...["CT", "DE", "GA", "MD", "MA", "NH", "NJ", "NY", "NC", "PA", "RI", "SC", "VT", "VA"].map((c) => STATES.find(([k]) => k === c)),
+  ["CONT", "Continental / no single state"], ["FRANCE", "France"], ["SPAIN", "Spain (Gálvez, or Louisiana)"]]);
+export const stateName = (code) => ([...STATES, ...SERVICE_PLACES].find(([c]) => c === code) || [])[1] || "";
 
 export const PLACE_SOURCES = Object.freeze({
   lvaRev: { label: "Library of Virginia: Virginia Revolutionary War service records (research guide)", url: "https://lva-virginia.libguides.com/revolutionary-war/home" },

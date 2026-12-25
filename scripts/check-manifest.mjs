@@ -147,7 +147,8 @@ if (LINKS) {
     // t124u: some state sites (sec.state.ma.us) sometimes answer with a tiny bot-check page instead of the article.
     // Re-read the same public page with curl a few times; if it never serves the article, the quote check fails as usual
     // (this never widens the 30-day fallback, and TLS verification stays on).
-    const isChallenge = (b) => typeof b === "string" && b.length < 5000 && /_Incapsula_Resource|Request unsuccessful\. Incapsula/i.test(b);
+    // Round 6: a second kind ("One moment, please... your request is being verified", njcincinnati.org) gets the same re-read.
+    const isChallenge = (b) => typeof b === "string" && ((b.length < 5000 && /_Incapsula_Resource|Request unsuccessful\. Incapsula/i.test(b)) || (b.length < 20000 && /Please wait while your request is being verified/i.test(b)));
     if (status === 200 && !type.includes("pdf") && isChallenge(body)) {
       for (let attempt = 1; attempt <= 4 && isChallenge(body); attempt++) {
         await new Promise((res) => setTimeout(res, 15000 * attempt));

@@ -1,8 +1,8 @@
 {
-  "ranAt": "Thu Dec 24 2026 15:17:04 GMT-0600 (Central Standard Time)",
+  "ranAt": "Thu Dec 24 2026 20:24:33 GMT-0600 (Central Standard Time)",
   "browser": "/usr/bin/google-chrome (headless) via playwright-core 1.59.1",
-  "passed": 437,
-  "total": 437,
+  "passed": 479,
+  "total": 479,
   "exampleReportPages": {
     "summaryPages": 2,
     "fullPages": 3,
@@ -25,7 +25,6 @@
     "rgb(19, 41, 75) on rgb(244, 239, 229)": 12.67,
     "rgb(94, 85, 75) on rgb(255, 253, 248)": 7.18,
     "rgb(60, 70, 88) on rgb(250, 247, 240)": 8.88,
-    "rgb(11, 26, 51) on rgb(250, 247, 240)": 16.22,
     "rgb(94, 85, 75) on rgb(244, 239, 229)": 6.37,
     "rgb(94, 85, 75) on rgb(255, 247, 230)": 6.85,
     "rgb(94, 85, 75) on rgb(255, 255, 255)": 7.3,
@@ -39,7 +38,7 @@
     "sub": "Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution",
     "ai": "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.",
     "afterCards": true,
-    "words": 905
+    "words": 992
   },
   "results": [
     {
@@ -100,22 +99,22 @@
     {
       "name": "Widow checker (Nov 5, statute text): a 1780 marriage rules out the 1853 and Feb-1855 acts by the dates (they covered marriages after January 1800)",
       "ok": true,
-      "detail": "Ruled out by the datesYour dat | Ruled out by the datesYour dat"
+      "detail": "Ruled out by the datesYou type | Ruled out by the datesYou type"
     },
     {
-      "name": "Widow checker: the ruled-out 1853 row gives the rule from the law's text and says no action is needed",
+      "name": "Widow checker: the ruled-out 1853 row gives the rule from the law's text and its one next step",
       "ok": true,
       "detail": "Rule: Widow of an officer or soldier of the Revolutionary army, married after Ja"
     },
     {
       "name": "Widow checker (audit 2): 1836 'Ruled out by the dates' says why: married 1790, service ended October 1779, and the rule",
       "ok": true,
-      "detail": "Ruled out by the datesYour dates fall outside this law's rules. Check your entries if this surprises you.Ruled out as you typed it. You typed a marriage date of"
+      "detail": "Ruled out by the datesYou typed a marriage date of 1790 and the end of his last service as October 1779, so the marriage came after his service ended. This law'"
     },
     {
       "name": "Widow checker (audit 3 #1): married 1790, service ended 1779, no months typed -> 1836 'Ruled out by the dates' with the plain reason",
       "ok": true,
-      "detail": "Ruled out by the datesYour dates fall outside this law's rules. Check your entries if this surprises you.Ruled out as yo"
+      "detail": "Ruled out by the datesYou typed a marriage date of 1790 and the end of his last service as 1779, so the marriage came af"
     },
     {
       "name": "Widow checker, dates only (audit 4): 'Ruled out by the dates' (1836); 1838 and 1848 'Still possible' because their own text also needs his service; 1855 bounty-land and 1878 'Still possible: need …'; 1853 and Feb 1855 ruled out by a 1790 marriage; nothing 'Fits'",
@@ -123,7 +122,7 @@
       "detail": "[\"Ruled out by the dates\",\"Still possible: need whether he served 6 months or more, and his kind of service\",\"Still possible: need his kind of service\",\"Ruled out by the dates\",\"Ruled out by the dates\",\"Still possible: need how many days he served, or whether he was in a battle\",\"Still possible: need how many days he served, or whether he was in a battle\"]"
     },
     {
-      "name": "Widow checker (audit 4 #3): the ruled-out 1836 row says no action is needed and no longer says 'find out what kind of unit'",
+      "name": "Widow checker (audit 4 #3): the ruled-out 1836 row gives its one next step (Round 5: search the pension index anyway, not 'No action needed') and no longer says 'find out what kind of unit'",
       "ok": true,
       "detail": "Rule: Marriage must precede expiration of veteran's last period of service; service as specified in act of June 7, 1832 (at least 6 months, in the Continental L"
     },
@@ -605,7 +604,7 @@
     {
       "name": "Home (Nov 5 lock; t130 moved the paragraphs below the start cards, unchanged): subtitle names DAR and SAR; mission in flowing paragraphs (no lists) after the cards; purpose line, both tool names, one-sentence privacy",
       "ok": true,
-      "detail": "{\"ps\":7,\"lists\":0,\"text\":\"This site helps you organize the records that connect you to a Revolutionary War\",\"sub\":\"Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution\",\"ai\":\"Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.\",\"afterCards\":true,\"words\":905}"
+      "detail": "{\"ps\":7,\"lists\":0,\"text\":\"This site helps you organize the records that connect you to a Revolutionary War\",\"sub\":\"Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution\",\"ai\":\"Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there.\",\"afterCards\":true,\"words\":992}"
     },
     {
       "name": "Home (Nov 5 lock, SAR line updated by t125u): the exact AI line, the exact SAR line (sourced), no unsourced 'most people get stuck' / 'give up' / guarantee lines",
@@ -613,7 +612,7 @@
       "detail": "Written with AI assistance and reviewed by the site's owner. Each fact is tied to a quoted, published source, and software checks that the quote is still there."
     },
     {
-      "name": "Home: the first links (after source notes) are the worksheet, the widow checker and the Roadmap guide",
+      "name": "Home: the first links (after source notes and the owner's hiring-guide link) are the worksheet, the widow checker and the Roadmap guide",
       "ok": true,
       "detail": "/tools/lineage-matrix/ /tools/widow-pension-checker/ /guides/lineage-proof-roadmap/"
     },
@@ -643,7 +642,7 @@
       "detail": ""
     },
     {
-      "name": "Definitions box (DAR, SAR, NSCDA, lineage society, patriot, bounty land, Stat.) on all 11 guides (under title) and both tools (below the tool), sourced",
+      "name": "Definitions box (DAR, SAR, NSCDA, lineage society, patriot, bounty land, Stat.) on all 13 guides (under title) and both tools (below the tool), sourced",
       "ok": true,
       "detail": ""
     },
@@ -678,12 +677,12 @@
       "detail": ""
     },
     {
-      "name": "Logo: all 24 pages link the new favicon (SVG + 32/16 PNG), apple-touch-icon and og:image, with the header logo, all cache-busted; the old 'PI' icon is replaced",
+      "name": "Logo: all 26 pages link the new favicon (SVG + 32/16 PNG), apple-touch-icon and og:image, with the header logo, all cache-busted; the old 'PI' icon is replaced",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "Guides: all 11 end with 'What to do next' (both tools, chapter finder) and a next-guide link",
+      "name": "Guides: all 13 end with 'What to do next' (both tools, chapter finder) and a next-guide link",
       "ok": true,
       "detail": ""
     },
@@ -708,7 +707,7 @@
       "detail": ""
     },
     {
-      "name": "Mobile 375px: no horizontal page overflow on 22 pages",
+      "name": "Mobile 375px: no horizontal page overflow on 24 pages",
       "ok": true,
       "detail": ""
     },
@@ -725,12 +724,12 @@
     {
       "name": "Logo (360px): the header logo loads, is at most 44px tall, fits the screen, has alt text, and the header stays compact (no hero image)",
       "ok": true,
-      "detail": "{\"ok\":true,\"h\":38,\"right\":155,\"alt\":\"Patriot, In Lay Terms\",\"header\":113,\"note\":\"An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.\",\"noteTop\":238}"
+      "detail": "{\"ok\":true,\"h\":38,\"right\":155,\"alt\":\"Patriot, In Lay Terms\",\"header\":111,\"note\":\"An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.\",\"noteTop\":373}"
     },
     {
       "name": "Home (audit 4 proposal, 360px): the first screen says the site is independent (not DAR, SAR or any society) and doesn't search records",
       "ok": true,
-      "detail": "{\"ok\":true,\"h\":38,\"right\":155,\"alt\":\"Patriot, In Lay Terms\",\"header\":113,\"note\":\"An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.\",\"noteTop\":238}"
+      "detail": "{\"ok\":true,\"h\":38,\"right\":155,\"alt\":\"Patriot, In Lay Terms\",\"header\":111,\"note\":\"An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.\",\"noteTop\":373}"
     },
     {
       "name": "Worksheet (audit 4 proposal): 'No birth certificate? Try these substitutes, in order' appears, closed, at each generation with no birth record (example: 3, 4, 5), in order, with the pension-file step only for older generations, and fits 360px open",
@@ -760,7 +759,7 @@
     {
       "name": "Walkthroughs: real screenshots load with captions and alt text; quoted outputs match the captured tool results; the example family is labeled made up",
       "ok": true,
-      "detail": "[{\"src\":\"/assets/walkthroughs/widow-date-360.png?v=d2d45cee26\",\"ok\":true,\"alt\":\"The marriage date as the example fills it in: month May, year 1777, no day, and Exactly.\"},{\"src\":\"/assets/walkthroughs/widow-summary.png?v=db63e75cc1\",\"ok\":true,\"alt\":\"The example's \\\"In short\\\" summary, exactly as the checker prints it.\"},{\"src\":\"/assets/walkthroughs/widow-law-row.png?v=c2b954cdba\",\"ok\":true,\"alt\":\"One law row in full: the March 1855 bounty-land law, its rule, and the terms the tool can't check.\"},{\"src\":\"/assets/walkthroughs/worksheet-patriot-360.png?v=09b667c835\",\"ok\":true,\"alt\":\"The example patriot, with rough service dates. The check below says your patriot's dates fall inside DAR's period for that service, and that it isn't a ruling.\"},{\"src\":\"/assets/walkthroughs/worksheet-gaps.png?v=234ce62916\",\"ok\":true,\"alt\":\"The example's gap list, with the lettered \\\"Where to look\\\" advice underneath.\"}]"
+      "detail": "[{\"src\":\"/assets/walkthroughs/widow-date-360.png?v=752822298f\",\"ok\":true,\"alt\":\"The marriage date as the example fills it in: month May, year 1777, no day, and Exactly.\"},{\"src\":\"/assets/walkthroughs/widow-summary.png?v=4c848c2bea\",\"ok\":true,\"alt\":\"The example's \\\"In short\\\" summary, exactly as the checker prints it.\"},{\"src\":\"/assets/walkthroughs/widow-law-row.png?v=b3db60ccdc\",\"ok\":true,\"alt\":\"One law row in full: the March 1855 bounty-land law, its rule, and the terms the tool can't check.\"},{\"src\":\"/assets/walkthroughs/worksheet-patriot-360.png?v=a699929baa\",\"ok\":true,\"alt\":\"The example patriot, with rough service dates. The check below says your patriot's dates fall inside DAR's period for that service, and that it isn't a ruling.\"},{\"src\":\"/assets/walkthroughs/worksheet-gaps.png?v=9bb751dbb2\",\"ok\":true,\"alt\":\"The example's gap list, with the lettered \\\"Where to look\\\" advice underneath.\"}]"
     },
     {
       "name": "Walkthroughs: every quoted output is a real captured result, and no bare 'Fits' verdict is shown",
@@ -770,7 +769,7 @@
     {
       "name": "Print (/faq/): a real PDF is produced, header/footer hidden, figures keep together",
       "ok": true,
-      "detail": "3 page(s)"
+      "detail": "7 page(s)"
     },
     {
       "name": "Print (/walkthroughs/): a real PDF is produced, header/footer hidden, figures keep together",
@@ -828,7 +827,7 @@
       "detail": "{\"h1s\":1,\"sr\":\"Patriot, In Lay Terms: \",\"srHidden\":true,\"vis\":\"Plain-English Help With DAR And SAR Applications, For The Daughters And The Sons Of The American Revolution\",\"visH\":107.953125,\"title\":\"Patriot, In Lay Terms: Plain-English Help For DAR And SAR Applications\",\"rule\":\"rgb(178, 34, 52)\",\"ruleW\":\"56px\"}"
     },
     {
-      "name": "t122u #11: every visible text element on all 23 pages passes WCAG AA contrast (4.5:1, large text 3:1) — 4401 elements",
+      "name": "t122u #11: every visible text element on all 25 pages passes WCAG AA contrast (4.5:1, large text 3:1) — 6134 elements",
       "ok": true,
       "detail": ""
     },
@@ -838,17 +837,17 @@
       "detail": "{\"bh\":{\"bg\":\"rgb(11, 26, 51)\",\"fg\":\"rgb(255, 255, 255)\",\"tf\":\"matrix(1, 0, 0, 1, 0, -1)\",\"sh\":\"rgba(11, 26, 51, 0.18) 0px 2px 4px 0px, rgba(11, 26, 51, 0.14) 0px 6px 14px 0px\"},\"lh\":{\"fg\":\"rgb(11, 26, 51)\",\"deco\":\"underline\"}}"
     },
     {
-      "name": "t123u #1: on phones the home heading is about 25% smaller (24px -> 18px) and fits in at most 4 lines at 375px and 390px; 600px and wider unchanged (28.8px)",
+      "name": "t123u #1: (size raised in Round 5): on phones the home heading is 24px and fits in at most 4 lines at 375px and 390px; 600px and wider unchanged (28.8px)",
       "ok": true,
-      "detail": "{\"375\":{\"fs\":18,\"lines\":3},\"390\":{\"fs\":18,\"lines\":3},\"600\":{\"fs\":28.8,\"lines\":3},\"1280\":{\"fs\":28.8,\"lines\":3}}"
+      "detail": "{\"375\":{\"fs\":24,\"lines\":4},\"390\":{\"fs\":24,\"lines\":4},\"600\":{\"fs\":28.8,\"lines\":3},\"1280\":{\"fs\":28.8,\"lines\":3}}"
     },
     {
       "name": "t123u #2: each guide's 'Sources last checked' date is the oldest recorded live pass among its own listed sources (every source has a record; nothing invented)",
       "ok": true,
-      "detail": "lineage-proof-roadmap=2026-11-05 substitute-evidence=2026-12-24 read-pension-file=2026-12-24 records-by-state=2026-11-05 bounty-land-warrants=2026-12-24 census-bridge=2026-12-24 patriotic-service=2026-12-24 same-name=2026-12-24 patriot-or-loyalist=2026-12-24 application-problems=2026-12-24 hire-a-pro=2026-12-24"
+      "detail": "lineage-proof-roadmap=2026-11-05 substitute-evidence=2026-12-24 read-pension-file=2026-12-24 records-by-state=2026-11-05 bounty-land-warrants=2026-12-24 census-bridge=2026-12-24 patriotic-service=2026-12-24 same-name=2026-12-24 patriot-or-loyalist=2026-12-24 application-problems=2026-12-24 hire-a-pro=2026-12-24 other-lineage-societies=2026-12-24 brick-walls=2026-12-24"
     },
     {
-      "name": "t124u #1 (390px): every Sources entry on every page (18 pages, 413 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
+      "name": "t124u #1 (390px): every Sources entry on every page (20 pages, 554 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
       "ok": true,
       "detail": ""
     },
@@ -858,7 +857,7 @@
       "detail": "{\"urls\":true,\"icons\":true}"
     },
     {
-      "name": "t124u #11 (390px): every link that leaves the site (487) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
+      "name": "t124u #11 (390px): every link that leaves the site (638) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
       "ok": true,
       "detail": ""
     },
@@ -878,7 +877,7 @@
       "detail": "{\"n\":16,\"ok\":true}"
     },
     {
-      "name": "t124u #1 (1280px): every Sources entry on every page (18 pages, 413 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
+      "name": "t124u #1 (1280px): every Sources entry on every page (20 pages, 554 entries) has a visible \"Used for: ...\" line of at most about 8 words, and the raw URL is hidden on screen",
       "ok": true,
       "detail": ""
     },
@@ -888,7 +887,7 @@
       "detail": "{\"urls\":true,\"icons\":true}"
     },
     {
-      "name": "t124u #11 (1280px): every link that leaves the site (487) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
+      "name": "t124u #11 (1280px): every link that leaves the site (638) opens in a new tab with rel=\"noopener noreferrer\", a small icon and \"(opens in new tab)\" for screen readers; no internal or email link does",
       "ok": true,
       "detail": ""
     },
@@ -1025,7 +1024,7 @@
     {
       "name": "t128u #2: the FAQ's genealogist answer has the owner's exact sentence, after the sponsor line, sourced to sar.org/how-to-apply",
       "ok": true,
-      "detail": "Do I Have To Hire A Genealogist? No. A DAR member helps guide you through completing and submitting the application.[1] SAR's local sponsor can guide you through the application.[9] SAR's national site says your sponsor is often the local chapter registrar.[9] That help comes with joining. Our guides can help you prepare: what records to gather and what questions to ask. "
+      "detail": "Do I Have To Hire A Genealogist? No. A DAR member helps guide you through completing and submitting the application.[1] SAR's local sponsor can guide you through the application.[16] SAR's national site says your sponsor is often the local chapter registrar.[16] That help comes with joining. Our guides can help you prepare: what records to gather and what questions to ask. "
     },
     {
       "name": "t128u #3: supplemental signatures come from SAR's national application checklist with an 'As of' date; the Ohio two-signatures line is gone",
@@ -1108,7 +1107,7 @@
       "detail": "{\"imgBytes\":118944,\"src\":\"/assets/archives/m804-w14734-daniels-brief.jpg?v=95fa55bd19\",\"nat\":700,\"alt\":375,\"cap\":\"A real page: the pension brief from Revolutionary War Pension and Bounty Land Warrant Application File W. 14,734, Jacob Daniels, N.H., microfilm publication M804 (National Archives Identifier 54368689, image file 4156793_00373.jpg). Downloaded from the National Archives Catalog, which lists its use as unrestricted; cropped and compressed for this page.\",\"keys\":[\"Names: \\\"Dolly Foss, formerly widow of Jacob Daniels\\\".\",\"Dates: the year he died. The dates her pension was to commence and its certificate was issued are lower on the form.\",\"Service: his rank (lieutenant), his captain, his colonel, the New Hampshire line, and how long he served.\"],\"marks\":[true,true,true],\"sw\":1280,\"iw\":1280,\"afterList\":true}"
     },
     {
-      "name": "t132 #1: every guide and tool page (13) has exactly one closed 'Terms used on this page' glossary",
+      "name": "t132 #1: every guide and tool page (15) has exactly one closed 'Terms used on this page' glossary",
       "ok": true,
       "detail": ""
     },
@@ -1178,14 +1177,14 @@
       "detail": "{\"cols\":0,\"display\":\"flex\",\"wrap\":\"wrap\",\"justify\":\"center\",\"gapCss\":\"4px 20px\",\"font\":\"15px\",\"minH\":32,\"dpFont\":\"14px\",\"pFont\":\"14px\",\"xs\":7,\"oneLine\":true,\"n\":7,\"labels\":[\"About\",\"AI Disclosure\",\"FAQ\",\"Walkthroughs\",\"Sources\",\"Privacy\",\"Contact\"],\"gap\":43,\"sw\":390,\"iw\":390,\"nav\":\"0px\",\"cards\":3,\"stacked\":true,\"sideBySide\":false}"
     },
     {
-      "name": "t133 #2 / t134 (1280px): desktop footer unchanged: inline links (block layout, not grid or flex), 14px, 1rem apart, all 7 on one row, 'About' first, footer label now 'Sources', disclaimer 14px",
+      "name": "t133 #2 / t134 (1280px): desktop footer (Round 5: centered row, 20px apart): 14px, all 7 on one row, 'About' first, footer label now 'Sources', disclaimer 14px",
       "ok": true,
-      "detail": "{\"cols\":0,\"display\":\"block\",\"wrap\":\"nowrap\",\"justify\":\"normal\",\"gapCss\":\"normal normal\",\"font\":\"14px\",\"minH\":19,\"dpFont\":\"14px\",\"pFont\":\"14px\",\"xs\":7,\"oneLine\":true,\"n\":7,\"labels\":[\"About\",\"AI Disclosure\",\"FAQ\",\"Walkthroughs\",\"Sources\",\"Privacy\",\"Contact\"],\"gap\":87,\"sw\":1280,\"iw\":1280,\"nav\":\"16px\",\"cards\":3,\"stacked\":false,\"sideBySide\":true}"
+      "detail": "{\"cols\":0,\"display\":\"flex\",\"wrap\":\"wrap\",\"justify\":\"center\",\"gapCss\":\"4px 20px\",\"font\":\"14px\",\"minH\":31,\"dpFont\":\"14px\",\"pFont\":\"14px\",\"xs\":7,\"oneLine\":true,\"n\":7,\"labels\":[\"About\",\"AI Disclosure\",\"FAQ\",\"Walkthroughs\",\"Sources\",\"Privacy\",\"Contact\"],\"gap\":87,\"sw\":1280,\"iw\":1280,\"nav\":\"0px\",\"cards\":3,\"stacked\":false,\"sideBySide\":true}"
     },
     {
       "name": "t133 #3 (1280px): the three cards sit side by side on the inner pages",
       "ok": true,
-      "detail": "{\"cols\":0,\"display\":\"block\",\"wrap\":\"nowrap\",\"justify\":\"normal\",\"gapCss\":\"normal normal\",\"font\":\"14px\",\"minH\":19,\"dpFont\":\"14px\",\"pFont\":\"14px\",\"xs\":7,\"oneLine\":true,\"n\":7,\"labels\":[\"About\",\"AI Disclosure\",\"FAQ\",\"Walkthroughs\",\"Sources\",\"Privacy\",\"Contact\"],\"gap\":87,\"sw\":1280,\"iw\":1280,\"nav\":\"16px\",\"cards\":3,\"stacked\":false,\"sideBySide\":true}"
+      "detail": "{\"cols\":0,\"display\":\"flex\",\"wrap\":\"wrap\",\"justify\":\"center\",\"gapCss\":\"4px 20px\",\"font\":\"14px\",\"minH\":31,\"dpFont\":\"14px\",\"pFont\":\"14px\",\"xs\":7,\"oneLine\":true,\"n\":7,\"labels\":[\"About\",\"AI Disclosure\",\"FAQ\",\"Walkthroughs\",\"Sources\",\"Privacy\",\"Contact\"],\"gap\":87,\"sw\":1280,\"iw\":1280,\"nav\":\"0px\",\"cards\":3,\"stacked\":false,\"sideBySide\":true}"
     },
     {
       "name": "t138 (390px): About has \"Why 'Patriot, In Lay Terms'?\" (h2, same style as the other About headings) right after the opening description, with the owner's paragraph word for word, followed by \"What you can do here\"",
@@ -1198,7 +1197,7 @@
       "detail": "{\"h\":\"Why 'Patriot, In Lay Terms'?\",\"tag\":\"H2\",\"sameStyle\":true,\"p\":\"An inlay is a piece of wood set so deep into another that it becomes part of the grain. The patriots of the Revolution did something like that with the idea of a free country, and it's still part of the grain today. This site's job is smaller: it explains, in lay terms, how to trace your own family line back to one of them. Inlays, and lay terms: that's the name.\",\"afterIntro\":true,\"next\":\"What You Can Do Here\",\"sw\":1280,\"iw\":1280}"
     },
     {
-      "name": "t146 #3: all 11 guides have one 'In Short' box right under the title and right before the glossary, with 'This guide helps you / Start by / Then' lines of about 20 words or fewer",
+      "name": "t146 #3: all 13 guides have one 'In Short' box right under the title and right before the glossary, with 'This guide helps you / Start by / Then' lines of about 20 words or fewer",
       "ok": true,
       "detail": ""
     },
@@ -1615,7 +1614,7 @@
     {
       "name": "t162 #4: Same Name has the Ohio caveat as a paragraph directly above 'How Often This Goes Wrong' (the owner's wording, without the 'Confirm…' sentence)",
       "ok": true,
-      "detail": "h2=7526 para=<p>Points attributed to the 2023 Ohio Society SAR presentation come from that talk, not SAR's national rules.</p>"
+      "detail": "h2=7493 para=<p>Points attributed to the 2023 Ohio Society SAR presentation come from that talk, not SAR's national rules.</p>"
     },
     {
       "name": "t162 (390px): widow checker (last page visited) fits the screen",
@@ -1630,7 +1629,7 @@
     {
       "name": "t157: every page has a unique meta description, 120–155 characters, matching the t157 list and used for og:description and twitter:description",
       "ok": true,
-      "detail": " pages=24"
+      "detail": " pages=26"
     },
     {
       "name": "t157: every page <title> is unique, matches its visible heading in Title Case, and keeps the site-name suffix only when the full title is ≤ 60 characters",
@@ -1645,7 +1644,7 @@
     {
       "name": "t157: sitemap.xml lastmod on each URL is the Chicago date of that page's last content change (git history of its source files, ignoring template-only and meta-only commits)",
       "ok": true,
-      "detail": "n=21 "
+      "detail": "n=23 "
     },
     {
       "name": "t157: /tools/widow-pension-checker/ still has the single t156 callout and no t119 pointer (visible body unchanged except we didn't touch it)",
@@ -1665,7 +1664,7 @@
     {
       "name": "t130 #1 (390px): under the heading and independent line, the owner's sentence, then the three start cards (stacked) with his exact titles, lines and navy buttons, then 'See How The Tools Work', then the longer paragraphs; the 'Ready to get started?' box is gone",
       "ok": true,
-      "detail": "{\"order\":[0,1,2,3,4,5,6],\"cards\":[[424,16],[634,16],[863,16]],\"seeHow\":[\"See How The Tools Work\",\"/walkthroughs/\"],\"oldBox\":false}"
+      "detail": "{\"order\":[0,2,3,4,5,6,7],\"cards\":[[559,16],[769,16],[999,16]],\"seeHow\":[\"See How The Tools Work\",\"/walkthroughs/\"],\"oldBox\":false}"
     },
     {
       "name": "t130 #3 (390px): start cards have a soft warm background and navy buttons with white text",
@@ -1685,7 +1684,7 @@
     {
       "name": "t130 #1 (1280px): under the heading and independent line, the owner's sentence, then the three start cards (side by side) with his exact titles, lines and navy buttons, then 'See How The Tools Work', then the longer paragraphs; the 'Ready to get started?' box is gone",
       "ok": true,
-      "detail": "{\"order\":[0,1,2,3,4,5,6],\"cards\":[[366,304],[366,533],[366,763]],\"seeHow\":[\"See How The Tools Work\",\"/walkthroughs/\"],\"oldBox\":false}"
+      "detail": "{\"order\":[0,2,3,4,5,6,7],\"cards\":[[454,160],[454,485],[454,811]],\"seeHow\":[\"See How The Tools Work\",\"/walkthroughs/\"],\"oldBox\":false}"
     },
     {
       "name": "t130 #3 (1280px): start cards have a soft warm background and navy buttons with white text",
@@ -1720,7 +1719,7 @@
     {
       "name": "t163 #2: Sources 'Last retrieved' is the Central-time date of the most recent full live-source check, and the claim count equals the manifest",
       "ok": true,
-      "detail": "{\"srcLine\":\"Manifest: 478 verified claims. Last retrieved: December 24, 2026.\",\"expectDate\":\"December 24, 2026\",\"shownCount\":478,\"manifest\":478,\"checkedAt\":\"Thu Dec 24 2026 15:13:45 GMT-0600 (Central Standard Time)\"}"
+      "detail": "{\"srcLine\":\"Manifest: 661 verified claims. Last retrieved: December 24, 2026.\",\"expectDate\":\"December 24, 2026\",\"shownCount\":661,\"manifest\":661,\"checkedAt\":\"Thu Dec 24 2026 20:20:50 GMT-0600 (Central Standard Time)\"}"
     },
     {
       "name": "t163 #3: every page says 'quoted, published source'; the locked AI line uses the new wording; the old phrase is gone",
@@ -1745,10 +1744,10 @@
     {
       "name": "t170 #3: the old phrase 'fitted to each person's era and state' is gone from every built page; the new 'based on...' wording is present",
       "ok": true,
-      "detail": "{\"hasOld\":[],\"hasNew\":[\"/guides/application-problems/index.html\",\"/guides/bounty-land-warrants/index.html\",\"/guides/census-bridge/index.html\",\"/guides/hire-a-pro/index.html\",\"/guides/lineage-proof-roadmap/index.html\",\"/guides/patriot-or-loyalist/index.html\",\"/guides/patriotic-service/index.html\",\"/guides/read-pension-file/index.html\",\"/guides/records-by-state/index.html\",\"/guides/same-name/index.html\",\"/guides/substitute-evidence/index.html\"]}"
+      "detail": "{\"hasOld\":[],\"hasNew\":[\"/guides/application-problems/index.html\",\"/guides/bounty-land-warrants/index.html\",\"/guides/brick-walls/index.html\",\"/guides/census-bridge/index.html\",\"/guides/hire-a-pro/index.html\",\"/guides/lineage-proof-roadmap/index.html\",\"/guides/other-lineage-societies/index.html\",\"/guides/patriot-or-loyalist/index.html\",\"/guides/patriotic-service/index.html\",\"/guides/read-pension-file/index.html\",\"/guides/records-by-state/index.html\",\"/guides/same-name/index.html\",\"/guides/substitute-evidence/index.html\"]}"
     },
     {
-      "name": "t170 #2 (390px): glossary row labels stay 'Patriot:' with all-small-caps (the title-case rule does not apply to them)",
+      "name": "t170 #2 (390px): glossary row labels stay 'Patriot:' in the plain bold label style, no small caps (the title-case rule does not apply to them)",
       "ok": true,
       "detail": "[]"
     },
@@ -1758,7 +1757,7 @@
       "detail": "[]"
     },
     {
-      "name": "t170 #2 (1280px): glossary row labels stay 'Patriot:' with all-small-caps (the title-case rule does not apply to them)",
+      "name": "t170 #2 (1280px): glossary row labels stay 'Patriot:' in the plain bold label style, no small caps (the title-case rule does not apply to them)",
       "ok": true,
       "detail": "[]"
     },
@@ -1903,7 +1902,7 @@
       "detail": "result r-partial"
     },
     {
-      "name": "t179 #3: the owner's fee wording replaces the $75 sentence on the Roadmap; no '$75' and no 'six weeks' on any page; dar-fee and dar-six-weeks are gone from the manifest",
+      "name": "t179 #3: the owner's fee sentence stays on the Roadmap word for word; Round 6 restores the $75 fee and the six-week figure, now that DAR's FAQ page loads again, both tied to that page",
       "ok": true,
       "detail": ""
     },
@@ -1938,7 +1937,7 @@
       "detail": ""
     },
     {
-      "name": "t180 #1: Roadmap fee sentence is exactly the owner's t180 wording; the t179 'national dues' wording is gone",
+      "name": "t180 #1: Roadmap fee sentence is exactly the owner's t180 wording; the t179 'add their own' wording stays out of it",
       "ok": true,
       "detail": ""
     },
@@ -2173,7 +2172,7 @@
       "detail": "{\"done\":[],\"blocked\":[\"https://static.cloudflareinsights.com/beacon.min.js\",\"http://127.0.0.1:8765/cdn-cgi/rum?\"]}"
     },
     {
-      "name": "t193: /guides/hire-a-pro/ is built with the guide layout (h1, Guide 11 of 11, In Short, glossary, What to do next, Sources with Last checked)",
+      "name": "t193: /guides/hire-a-pro/ is built with the guide layout (h1, Guide 11 of 13, In Short, glossary, What to do next, Sources with Last checked)",
       "ok": true,
       "detail": ""
     },
@@ -2218,6 +2217,216 @@
       "detail": ""
     },
     {
+      "name": "Round 5: every full date in page text is wrapped in <time> with a valid datetime, and none is nested inside an attribute",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 5: no space before a footnote marker, and neighboring markers share one <sup>",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 5: only the FAQ page's <main> has class faq",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 5: the 1878 act is cited from its first page everywhere (20 Stat. 27); no '20 Stat. 29' or '20 Stat. 28' is left",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 5: the worksheet page gives SAR's census rule once and the 13-state list once, with no spliced '., and' sentence",
+      "ok": true,
+      "detail": "1 1"
+    },
+    {
+      "name": "Round 5 (390px): footer links and disclaimer are centered, with no one-word last line",
+      "ok": true,
+      "detail": "{\"pOff\":0.0078125,\"linkOff\":0.0078125,\"last\":235,\"first\":235}"
+    },
+    {
+      "name": "Round 5 (390px): the owner's do-it-yourself line sits directly under the home heading and links to the hiring guide",
+      "ok": true,
+      "detail": "\"A free do-it-yourself guide. We don't do research for hire. If you want a pro, here's how to choose one.\""
+    },
+    {
+      "name": "Round 5 (390px): logo row then menu row; no sideways scroll",
+      "ok": true,
+      "detail": "{\"cards\":[[576,613,693],[786,823,903],[1016,1053,1111]],\"bh\":[44,64,44]}"
+    },
+    {
+      "name": "Round 5 (820px): footer links and disclaimer are centered, with no one-word last line",
+      "ok": true,
+      "detail": "{\"pOff\":0.0078125,\"linkOff\":0,\"last\":361,\"first\":337}"
+    },
+    {
+      "name": "Round 5 (820px): the owner's do-it-yourself line sits directly under the home heading and links to the hiring guide",
+      "ok": true,
+      "detail": "\"A free do-it-yourself guide. We don't do research for hire. If you want a pro, here's how to choose one.\""
+    },
+    {
+      "name": "Round 5 (820px): logo row then menu row; card titles, text and buttons line up across the row; no sideways scroll",
+      "ok": true,
+      "detail": "{\"cards\":[[471,536,684],[471,536,684],[471,536,684]],\"bh\":[86,86,86]}"
+    },
+    {
+      "name": "Round 5 (1280px): footer links and disclaimer are centered, with no one-word last line",
+      "ok": true,
+      "detail": "{\"pOff\":0.0078125,\"linkOff\":0,\"last\":361,\"first\":337}"
+    },
+    {
+      "name": "Round 5 (1280px): the owner's do-it-yourself line sits directly under the home heading and links to the hiring guide",
+      "ok": true,
+      "detail": "\"A free do-it-yourself guide. We don't do research for hire. If you want a pro, here's how to choose one.\""
+    },
+    {
+      "name": "Round 5 (1280px): logo row then menu row; card titles, text and buttons line up across the row; no sideways scroll",
+      "ok": true,
+      "detail": "{\"cards\":[[471,509,611],[471,509,611],[471,509,611]],\"bh\":[64,64,64]}"
+    },
+    {
+      "name": "Round 5: the patriot list shows the 13 states and colonies, Vermont, Continental, France and Spain (no Alaska or Hawaii); the example still loads Virginia; later generations keep 50 states plus DC",
+      "ok": true,
+      "detail": "18 52 VA"
+    },
+    {
+      "name": "Round 5: a modern state saved earlier stays selected and labelled as the saved answer (nothing is lost)",
+      "ok": true,
+      "detail": "[\"TX\",\"Texas (your saved answer)\"]"
+    },
+    {
+      "name": "Round 5: Continental, France and Spain get matching records advice, never a state-archive note",
+      "ok": true,
+      "detail": "[[\"CONT\",\"Continental / no single state\"],[\"FRANCE\",\"France\"],[\"SPAIN\",\"Spain (Gálvez, or Louisiana)\"]]"
+    },
+    {
+      "name": "Round 5: each widow-law row has one explanation, and a ruled-out row never says both 'No action needed' and 'search anyway'",
+      "ok": true,
+      "detail": "[[\"Still possible: need his kind of service\",[\"Nothing you typed rules this law out. What would settle it is listed with the rule.\"]],[\"Ruled out by the dates\",[\"You typed a marriage date of May 1777 and the end of his last service as March 1778, so the marriage came before his service ended. This law covered marriages after his last period of service ended.\"]],[\"Still possible: need his kind of service\",[\"Nothing you typed rules this law out. What would settle it is listed with the rule.\"]],[\"Ruled out by the dates\",[\"You typed a marriage date of May 1777. This law covered marriages after January 1800, so the date you typed is too early (look at the 1836, 1838 and 1848 laws instead).\"]],[\"R"
+    },
+    {
+      "name": "Round 6: the FAQ has the five new answers, and the old 'Does this site search records' answer is folded into one of them",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 cautions (FAQ): DAR's six weeks is undated and sits with the outage; $75 (never $150) for DAR; 'DAR chapters list' $52; SAR's 2024 manual matches its FAQ; the C.A.R. waiver with its dates and age",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 cautions (Roadmap): DAR's six weeks is undated and sits with the outage; $75 (never $150) for DAR; 'DAR chapters list' $52; SAR's 2024 manual matches its FAQ; the C.A.R. waiver with its dates and age",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 cautions (FAQ): C.A.R. dues rise January 1, 2027 ($20 to $30), and the $35 starting cost is flagged to recheck",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 cautions (new guide): C.A.R. dues rise January 1, 2027 ($20 to $30), and the $35 starting cost is flagged to recheck",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6: hiring guide prices: Mayflower $5,000, or $125/$150 an hour with a 10-hour minimum; SAR 'about $30–$50 an hour; confirm first'; the old prices are gone from the site",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6: the Other Lineage Societies guide covers all five, with the key rules",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6: the new guide is wired in: home list (13 guides), hiring guide's Next guide, worksheet Related guides, FAQ, sitemap, canonical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Rounds 6 and 7: no page still says 11 or 12 guides",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6: links to a section of the FAQ or the Roadmap land on a real heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 (390px): the changed pages have no sideways scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 (820px): the changed pages have no sideways scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 6 (1280px): the changed pages have no sideways scroll",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7: the guide is built with its sections, in the guide layout (Guide 13 of 13)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7: every use of an older DAR document (2006, 2010, 2017) gives its year in the text and is labeled older in Sources",
+      "ok": true,
+      "detail": "6 uses"
+    },
+    {
+      "name": "Round 7: members-only and not-posted warnings are kept",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7: source conflicts are flagged (free patriot switch, DNA 1,500 vs 1,300 cM, DAR DNA generations, petitions and taxes, DAR's old free switch)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7 (faq): DAR's C.A.R. break covers only the application fee, before the 22nd birthday, and cites DAR's page; SAR's separate waiver is unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7 (guides/lineage-proof-roadmap): DAR's C.A.R. break covers only the application fee, before the 22nd birthday, and cites DAR's page; SAR's separate waiver is unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7 (guides/other-lineage-societies): DAR's C.A.R. break covers only the application fee, before the 22nd birthday, and cites DAR's page; SAR's separate waiver is unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7: the guide is wired in: home list (13), guide 12's Next guide, FAQ, Application Returned, worksheet Related guides, sitemap; section links land",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Round 7 (390px): the new guide has no sideways scroll",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Round 7 (820px): the new guide has no sideways scroll",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "Round 7 (1280px): the new guide has no sideways scroll",
+      "ok": true,
+      "detail": "0"
+    },
+    {
       "name": "Cache-busting: every page's script/CSS URL and every module import is versioned with the file's content hash",
       "ok": true,
       "detail": ""
@@ -2228,7 +2437,7 @@
       "detail": ""
     }
   ],
-  "requestsTotal": 726,
+  "requestsTotal": 736,
   "externalRequests": 0,
   "interactionRequests": 0,
   "faviconLate": 25

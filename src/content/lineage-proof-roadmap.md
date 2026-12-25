@@ -92,6 +92,31 @@ Not stated means the society's own pages don't say; ask its registrar.
 {{asof:dar-4digit}} DAR says years are entered as four digits. [[claim:dar-4digit]]
 DAR requires an application fee plus first-year dues. [[claim:dar-fee-dues]] Ask your chapter registrar for current amounts.
 
+## What it costs and how long it takes
+
+These are the national figures each society publishes. Your chapter and state charge extra, so ask for the full total before you pay.
+
+| | DAR | SAR |
+|---|---|---|
+| Application fee | $75 [[claim:dar-fee]] | $150 [[claim:sar-cost-regular]] |
+| National dues | DAR chapters list $52 a year [[claim:dar-chapter-dues-tucson]] [[claim:dar-chapter-dues-denver]] | $50 a year [[claim:sar-cost-regular]] |
+| One real new-member total | $165.50 at the Denver chapter, 2025/26 [[claim:dar-denver-total]] | $225 in Maryland, national and state parts [[claim:mdssar-225]] [[claim:mdssar-covers]] |
+| Review time | About six weeks once DAR has your fee and application [[claim:dar-six-weeks]] | About 12 weeks from chapter review to a national number [[claim:sar-12-weeks]] |
+
+**About DAR's review time.** The six-week figure isn't dated, and it doesn't mention DAR's current outage. On November 13, 2026, DAR said its online outage was affecting membership applications. [[claim:dar-outage-apps]] {{asof:dar-grs-outage}} DAR's notice still lists its ancestor database (GRS) and eMembership as unavailable, with no return date. [[claim:dar-grs-outage]] Ask your chapter how to submit and what wait to expect.
+
+**About DAR's fee.** DAR says C.A.R. members who have a certificate of good standing and apply before their 22nd birthday can have the DAR application fee waived. [[claim:dar-car-waiver]] It mentions only the application fee, not dues.
+
+**About SAR's fees.** They come from SAR's cost manual, which is current as of September 1, 2024, [[claim:sar-cost-2024]] and SAR's FAQ gives the same two amounts. [[claim:sar-faq-150]] Some applicants pay less, or pay differently:
+
+- Ages 18 to 24, if a close relative is an SAR or DAR member: $75 to apply plus $50 in dues. [[claim:sar-cost-under25]] [[claim:sar-cost-125]] Extra family members 18 or older who apply together on the same ancestor pay the same. [[claim:sar-cost-family]]
+- Under 18: national dues are $5 a year. [[claim:sar-cost-junior]]
+- Eligible male C.A.R. members 22 or younger: SAR is waiving its national application fee and dues if they apply between August 1, 2026 and June 30, 2027. [[claim:sar-car-waiver]] [[claim:sar-car-waiver-age]]
+- A supplemental application, for another ancestor once you're a member: $150. [[claim:sar-cost-supplemental]]
+- Applications registered from September 1 to December 31: the national dues count toward the following year. [[claim:sar-cost-sept]]
+
+If you use SAR's online application, print it and give it to your chapter registrar. SAR says skipping that step causes significant delays. [[claim:sar-apply-print]] [[claim:sar-print-delay]]
+
 ## Where to go next
 
 - If a generation has no birth certificate, use the substitute-evidence guide: [No Birth Certificate? Substitute Evidence for DAR and SAR](/guides/substitute-evidence/).

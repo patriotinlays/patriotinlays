@@ -24,7 +24,7 @@
       {
         "law": "Act of July 7, 1838 (5 Stat. 303) — 5-year pensions",
         "verdict": "Ruled out by the dates",
-        "rule": "Rule: Service as specified in act of June 7, 1832 (at least 6 months, in the Continental Line or State troops, volunteers or militia); marriage after his last period of service ended and before January 1, 1794.No action needed for this law: what you typed already rules it out. If something you typed is wrong, fix it and check again."
+        "rule": "Rule: Service as specified in act of June 7, 1832 (at least 6 months, in the Continental Line or State troops, volunteers or militia); marriage after his last period of service ended and before January 1, 1794.If something you typed is wrong, fix it and check again. A rejected claim may still have left a file, so search the pension index anyway."
       },
       {
         "law": "Act of July 29, 1848 (9 Stat. 265) — life pensions",
@@ -34,12 +34,12 @@
       {
         "law": "Act of February 3, 1853 (10 Stat. 154)",
         "verdict": "Ruled out by the dates",
-        "rule": "Rule: Widow of an officer or soldier of the Revolutionary army, married after January 1800.No action needed for this law: what you typed already rules it out. If something you typed is wrong, fix it and check again."
+        "rule": "Rule: Widow of an officer or soldier of the Revolutionary army, married after January 1800.If something you typed is wrong, fix it and check again. A rejected claim may still have left a file, so search the pension index anyway."
       },
       {
         "law": "Act of February 28, 1855, ch. 126 (10 Stat. 616)",
         "verdict": "Ruled out by the dates",
-        "rule": "Rule: Widow of a navy officer, marine or mariner of the Revolutionary War, married since January 1, 1800.No action needed for this law: what you typed already rules it out. If something you typed is wrong, fix it and check again."
+        "rule": "Rule: Widow of a navy officer, marine or mariner of the Revolutionary War, married since January 1, 1800.If something you typed is wrong, fix it and check again. A rejected claim may still have left a file, so search the pension index anyway."
       },
       {
         "law": "Bounty-land act of March 3, 1855 (10 Stat. 701) — 160 acres",
@@ -47,9 +47,9 @@
         "rule": "Rule: At least 14 days of service, or actually in a battle; the law extended to Revolutionary War soldiers, their widows and minor children.Not checked here (from the law's own text): Militia, volunteers or State troops had to have been regularly mustered, with the service paid by the United States. No warrant if the muster rolls show he deserted or was dishonorably discharged. A widow who had married again could still apply if she was a widow when she applied.Read the 1855 bounty-land law itself: 10 Stat. 701 (Library of Congress scan, large PDF, about 89 MB; opens at the law's page in most browsers) (opens in new tab)"
       },
       {
-        "law": "Act of March 9, 1878 (20 Stat. 29) — widows' life pensions",
+        "law": "Act of March 9, 1878 (20 Stat. 27, sec. 6 at p. 29) — widows' life pensions",
         "verdict": "Fits the rules checked here; other terms not checked",
-        "rule": "Rule: A widow of a Revolutionary soldier who served at least 14 days or was in any engagement.Not checked here (from the law's own text): Her pension ended if she married again. It didn't apply to anyone already receiving a pension of $8 a month or more.Read the 1878 law itself: 20 Stat. 27 (Library of Congress scan, large PDF, about 88 MB; opens at the law's page in most browsers) (opens in new tab)"
+        "rule": "Rule: A widow of a Revolutionary soldier who served at least 14 days or was in any engagement.Not checked here (from the law's own text): Her pension ended if she married again. It didn't apply to anyone already receiving a pension of $8 a month or more.Read the 1878 law itself: 20 Stat. 27, sec. 6 at p. 29 (Library of Congress scan, large PDF, about 88 MB; opens at the law's page in most browsers) (opens in new tab)"
       }
     ],
     "plan": [

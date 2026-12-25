@@ -60,9 +60,9 @@ NSCDA is The National Society of the Colonial Dames of America, another lineage 
 
 Every missing item comes with a "Where to look" note. Type a rough birth year (and death year) and the state for each person, and the note fits that era and state.
 
-- It lists only the censuses taken in that person's lifetime. The 1790–1840 censuses named only the head of household [[claim:nara-census-head]], NSCDA's South Carolina society's standards say the 1850–1870 censuses do not state relationships [[claim:nscda-census-1850-1870]], SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]], and the 1840 census named Revolutionary War pensioners with their exact ages. [[claim:nara-census-1840]]
+- It lists only the censuses taken in that person's lifetime. The 1790–1840 censuses named only the head of household. [[claim:nara-census-head]] The 1840 census also named Revolutionary War pensioners with their exact ages. [[claim:nara-census-1840]] For mid-century censuses, the note repeats the NSCDA and SAR rules explained above.
 - For birth, death and marriage it uses what the state's own archives or vital-records office says about when that state kept those records. For example, Virginia did not systematically record births, marriages and deaths statewide before 1853; many pre-1853 marriage records survive [[claim:lva-bmd-pre1853]] [[claim:lva-bmd-rare]], and New Jersey births before 1848 were not filed by any level of government, except records of births of enslaved children. [[claim:nj-pre1848-birth]] When the state did not keep the record then, the note points to church, probate and other older records instead.
-- So far the worksheet has verified birth, death or marriage sources for 13 states: Connecticut, Delaware, Georgia, Maryland, Massachusetts, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina and Virginia. It has Revolutionary War service sources for 13 states: Connecticut, Delaware, Georgia, Maryland, Massachusetts, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina and Virginia.
+- So far the worksheet has verified sources for 13 states, covering both birth, death and marriage records and Revolutionary War service records: Connecticut, Delaware, Georgia, Maryland, Massachusetts, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina and Virginia.
 - For any other state it points you to the CDC's Where to Write for Vital Records page and the FamilySearch Research Wiki page for that state.
 
 Links go only to sources this site already cites, such as the National Archives page that lists the Revolutionary War pension files (free on FamilySearch with login). [[claim:nara-amrev-familysearch]]
@@ -70,7 +70,7 @@ When no listed source fits, it says to ask your society's registrar.
 
 ## Published cautions the matrix shows
 
-- A 1850–1870 census used for parentage gets a caution, because NSCDA's South Carolina society's standards say those censuses do not state relationships. [[claim:nscda-census-1850-1870]] SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. [[claim:sar-gcp-34001]]
+- A 1850–1870 census used for parentage gets a caution, because NSCDA's South Carolina society's standards say those censuses do not state relationships. [[claim:nscda-census-1850-1870]] The caution also gives SAR's rule.
 - A short-form birth certificate used for parentage gets a caution, because NSCDA's South Carolina society's standards say short forms are not acceptable. [[claim:nscda-short-form]]
 - A compiled family genealogy gets a caution, because DAR prefers primary and original records. [[claim:dar-primary-preferred]]
 
@@ -81,4 +81,4 @@ Older generations need at least one birth or death record. [[claim:dar-gen-older
 Every generation after you needs evidence for the link to the next generation, because DAR asks for each relationship to be documented. [[claim:dar-each-relationship]]
 These checks follow DAR's application instructions. SAR's standards differ; ask your SAR registrar.
 
-Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [Application Returned?](/guides/application-problems/), [Should You Hire A Pro?](/guides/hire-a-pro/).
+Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [Application Returned?](/guides/application-problems/), [Should You Hire A Pro?](/guides/hire-a-pro/), [Looking Beyond DAR And SAR?](/guides/other-lineage-societies/), [Stuck? Brick Walls, DNA And Held Applications](/guides/brick-walls/).

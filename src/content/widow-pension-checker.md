@@ -76,10 +76,10 @@ Terms about her later life (remarriage, other pensions) or about his muster roll
 
 The checker shows what your answers allow it to check and labels what stays open. It never says a law simply "fits": even when every rule it can test is settled, the law's own text has terms it can't test.
 
-- "Fits the rules checked here; other terms not checked": Your dates meet the rules this tool checks. The pension office's other requirements aren't checked here. The row lists the terms it couldn't check. Look for her pension file.
-- "Ruled out by the dates" or "Ruled out by the service you typed": Your dates fall outside this law's rules. Check your entries if this surprises you. Something you typed already breaks one of the law's rules, so the other boxes can't change it. Your dates don't meet this law's checked rules, but a rejected claim may still have left a file. Search the pension index anyway. [[claim:nara-m804-rejected-files]]
-- "Still possible: need …": Nothing rules this law out yet; the missing detail is listed. The result names what would settle it, and the answer line names the one question that settles the most laws, with a link to each box that answers it.
-- "Can't check here": This tool doesn't cover this law's rules; ask a registrar. The result says what to do next, such as reading the widow's own pension papers or asking your society's registrar.
+- "Fits the rules checked here; other terms not checked": What you typed meets every rule this tool can check. The row lists the terms it can't check. Look for her pension file.
+- "Ruled out by the dates" or "Ruled out by the service you typed": What you typed falls outside this law's rules, and the row says which rule. A rejected claim may still have left a file, so search the pension index anyway. [[claim:nara-m804-rejected-files]]
+- "Still possible: need …": Nothing you typed rules this law out. The result names what would settle it, and the answer line names the one question that settles the most laws, with a link to each box that answers it.
+- "Can't check here": This tool doesn't cover this law's rules. The result says what to do next, such as reading the widow's own pension papers or asking your society's registrar.
 
 ## Checking a patriot's service dates
 
