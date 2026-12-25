@@ -1,5 +1,5 @@
 {
-  "builtAt": "Thu Dec 24 2026 15:14:45 GMT-0600 (Central Standard Time)",
+  "builtAt": "Thu Dec 24 2026 20:28:03 GMT-0600 (Central Standard Time)",
   "guideSourcesChecked": [
     {
       "slug": "guides/application-problems",
@@ -14,6 +14,12 @@
       "sources": 13
     },
     {
+      "slug": "guides/brick-walls",
+      "date": "2026-12-24",
+      "source": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
+      "sources": 29
+    },
+    {
       "slug": "guides/census-bridge",
       "date": "2026-12-24",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
@@ -23,13 +29,19 @@
       "slug": "guides/hire-a-pro",
       "date": "2026-12-24",
       "source": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Step_By_Step_1.aspx",
-      "sources": 27
+      "sources": 28
     },
     {
       "slug": "guides/lineage-proof-roadmap",
       "date": "2026-11-05",
       "source": "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list",
-      "sources": 29
+      "sources": 36
+    },
+    {
+      "slug": "guides/other-lineage-societies",
+      "date": "2026-12-24",
+      "source": "https://www.sar.org/step-1/",
+      "sources": 39
     },
     {
       "slug": "guides/patriot-or-loyalist",
@@ -75,7 +87,7 @@
       "description": "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules.",
       "cornerstone": "10",
       "path": "/guides/application-problems/",
-      "words": 1030,
+      "words": 1051,
       "claims": 74,
       "sources": 16,
       "tools": [
@@ -96,6 +108,17 @@
       ]
     },
     {
+      "title": "Stuck? Brick Walls, DNA And Held Applications",
+      "slug": "guides/brick-walls",
+      "description": "What to do when records before 1850 don't name the parents, when you're thinking about DNA, when there's no pension file, or when DAR or SAR asks for more proof.",
+      "cornerstone": "13",
+      "path": "/guides/brick-walls/",
+      "words": 1994,
+      "claims": 142,
+      "sources": 29,
+      "tools": []
+    },
+    {
       "title": "1850 Census to 1776: Bridging the Unnamed-Household Gap",
       "slug": "guides/census-bridge",
       "description": "Connect an ancestor named in the 1850 census to a Revolutionary-era household listed only by its head, using age brackets, pension clues and supporting records.",
@@ -114,9 +137,9 @@
       "description": "When a paid genealogist is worth it for a DAR or SAR application, what research help costs, how to find a qualified pro, and what to bring.",
       "cornerstone": "11",
       "path": "/guides/hire-a-pro/",
-      "words": 1373,
-      "claims": 59,
-      "sources": 27,
+      "words": 1387,
+      "claims": 63,
+      "sources": 28,
       "tools": []
     },
     {
@@ -125,8 +148,8 @@
       "description": "Organize the evidence for each generation of a DAR or SAR line in your browser, flag conflicts, and print a gap report.",
       "tool": "lineage-matrix",
       "path": "/tools/lineage-matrix/",
-      "words": 1430,
-      "claims": 70,
+      "words": 1380,
+      "claims": 67,
       "sources": 21,
       "tools": [
         "lineage-matrix"
@@ -138,12 +161,23 @@
       "description": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
       "cornerstone": "1",
       "path": "/guides/lineage-proof-roadmap/",
-      "words": 1309,
-      "claims": 94,
-      "sources": 29,
+      "words": 1669,
+      "claims": 119,
+      "sources": 36,
       "tools": [
         "lineage-matrix"
       ]
+    },
+    {
+      "title": "Looking Beyond DAR And SAR?",
+      "slug": "guides/other-lineage-societies",
+      "description": "How five other lineage societies work: who can join, which ancestor you need, whether you need an invitation, and what each one publishes about cost.",
+      "cornerstone": "12",
+      "path": "/guides/other-lineage-societies/",
+      "words": 1436,
+      "claims": 112,
+      "sources": 39,
+      "tools": []
     },
     {
       "title": "Patriot or Loyalist? Which Side Did Your Ancestor Take?",
@@ -229,7 +263,7 @@
       "description": "See which federal Revolutionary War widow pension and bounty-land laws (1836 to 1878) a widow's marriage date and her husband's service fit, and where her pension file would be kept, so you can request it.",
       "tool": "widow",
       "path": "/tools/widow-pension-checker/",
-      "words": 1545,
+      "words": 1507,
       "claims": 82,
       "sources": 18,
       "tools": [
@@ -271,9 +305,9 @@
       "slug": "faq",
       "description": "Plain-English answers about joining DAR or SAR, what a patriot is, which records count, how this site's tools work, and where your information goes.",
       "path": "/faq/",
-      "words": 973,
-      "claims": 22,
-      "sources": 9,
+      "words": 1794,
+      "claims": 67,
+      "sources": 28,
       "tools": []
     },
     {
@@ -297,5 +331,5 @@
       "tools": []
     }
   ],
-  "sitemapUrls": 21
+  "sitemapUrls": 23
 }

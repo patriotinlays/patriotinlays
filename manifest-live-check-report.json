@@ -1,16 +1,16 @@
 {
   "live_source_check": "RUN",
   "live_source_check_line": "Live-source check: RUN",
-  "checkedAt": "Thu Dec 24 2026 15:13:45 GMT-0600 (Central Standard Time)",
+  "checkedAt": "Thu Dec 24 2026 20:31:10 GMT-0600 (Central Standard Time)",
   "dirs": [
     "src/content",
     "src/pages",
     "src/partials"
   ],
-  "files": 27,
+  "files": 29,
   "perFile": {
     "src/content/application-problems.md": {
-      "units": 54,
+      "units": 56,
       "marked": 36,
       "unmarked": 0
     },
@@ -19,24 +19,34 @@
       "marked": 30,
       "unmarked": 0
     },
+    "src/content/brick-walls.md": {
+      "units": 156,
+      "marked": 87,
+      "unmarked": 0
+    },
     "src/content/census-bridge.md": {
       "units": 62,
       "marked": 30,
       "unmarked": 0
     },
     "src/content/hire-a-pro.md": {
-      "units": 104,
-      "marked": 30,
+      "units": 109,
+      "marked": 35,
       "unmarked": 0
     },
     "src/content/lineage-matrix.md": {
-      "units": 75,
+      "units": 77,
       "marked": 33,
       "unmarked": 0
     },
     "src/content/lineage-proof-roadmap.md": {
-      "units": 87,
-      "marked": 50,
+      "units": 114,
+      "marked": 69,
+      "unmarked": 0
+    },
+    "src/content/other-lineage-societies.md": {
+      "units": 117,
+      "marked": 75,
       "unmarked": 0
     },
     "src/content/patriot-or-loyalist.md": {
@@ -70,7 +80,7 @@
       "unmarked": 0
     },
     "src/content/widow-pension-checker.md": {
-      "units": 94,
+      "units": 90,
       "marked": 54,
       "unmarked": 0
     },
@@ -90,8 +100,8 @@
       "unmarked": 0
     },
     "src/pages/faq.md": {
-      "units": 54,
-      "marked": 18,
+      "units": 131,
+      "marked": 63,
       "unmarked": 0
     },
     "src/pages/privacy.md": {
@@ -145,10 +155,10 @@
       "unmarked": 0
     }
   },
-  "sentences": 1157,
-  "markedSentences": 570,
-  "manifestClaims": 478,
-  "referencedClaims": 478,
+  "sentences": 1539,
+  "markedSentences": 801,
+  "manifestClaims": 661,
+  "referencedClaims": 661,
   "links": [
     {
       "url": "https://www.dar.org/national-society/accepted-revolutionary-war-service",
@@ -159,7 +169,7 @@
     {
       "url": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
       "status": 200,
-      "quotesFound": 1,
+      "quotesFound": 5,
       "quotesMissing": 0
     },
     {
@@ -177,7 +187,7 @@
     {
       "url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
       "status": 200,
-      "quotesFound": 11,
+      "quotesFound": 15,
       "quotesMissing": 0
     },
     {
@@ -227,13 +237,13 @@
     {
       "url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
       "status": 200,
-      "quotesFound": 15,
+      "quotesFound": 36,
       "quotesMissing": 0
     },
     {
       "url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
       "status": 200,
-      "quotesFound": 21,
+      "quotesFound": 56,
       "quotesMissing": 0
     },
     {
@@ -347,7 +357,7 @@
     {
       "url": "https://www.sar.org/how-to-apply/",
       "status": 200,
-      "quotesFound": 8,
+      "quotesFound": 11,
       "quotesMissing": 0
     },
     {
@@ -377,7 +387,7 @@
     {
       "url": "https://nscda.org/about/membership/",
       "status": 200,
-      "quotesFound": 2,
+      "quotesFound": 3,
       "quotesMissing": 0
     },
     {
@@ -676,12 +686,6 @@
       "quotesMissing": 0
     },
     {
-      "url": "https://themayflowersociety.org/wp-content/uploads/2024/10/Research-Services_FAQ_Final.pdf",
-      "status": 200,
-      "quotesFound": 1,
-      "quotesMissing": 0
-    },
-    {
       "url": "https://lisalouisecooke.com/2017/11/18/professional-genealogist-help-apply-lineage-societies/",
       "status": 200,
       "quotesFound": 1,
@@ -732,7 +736,7 @@
     {
       "url": "https://www.dar.org/discover/notice-regarding-dar-online-services",
       "status": 200,
-      "quotesFound": 1,
+      "quotesFound": 2,
       "quotesMissing": 0
     },
     {
@@ -836,6 +840,288 @@
       "status": 200,
       "quotesFound": 1,
       "quotesMissing": 0
+    },
+    {
+      "url": "https://tucson.arizonadar.org/dues-renewal/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://denverchapterdar.org/denver-chapter-new-member-fees/",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "status": 200,
+      "quotesFound": 8,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sar.org/faq/how-much-does-it-cost-to-join/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sar.org/announcement-from-the-registrar-general-application-fee-and-national-dues-waived-for-eligible-c-a-r-members/",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://sarpatriots.sar.org/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sar.org/genealogical-research-services/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://mdssar.org/fees-and-dues",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://themayflowersociety.org/genealogy/research-services/",
+      "status": 200,
+      "quotesFound": 4,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://themayflowersociety.org/join/join/",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://themayflowersociety.org/wp-content/uploads/2026/02/Mayflower-Research-Guide-updated-2-17-26.pdf",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://marylandmayflower.org/membership/application",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://marylandmayflower.org/membership/fees",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://marylandmayflower.org/membership/documentation",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://michiganmayflower.org/membership/application-overview/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscdadc.org/membership",
+      "status": 200,
+      "quotesFound": 4,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://nscdari.org/membership/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscdny.org/pay-my-bill",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "status": 200,
+      "quotesFound": 8,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://pasocietyofthecincinnati.org/membership-criteria/",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://pasocietyofthecincinnati.org/genealogical-requirements/",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://ma-soc.org/Membership",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://njcincinnati.org/eligibility/",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.vasocietycincinnati.org/membership-1",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://ncsocietycincinnati.org/membership/",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/CAR/NSCAR/Join/Membership.aspx",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/CAR/NSCAR/AboutCAR/FAQs.aspx",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/CAR/NSCAR/Join/Genealogy_Guidance.aspx?hkey=032148d9-b953-4a24-8081-ba0843594670",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/common/Uploaded%20files/nationalprogrampacket/2026-2027NationalPacket_v1.1.pdf",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/common/Uploaded%20files/CARGuidelines2026.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.nscar.org/common/Uploaded%20files/ProvingNewPatriot2024.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://sr1776.org/become-a-member/",
+      "status": 200,
+      "quotesFound": 5,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://sr1776.org/wp-content/uploads/2025/10/GSSR-Application-Instructions-revised-2025.pdf",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://amrev.org/becoming-a-member/",
+      "status": 200,
+      "quotesFound": 5,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://srvirginia.org/dues/",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.sar.org/wp-content/uploads/2020/03/Documenting-Difficult-Cases-Rev1-2020-03-30.pdf",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://blog.dar.org/2023/05/09/new-supplemental-application-review-process",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/national-society/genealogy/dna-and-dar-applications",
+      "status": 200,
+      "quotesFound": 4,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "status": 200,
+      "quotesFound": 6,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/GuidelinesUsingDNAEvidenceDARApplications.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/DNATestRequirements.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/Autosomal%20DNA%20Report%20-%20Beyond%20Generation%203.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://isdar.org/members/ISDAR_Committee_Files/RGG-2000.pdf",
+      "status": 200,
+      "quotesFound": 3,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/members/darnet/forms/RGG-3003.pdf",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://www.dar.org/sites/default/files/members/darnet/forms/NIP-2022-1001.pdf",
+      "status": 200,
+      "quotesFound": 2,
+      "quotesMissing": 0
+    },
+    {
+      "url": "https://utahdar.org/members/wp-content/uploads/sites/11/2018/03/2017-State-Newsletter-Summer.pdf",
+      "status": 200,
+      "quotesFound": 1,
+      "quotesMissing": 0
     }
   ],
   "plainLinks": [
@@ -866,13 +1152,13 @@
     "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2024/05/16/new-commemorative-america-250-membership-certificates: Node fetch got 403/429; verified with curl instead",
     "https://blog.dar.org/2021/02/26/why-was-his-service-removed: Node fetch got 403/429; verified with curl instead",
-    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=49.19; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
+    "https://services.dar.org/Public/DAR_Research/search_revwar/?Tab_ID=14&Tab_ID_Sub=0&action=list: FALLBACK: unreachable source accepted on last successful check under 90 days. URL failure=http_522; lastPassed=2026-11-05T16:34:49.000Z; ageDays=49.41; fallbackEnds=2027-02-03T10:34:49.000-06:00. Re-check required on every run.",
     "https://www.dar.org/library/search.cfm: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/library/collections/dar-lineage-resources: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/chapter-locator: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/how-join: Node fetch got 403/429; verified with curl instead",
     "https://www.dar.org/discover/become-member/what-dar: Node fetch got 403/429; verified with curl instead",
-    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=22.33; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
+    "https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/: FALLBACK: unreachable source accepted on last successful check under 30 days. URL failure=http_403; lastPassed=2026-12-02T07:15:04.040-06:00; ageDays=22.55; fallbackEnds=2027-01-01T07:15:04.040-06:00. Re-check required on every run.",
     "NEW USE ri-pres-transcripts: https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/ is on fallback; quote matched 2026-12-02T13:15:04.041Z but new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state were never read against the page. Review or hold back.",
     "NEW USE ri-pres-first-regiment: https://sosri.access.preservica.com/uncategorized/SO_6db31295-6c55-44bb-a5af-83989afb8c81/ is on fallback; quote matched 2026-12-02T13:15:04.041Z but new use(s) since its last match (2026-12-02T13:15:04.041Z): records-by-state were never read against the page. Review or hold back.",
     "https://blog.dar.org/using-ancestor-tab-grs: Node fetch got 403/429; verified with curl instead",
@@ -884,6 +1170,9 @@
     "https://www.archives.nysed.gov/research/series-overview-A0200: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://www.archives.nysed.gov/research/series-overview-A0447: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
     "https://nysl.nysed.gov/scandocs/revolution: verified with the official GlobalSign intermediate for nysed.gov (their server omits it)",
+    "https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx: Node fetch got 403/429; verified with curl instead",
+    "https://blog.dar.org/2023/05/09/new-supplemental-application-review-process: Node fetch got 403/429; verified with curl instead",
+    "https://www.dar.org/national-society/genealogy/dna-and-dar-applications: Node fetch got 403/429; verified with curl instead",
     "PLAIN LINK BLOCKED https://www.familysearch.org/en/wiki/United_States_Online_Genealogy_Records_by_State: HTTP 403 bot-filter page to every automated read; link NOT verified this run."
   ],
   "result": "PASSED"
