@@ -103,8 +103,10 @@ function inline(text, ctx) {
     (ctx.used ||= new Map()); if (!ctx.used.has(c.source_url)) ctx.used.set(c.source_url, []); if (!ctx.used.get(c.source_url).includes(id)) ctx.used.get(c.source_url).push(id);
     ctx.claimCount++; return `<sup><a href="#src-${n}" title="${esc(c.source_title)}">[${n}]</a></sup>`;
   });
-  // Two claims from the same source side by side show one marker, not "[1][1]".
-  return s.replace(/(<sup><a href="#src-(\d+)"[^>]*>\[\d+\]<\/a><\/sup>)(?:<sup><a href="#src-\2"[^>]*>\[\d+\]<\/a><\/sup>)+/g, "$1");
+  // Markers side by side share one <sup> ("[3][4]"), each source once, with no space before it, so none is stranded on a new line.
+  return s.replace(/\s*((?:<sup><a href="#src-\d+"[^>]*>\[\d+\]<\/a><\/sup>\s*)+)/g, (m, run) => {
+    const seen = new Set(); const marks = [...run.matchAll(/<a href="#src-(\d+)"[^>]*>\[\d+\]<\/a>/g)].filter((x) => !seen.has(x[1]) && seen.add(x[1]));
+    return `<sup>${marks.map((x) => x[0]).join("")}</sup>${/\s$/.test(run) ? " " : ""}`; });
 }
 const WIDOW_FULL = `<section class="tool" data-tool="widow" aria-labelledby="ta-h">
 <h2 id="ta-h">Use the checker</h2>
@@ -225,9 +227,27 @@ function page({ title, description, path, body, noindex = false }) {
 <link rel="canonical" href="${abs}">${noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><meta name="theme-color" content="#13294b">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Patriot, In Lay Terms"><meta property="og:title" content="${esc(docTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs}"><meta property="og:image" content="${img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Patriot, In Lay Terms logo: an open book"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(docTitle)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${img}">
-<link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip-link" href="#main">Skip to content</a>${NAV.replace(`<a href="${path}">`, `<a href="${path}" aria-current="page">`)}<main id="main" tabindex="-1"><div class="wrap">${body}</div></main>${FOOT}<script src="/assets/js/open-details.js" defer></script></body></html>`;
+<link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip-link" href="#main">Skip to content</a>${NAV.replace(`<a href="${path}">`, `<a href="${path}" aria-current="page">`)}<main id="main" tabindex="-1"${path === "/faq/" ? ' class="faq"' : ""}><div class="wrap">${body}</div></main>${FOOT}<script src="/assets/js/open-details.js" defer></script></body></html>`;
 }
-function write(path, html) { const f = join(OUT, path, "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, versionUrls(markExternal(html))); }
+// Dates (2026-12-24, December 24, 2026 or 19 April 1775) become <time datetime="..."> so CSS can keep each one on one line.
+// Only page text is touched: never tags, attributes, the head, scripts, or the raw source addresses shown in print.
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const MON = `(${MONTHS.join("|")}|${MONTHS.map((m) => m.slice(0, 3)).join("|")})`;
+const DATE_RE = new RegExp(`(?<![\\w/.-])(?:(\\d{4})-(\\d{2})-(\\d{2})(?![\\w/-])|${MON}\\.? (\\d{1,2}), (\\d{4})(?!\\d)|(\\d{1,2}) ${MON} (\\d{4})(?!\\d))`, "g");
+function markDates(html) {
+  const i = html.indexOf("<body"); let skip = null;
+  return html.slice(0, i) + html.slice(i).split(/(<[^>]+>)/).map((part) => {
+    if (part.startsWith("<")) { const t = /^<(\/?)(\w+)/.exec(part);
+      if (skip) { if (t && t[1] && t[2] === skip) skip = null; }
+      else if (t && !t[1] && (["script", "style", "time", "option", "textarea"].includes(t[2]) || (t[2] === "span" && /class="url"/.test(part)))) skip = t[2];
+      return part; }
+    if (skip) return part;
+    return part.replace(DATE_RE, (m, y, mo, d, m1, d1, y1, d2, m2, y2) => {
+      const mi = m1 || m2 ? MONTHS.findIndex((x) => x.startsWith((m1 || m2).slice(0, 3))) + 1 : +mo;
+      return `<time datetime="${y || y1 || y2}-${String(mi).padStart(2, "0")}-${String(d || d1 || d2).padStart(2, "0")}">${m}</time>`; });
+  }).join("");
+}
+function write(path, html) { const f = join(OUT, path, "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, versionUrls(markExternal(markDates(html)))); }
 const sitemap = []; const built = []; const guideChecked = [];
 const GUIDE_ORDER = readdirSync(join(ROOT, "src/content")).filter((x) => x.endsWith(".md")).map((f) => parseFront(readFileSync(join(ROOT, "src/content", f), "utf8")).fm).filter((fm) => fm.cornerstone);
 // the owner t130 #1: the home page "Start here" cards. the owner t133 #3: the same three cards replace the old "Ready to start?" box on every other page.
@@ -313,8 +333,8 @@ function homeMission(html) {
 const guides = built.filter((b) => b.cornerstone).sort((a, b) => a.cornerstone - b.cornerstone);
 write("", page({ title: "Patriot, In Lay Terms: plain-English help for DAR and SAR applications", description: "Plain-English guides and free browser tools for documenting descent from a Revolutionary War patriot for a DAR or SAR application.", path: "/",
   body: `<h1 class="home-h1" data-home-h1><span class="sr-only">Patriot, In Lay Terms: </span><span class="subtitle" data-subtitle>Plain-English help with DAR and SAR applications, for the Daughters and the Sons of the American Revolution</span></h1>
-<p class="independent" data-independent>An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.</p>
-<p class="home-intro" data-home-intro>Two free tools and 11 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser.</p>
+<p class="diy" data-diy>A free do-it-yourself guide. We don't do research for hire. If you want a pro, <a href="/guides/hire-a-pro/">here's how to choose one</a>.</p><p class="independent" data-independent>An independent guide: not affiliated with DAR, SAR or any lineage society, and it doesn't search records for you.</p>
+<p class="home-intro" data-home-intro>Two free tools and 13 guides help you organize what you have and see what's still missing. What you type into the tools stays in your own browser.</p>
 ${START_CARDS}
 <p class="see-how" data-see-how><a href="/walkthroughs/">See How The Tools Work</a></p>
 <section class="home-mission" data-mission>${homeMission(HOME.body).replace(/<p>Written with AI assistance/, '<p class="ai-line" data-ai-line>Written with AI assistance')}</section>

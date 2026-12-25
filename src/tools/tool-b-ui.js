@@ -4,7 +4,7 @@ import { dateField } from "./date-ui.js";
 import { dateLabel } from "./dates.js";
 import { SKIP_TEXT, STILL_NEEDED, isSkipped, setSkip, relationName, HAVE_ITEMS, byFactOrder, actionPlan, evaluateCell, gaps, groupGaps, filledCells, countEntries, patriotGen, LABELS, FACTS, FACT_LABELS, DOC_TYPES, MODE_HELP, genLabel, genTitle, isEmptyCell, dateWarnings, NSCDA_TERM, birthSubstitutes, NAME_CHECKLIST, LIVING_LABEL, LIVING_REPORT, normalizeLiving, SAR_END_NOTE } from "./tool-b.js";
 import { SERVICE_KINDS, PATRIOT_HELP, patriotDates, hasPatriot, kindOf } from "./patriot.js";
-import { STATES, stateName, noVitalText } from "./places.js";
+import { STATES, SERVICE_PLACES, stateName, noVitalText } from "./places.js";
 import { ns, el } from "./storage.js";
 import { renderPlan, noteEl } from "./plan-ui.js";
 import { plural } from "./tool-a.js";
@@ -72,6 +72,8 @@ function renderGaps(state, seen = null, refFor = null) {
       refFor ? whereRefEl(refFor(g.where, { who: g.gen ? `Gen ${g.gen}` : "", fact: g.fact, anyOf: /birth or death/.test(g.short || ""), text: g.short })) : whereBlock(g.where, seen)))))));
 }
 const stateOptions = () => STATES.map(([c, n]) => [c, n]);
+// The patriot's own list. A modern state saved before the list was shortened stays selectable, so no saved answer is lost.
+const servicePlaceOptions = (saved) => [...SERVICE_PLACES, ...(saved && !SERVICE_PLACES.some(([c]) => c === saved) && stateName(saved) ? [[saved, `${stateName(saved)} (your saved answer)`]] : [])];
 // The patriot's date check, in plain words (the old standalone service-date check, folded into this step).
 function patriotCheckEl(p, rows = null) {
   const d = patriotDates(p);
@@ -115,7 +117,7 @@ function patriotForm(state, refresh, rerender = refresh) {
       ". Meanwhile, fill in the people you do know below, starting with yourself; you can add your patriot here later."),
     nameChecklistEl(false),
     ...inp("name", "Your patriot's name (optional, stays in this browser)"),
-    ...sel("state", "State or colony your patriot served for", stateOptions(), PATRIOT_HELP.state.text),
+    ...sel("state", "State or colony your patriot served for", servicePlaceOptions(p.state), PATRIOT_HELP.state.text),
     ...inp("unit", "Unit or company (optional)", "For example a county militia company or a numbered regiment, if you know it."),
     ...sel("kind", "Type of service", SERVICE_KINDS.map((k) => [k.id, k.label]), PATRIOT_HELP.kind.text),
     dateField({ id: "pat-start", name: "start", legend: "When did your patriot's service start?", hint: "A rough date is fine: pick \"About\" if you aren't sure.", value: p.start || "", onChange: (v) => set("start", v) }),

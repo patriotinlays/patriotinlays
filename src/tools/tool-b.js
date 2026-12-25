@@ -6,7 +6,7 @@
 //  * State lives only in localStorage on the user's device; this file makes no network calls.
 
 import { CONTACT_STEP, APPLY_STEP, linksFor } from "./next-steps.js";
-import { vitalNote, censusNote } from "./places.js";
+import { vitalNote, censusNote, isUsState } from "./places.js";
 import { hasPatriot, patriotSteps } from "./patriot.js";
 
 export const LABELS = Object.freeze({
@@ -60,9 +60,9 @@ export const genTitle = (gen) => `Generation ${gen}: ${genLabel(gen)}`;
 // Plain explanation of the "states it directly / only hints at it" choice.
 export const MODE_HELP = Object.freeze({
   direct: "Example: a long-form birth certificate that names the parents.",
-  indirect: "Example: a child living in the household on an 1850–1870 census, which NSCDA's South Carolina society's standards say does not state relationships. SAR's Genealogy Committee Policies accept 1850, 1860 and 1870 census households as proof of a parent-child relationship when nothing argues against it. (NSCDA is The National Society of the Colonial Dames of America.)",
-  claims: ["nscda-census-1850-1870", "sar-gcp-34001", "nscda-name-national"],
-  claim: "nscda-census-1850-1870",
+  // The census rules themselves (NSCDA and SAR) show as a caution when a census is used for a parent-child link.
+  indirect: "Example: a child living in the household on an 1850–1870 census.",
+  claims: [],
 });
 
 // "Skip for now" (the owner t119u #3): each of a record's four questions (A to D) can be skipped. A skipped or blank answer is
@@ -261,7 +261,7 @@ export function gaps(rows = [], patriot = null) {
   for (const r of rows) {
     const who = `Generation ${r.gen} (${genLabel(r.gen).toLowerCase()})`;
     const req = rowRequirements(r.gen, r);
-    const ctx = { born: r.born, died: r.died, state: r.state || (r.gen === pg ? patriot?.state : "") || "", patriot: r.gen === pg };
+    const ctx = { born: r.born, died: r.died, state: r.state || (r.gen === pg && isUsState(patriot?.state) ? patriot.state : "") || "", patriot: r.gen === pg };
     const whereToLook = (f, gen) => whereFor(f, gen, ctx);
     const has = (f) => filledCells(r.cells).some((c) => c.fact === f && evaluateCell(c).label !== LABELS.none);
     for (const f of req.need) if (!has(f)) out.push({ gen: r.gen, fact: f, priority: 1, add: f, text: `${who}: no ${f} evidence entered yet.`, claim: req.claim, where: whereToLook(f, r.gen) });

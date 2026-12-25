@@ -15,10 +15,10 @@ export const MSG = Object.freeze({
 });
 // Plain result wording for the widow-pension laws (same statuses, different subject).
 export const WIDOW_MSG = Object.freeze({
-  consistent: "Every rule this tool can check for this law fits what you typed. The law also has terms this tool can't check (listed with the rule). This is not a ruling: your society decides.",
-  partial: "Still possible: your dates are too rough to tell. A more exact date would settle it.",
-  possible: "Still possible: nothing you typed rules it out, but it isn't settled yet. What it needs is listed with the rule.",
-  inconsistent: "Ruled out as you typed it. Double-check what you typed.",
+  consistent: "What you typed fits every rule this tool can check. The law also has terms it can't check, listed with the rule. This is not a ruling: your society decides.",
+  partial: "A more exact date would settle it.",
+  possible: "Nothing you typed rules this law out. What would settle it is listed with the rule.",
+  // Ruled out: the row shows only its own reason (see checkWidowActs), so there is no general sentence here.
   not_evaluated: "Can't check here. See \"What to do\" with the rule.",
 });
 // "Why this matters" help for each widow-act field. Every sentence restates a manifest claim (claims[] is checked by check-manifest).
@@ -43,10 +43,11 @@ export const NEXT_STEP_LINKS = Object.freeze({
   law1855: { label: "Read the 1855 bounty-land law itself: 10 Stat. 701 (Library of Congress scan, large PDF, about 89 MB; opens at the law's page in most browsers)", url: "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c33/llsl-c33.pdf#page=438", claim: "stat-1855-14-days" },
   law1853: { label: "Read the 1853 law itself: 10 Stat. 154 (Library of Congress scan, large PDF, about 27 MB; opens at the law's page in most browsers)", url: "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c32/llsl-c32.pdf#page=176", claim: "stat-1853-after-1800" },
   law1855pension: { label: "Read the February 28, 1855 law itself: chapter 126, section 3, at 10 Stat. 616 (Library of Congress scan, large PDF, about 89 MB; opens at the law's page in most browsers)", url: "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c33/llsl-c33.pdf#page=352", claim: "stat-1855feb-navy" },
-  law1878: { label: "Read the 1878 law itself: 20 Stat. 27 (Library of Congress scan, large PDF, about 88 MB; opens at the law's page in most browsers)", url: "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c45/llsl-c45.pdf#page=54", claim: "stat-1878-14-days-a" },
+  law1878: { label: "Read the 1878 law itself: 20 Stat. 27, sec. 6 at p. 29 (Library of Congress scan, large PDF, about 88 MB; opens at the law's page in most browsers)", url: "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c45/llsl-c45.pdf#page=54", claim: "stat-1878-14-days-a" },
 });
-// A ruled-out law needs nothing more from the user (audit 4).
-export const NO_ACTION = "No action needed for this law: what you typed already rules it out. If something you typed is wrong, fix it and check again.";
+// The one next step for a ruled-out law. (Round 5: it used to say "No action needed", which contradicted "Search the pension index anyway".)
+export const NO_ACTION = "If something you typed is wrong, fix it and check again. A rejected claim may still have left a file, so search the pension index anyway.";
+export const NO_ACTION_HELP = Object.freeze({ text: NO_ACTION, claims: ["nara-m804-rejected-files"] });
 const FILL = (field) => `Fill in the "${field}" box above, then press the check button again.`;
 // Service-window rules (DAR "Accepted Revolutionary War Service" page; SAR Step 1 page).
 // "after 24 December 1776" is read as exclusive: earliest consistent day is 25 Dec 1776.
@@ -187,7 +188,7 @@ export const WIDOW_ACTS = [
       { text: "No warrant if the muster rolls show he deserted or was dishonorably discharged.", claim: "stat-1855-deserted" },
       { text: "A widow who had married again could still apply if she was a widow when she applied.", claim: "stat-1855-widow-at-application" }],
     test: (w) => minService(w, "At least 14 days of service, or actually in a battle; the law extended to Revolutionary War soldiers, their widows and minor children.") },
-  { id: "act1878", label: "Act of March 9, 1878 (20 Stat. 29) — widows' life pensions", short: "1878", claim: "nara-act-1878", claimRule: "stat-1878-14-days-a", nextLinks: ["law1878"],
+  { id: "act1878", label: "Act of March 9, 1878 (20 Stat. 27, sec. 6 at p. 29) — widows' life pensions", short: "1878", claim: "nara-act-1878", claimRule: "stat-1878-14-days-a", nextLinks: ["law1878"],
     unchecked: [{ text: "Her pension ended if she married again.", claim: "stat-1878-remarriage" }, { text: "It didn't apply to anyone already receiving a pension of $8 a month or more.", claim: "stat-1878-eight-dollars" }],
     test: (w) => minService(w, "A widow of a Revolutionary soldier who served at least 14 days or was in any engagement.") },
 ];
@@ -259,11 +260,11 @@ export function checkWidowActs(input) {
     const needs = (r.needs || []).map((k) => ({ key: k, ...NEEDS[k] }));
     const verdict = verdictFor(r, needs);
     const out = r.status === "inconsistent";
-    // A ruled-out law gets "no action needed" and no to-do links (audit 4); every other row lists the law's terms this tool can't check.
+    // A ruled-out law gets one short next step and no to-do links (audit 4); every other row lists the law's terms this tool can't check.
     const links = out ? [] : [...(r.links || []), ...(a.nextLinks || [])].map((k) => NEXT_STEP_LINKS[k]);
     const unchecked = out || r.status === "not_evaluated" ? [] : a.unchecked || [];
     const base = WIDOW_MSG[r.status] || MSG[r.status];
-    const message = r.status === "inconsistent" ? `${base.replace(/ Double-check what you typed\.$/, "")} ${r.reason}` : r.reason ? `${r.reason} ${base}` : base;
+    const message = r.status === "inconsistent" ? r.reason : r.reason ? `${r.reason} ${base}` : base;
     return { act: a.id, label: a.label, short: a.short, status: r.status, verdict, ruledBy: r.ruledBy || null, needs, message, reason: r.reason || null, ruleText: r.text, uiNote: a.uiNote || null, claim: a.claim, unchecked,
       uncheckedText: unchecked.length ? `Not checked here (from the law's own text): ${unchecked.map((u) => u.text).join(" ")}` : null,
       why: r.why || null, next: needs.length ? `To settle it, tell us ${needs.map((n) => n.text).join(", and ")}.` : r.next || null,

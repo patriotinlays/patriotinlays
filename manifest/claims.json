@@ -200,6 +200,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -218,6 +219,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -330,6 +332,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -392,6 +395,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "application-problems",
+        "brick-walls",
         "faq",
         "hire-a-pro",
         "lineage-matrix",
@@ -567,6 +571,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "census-bridge",
         "substitute-evidence",
         "tool:tool-b.js"
@@ -587,6 +592,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "substitute-evidence"
       ],
       "notes": "",
@@ -757,6 +763,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -949,6 +956,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "application-problems",
+        "brick-walls",
         "lineage-proof-roadmap"
       ],
       "notes": "",
@@ -1007,6 +1015,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "census-bridge",
         "lineage-proof-roadmap",
         "substitute-evidence",
@@ -1029,6 +1038,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "application-problems",
+        "faq",
         "lineage-proof-roadmap"
       ],
       "notes": "",
@@ -1048,6 +1058,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
         "application-problems",
+        "brick-walls",
         "census-bridge",
         "lineage-proof-roadmap"
       ],
@@ -1986,7 +1997,8 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
-        "application-problems"
+        "application-problems",
+        "brick-walls"
       ],
       "notes": "",
       "source_scope": "national"
@@ -2022,7 +2034,9 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
-        "application-problems"
+        "application-problems",
+        "brick-walls",
+        "faq"
       ],
       "notes": "",
       "source_scope": "national"
@@ -2042,6 +2056,7 @@
       "used_on": [
         "lineage-matrix",
         "lineage-proof-roadmap",
+        "other-lineage-societies",
         "patriotic-service",
         "tool:tool-b.js"
       ],
@@ -2083,6 +2098,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -2191,7 +2207,8 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
-        "application-problems"
+        "application-problems",
+        "brick-walls"
       ],
       "notes": "",
       "source_scope": "national"
@@ -2361,6 +2378,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-13 CT",
       "used_on": [
+        "tool:tool-a.js",
         "widow-pension-checker"
       ],
       "notes": "",
@@ -3022,6 +3040,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "lineage-matrix",
         "records-by-state",
         "tool:patriot.js"
@@ -3082,6 +3101,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "records-by-state"
       ],
       "notes": "",
@@ -3118,6 +3138,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "records-by-state"
       ],
       "notes": "",
@@ -3136,6 +3157,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "records-by-state"
       ],
       "notes": "",
@@ -3154,6 +3176,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "records-by-state"
       ],
       "notes": "",
@@ -3578,6 +3601,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "brick-walls",
         "census-bridge",
         "lineage-matrix",
         "substitute-evidence",
@@ -4971,6 +4995,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "faq",
         "partial:glossary",
         "partial:home",
         "partial:how-to-join",
@@ -6584,7 +6609,7 @@
       "archive_identifier": null,
       "last_retrieved": "2026-10-31",
       "quote_excerpt": "any widow of a Revolutionary soldier who served fourteen",
-      "page_ref": "20 Stat. 29, sec. 6",
+      "page_ref": "20 Stat. 27, sec. 6 at p. 29",
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
@@ -6603,7 +6628,7 @@
       "archive_identifier": null,
       "last_retrieved": "2026-10-31",
       "quote_excerpt": "days or was in any engagement shall be placed upon the pension-rolls",
-      "page_ref": "20 Stat. 29, sec. 6",
+      "page_ref": "20 Stat. 27, sec. 6 at p. 29",
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
@@ -6622,7 +6647,7 @@
       "archive_identifier": null,
       "last_retrieved": "2026-10-31",
       "quote_excerpt": "the pensions to widows provided for in this act shall cease when they shall marry again",
-      "page_ref": "20 Stat. 28, sec. 2",
+      "page_ref": "20 Stat. 27, sec. 2 at p. 28",
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
@@ -6642,7 +6667,7 @@
       "archive_identifier": null,
       "last_retrieved": "2026-10-31",
       "quote_excerpt": "this act shall not apply to any person who is receiving a pension at the rate of eight dollars per month or more",
-      "page_ref": "20 Stat. 28, sec. 2",
+      "page_ref": "20 Stat. 27, sec. 2 at p. 28",
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
@@ -7351,6 +7376,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "faq",
         "lineage-proof-roadmap"
       ],
       "notes": "",
@@ -7662,6 +7688,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "brick-walls",
         "patriot-or-loyalist"
       ],
       "notes": "",
@@ -7698,6 +7725,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "brick-walls",
         "faq"
       ],
       "notes": "",
@@ -7771,6 +7799,7 @@
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
         "application-problems",
+        "faq",
         "substitute-evidence"
       ],
       "notes": "",
@@ -7825,6 +7854,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-10-31 CT",
       "used_on": [
+        "lineage-proof-roadmap",
         "partial:how-to-join"
       ],
       "notes": "",
@@ -7933,6 +7963,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "brick-walls",
         "patriotic-service"
       ],
       "notes": "",
@@ -8059,6 +8090,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-19 CT",
       "used_on": [
+        "faq",
         "hire-a-pro"
       ],
       "notes": "",
@@ -8077,6 +8109,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-19 CT",
       "used_on": [
+        "faq",
         "hire-a-pro"
       ],
       "notes": "",
@@ -8095,6 +8128,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-19 CT",
       "used_on": [
+        "faq",
         "hire-a-pro"
       ],
       "notes": "",
@@ -8128,24 +8162,6 @@
       "last_retrieved": "2026-11-19",
       "quote_excerpt": "Many professional genealogists charge between $50 and $200 per hour.",
       "page_ref": null,
-      "verification_status": "verified",
-      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-19 CT",
-      "used_on": [
-        "hire-a-pro"
-      ],
-      "notes": "",
-      "source_scope": "third-party"
-    },
-    {
-      "claim_id": "mayflower-app-prep",
-      "claim_text": "The Mayflower Society's October 2024 price list charged $2,500 (members) and $3,250 (non-members) for application preparation.",
-      "source_url": "https://themayflowersociety.org/wp-content/uploads/2024/10/Research-Services_FAQ_Final.pdf",
-      "source_title": "General Society of Mayflower Descendants — Research Services FAQ (October 2024)",
-      "source_type": "official_secondary",
-      "archive_identifier": null,
-      "last_retrieved": "2026-11-19",
-      "quote_excerpt": "Application Preparation, $2,500 for Members/$3,250 Non-Members",
-      "page_ref": "PDF",
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-11-19 CT",
       "used_on": [
@@ -8383,6 +8399,7 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "faq",
         "lineage-proof-roadmap",
         "records-by-state",
         "tool:patriot.js",
@@ -8930,10 +8947,3354 @@
       "verification_status": "verified",
       "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
       "used_on": [
+        "brick-walls",
         "hire-a-pro"
       ],
       "notes": "",
       "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-fee",
+      "claim_text": "DAR's application fee is $75, plus the first year of national dues.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "source_title": "DAR Electronic Application — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The cost for the DAR application includes the $75 application fee plus the first year's National Dues.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-local-dues",
+      "claim_text": "DAR chapters and state societies charge additional dues.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "source_title": "DAR Electronic Application — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Please keep in mind that your Chapter and State Society will require additional dues.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-six-weeks",
+      "claim_text": "DAR says review generally takes about six weeks once it has the fee and the application.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "source_title": "DAR Electronic Application — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Once the application fee has been received and the application has been forwarded for review by the Staff Genealogists, it will generally take about six weeks for the application to be reviewed.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-new-ancestor-paper",
+      "claim_text": "DAR sends new-ancestor applicants to the paper application on its Members' website.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/FAQs.aspx",
+      "source_title": "DAR Electronic Application — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "please use the traditional paper application available on the Members' website",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-outage-apps",
+      "claim_text": "DAR said on November 13, 2026 that its online outage was affecting membership applications.",
+      "source_url": "https://www.dar.org/discover/notice-regarding-dar-online-services",
+      "source_title": "DAR — Notice Regarding DAR Online Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "this disruption is affecting important membership and chapter activities, particularly dues processing and membership applications",
+      "page_ref": "11/13/26 notice",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-chapter-dues-tucson",
+      "claim_text": "The Tucson chapter lists DAR national dues of $52 for 2026-2027.",
+      "source_url": "https://tucson.arizonadar.org/dues-renewal/",
+      "source_title": "Tucson Chapter, NSDAR — Dues Renewal (2026–2027)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National $52 + State $10 + Chapter $25",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "chapter-local"
+    },
+    {
+      "claim_id": "dar-chapter-dues-denver",
+      "claim_text": "The Denver chapter lists DAR national dues of $52.",
+      "source_url": "https://denverchapterdar.org/denver-chapter-new-member-fees/",
+      "source_title": "Denver Chapter, NSDAR — New Members Application Fees",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "NSDAR Annual National Dues $52",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "chapter-local"
+    },
+    {
+      "claim_id": "dar-denver-total",
+      "claim_text": "The Denver chapter's new-member total was $165.50 for 2025/26.",
+      "source_url": "https://denverchapterdar.org/denver-chapter-new-member-fees/",
+      "source_title": "Denver Chapter, NSDAR — New Members Application Fees",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "NSDAR Dues/Fees of $165.50 (required)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "chapter-local"
+    },
+    {
+      "claim_id": "sar-cost-regular",
+      "claim_text": "SAR's 2024 cost manual lists $150 to apply and $50 in national dues, $200 in all.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National Society Fees and Dues: $150 (application fee) + $50 (dues) = $200",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-under25",
+      "claim_text": "SAR has a lower application fee for applicants 18 to under 25 who are close relatives of an SAR or DAR member.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "This is an applicant who is the son, grandson, brother, nephew or grand-nephew of an SAR or DAR member; i.e., where an established lineage exists.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-125",
+      "claim_text": "SAR's lower national total is $75 plus $50 in dues, $125.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National Society Fees and Dues: $75 (application fee) + $50 (dues) = $125",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-family",
+      "claim_text": "SAR's family rate needs the family's applications submitted together.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "All family member applications must be submitted at the same time as the originating new member applicant",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-junior",
+      "claim_text": "SAR junior members pay $5 in national dues; a new line costs $150 to apply.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National Society Fees and Dues: $150 (application fee) + $5 (dues) = $155",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-supplemental",
+      "claim_text": "An SAR supplemental application costs $150 with no dues.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National Society Fees and Dues: $150 (application fee) + $0 (dues) = $150",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-sept",
+      "claim_text": "SAR national dues for applications registered September 1 to December 31 count toward the next year.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "National dues for applications registered during the period of September 1 to December 31 are applied to the following year.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-cost-2024",
+      "claim_text": "SAR's cost manual is current as of September 1, 2024.",
+      "source_url": "https://www.sar.org/wp-content/uploads/Cost_Guide_Manual_2024.pdf",
+      "source_title": "SAR — Membership Cost Manual (2024)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "All Fees and Annual Dues are Current as of 1 September 2024.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-faq-150",
+      "claim_text": "SAR's FAQ gives a $150 application fee and $50 in national dues.",
+      "source_url": "https://www.sar.org/faq/how-much-does-it-cost-to-join/",
+      "source_title": "SAR — FAQ: How Much Does It Cost to Join?",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The National Society cost for the application fee is $150 (US). The National Society dues are $50(US)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-12-weeks",
+      "claim_text": "SAR says approval typically takes about 12 weeks from chapter review to a National Number.",
+      "source_url": "https://www.sar.org/how-to-apply/",
+      "source_title": "SAR — Apply in 4 Easy Steps",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Typically, the approval process takes approximately 12 weeks from local chapter review to issuance of a National Number.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-print-delay",
+      "claim_text": "SAR says not giving the printed application to the chapter registrar causes significant delays.",
+      "source_url": "https://www.sar.org/how-to-apply/",
+      "source_title": "SAR — Apply in 4 Easy Steps",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Failure to do this will result in significant delays.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apply-junior",
+      "claim_text": "SAR has a junior membership for those under 18.",
+      "source_url": "https://www.sar.org/how-to-apply/",
+      "source_title": "SAR — Apply in 4 Easy Steps",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "we also have a junior membership option for men under 18 years of age",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-car-waiver",
+      "claim_text": "SAR is waiving its national application fee and dues for eligible male C.A.R. members from August 1, 2026 through June 30, 2027.",
+      "source_url": "https://www.sar.org/announcement-from-the-registrar-general-application-fee-and-national-dues-waived-for-eligible-c-a-r-members/",
+      "source_title": "SAR — Application Fee and National Dues Waived for Eligible C.A.R. Members (Aug 7, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Effective August 1, 2026, through June 30, 2027, the NSSAR Application Fee and National Annual Dues will be waived for eligible male members of the Children of the American Revolution (C.A.R.) who apply for membership in the Sons of the American Revolution.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-car-waiver-age",
+      "claim_text": "SAR's C.A.R. waiver is for applicants 22 or younger.",
+      "source_url": "https://www.sar.org/announcement-from-the-registrar-general-application-fee-and-national-dues-waived-for-eligible-c-a-r-members/",
+      "source_title": "SAR — Application Fee and National Dues Waived for Eligible C.A.R. Members (Aug 7, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Be 22 years of age or younger",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-car-waiver-standing",
+      "claim_text": "SAR's C.A.R. waiver needs good standing with C.A.R.",
+      "source_url": "https://www.sar.org/announcement-from-the-registrar-general-application-fee-and-national-dues-waived-for-eligible-c-a-r-members/",
+      "source_title": "SAR — Application Fee and National Dues Waived for Eligible C.A.R. Members (Aug 7, 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Be in good standing with the C.A.R. at the time his SAR application is submitted",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-prs-points",
+      "claim_text": "SAR says its database may point to sources usable as proof.",
+      "source_url": "https://sarpatriots.sar.org/",
+      "source_title": "SAR — Patriot Research System",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "this data may point you to the actual sources which may be usable as proof on an SAR application",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-grs-rate",
+      "claim_text": "Another SAR page lists research at $45 an hour for members and $50 for non-members.",
+      "source_url": "https://www.sar.org/genealogical-research-services/",
+      "source_title": "SAR — Genealogical Research Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The service fees are $45.00 per hour for SAR members and $50.00 per hour for non-members.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "mdssar-225",
+      "claim_text": "The Maryland Society SAR's total for a regular new member is $225.",
+      "source_url": "https://mdssar.org/fees-and-dues",
+      "source_title": "Maryland Society SAR — Membership Fees and Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "NEW – Regular New-Member Application $150.00 $50.00 $200.00 $25.00 $225.00",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "mdssar-covers",
+      "claim_text": "Maryland's figures cover the national and state portions.",
+      "source_url": "https://mdssar.org/fees-and-dues",
+      "source_title": "Maryland Society SAR — Membership Fees and Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Costs include both the National Society and Maryland Society portions.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "mayflower-5000",
+      "claim_text": "The Mayflower Society lists $5,000 for research and application assembly.",
+      "source_url": "https://themayflowersociety.org/genealogy/research-services/",
+      "source_title": "General Society of Mayflower Descendants — Research Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$5,000 includes research and the assembly of your Mayflower Society application",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "mayflower-125",
+      "claim_text": "The Mayflower Society's hourly research rate for members is $125.",
+      "source_url": "https://themayflowersociety.org/genealogy/research-services/",
+      "source_title": "General Society of Mayflower Descendants — Research Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "GSMD Member Research Rate: $125/hr",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "mayflower-150",
+      "claim_text": "The Mayflower Society's hourly research rate for non-members is $150.",
+      "source_url": "https://themayflowersociety.org/genealogy/research-services/",
+      "source_title": "General Society of Mayflower Descendants — Research Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Non-Member Research Rate: $150/hr",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "mayflower-10-hours",
+      "claim_text": "The Mayflower Society's research projects have a 10-hour minimum.",
+      "source_url": "https://themayflowersociety.org/genealogy/research-services/",
+      "source_title": "General Society of Mayflower Descendants — Research Services",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "with a minimum engagement of 10 research hours",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "hire-a-pro"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "gsmd-anyone",
+      "claim_text": "The Mayflower Society is open to anyone who can prove a direct line to a Mayflower Pilgrim.",
+      "source_url": "https://themayflowersociety.org/join/join/",
+      "source_title": "General Society of Mayflower Descendants — Join",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Anyone who can provide evidence of direct lineage to a Mayflower Pilgrim is invited to join.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "gsmd-54",
+      "claim_text": "Mayflower Society membership begins with one of 54 Member Societies.",
+      "source_url": "https://themayflowersociety.org/join/join/",
+      "source_title": "General Society of Mayflower Descendants — Join",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Membership at the Mayflower Society begins with one of our 54 Member Societies",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "gsmd-reside",
+      "claim_text": "You don't have to join the Mayflower Society in your own state.",
+      "source_url": "https://themayflowersociety.org/join/join/",
+      "source_title": "General Society of Mayflower Descendants — Join",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "You do not have to join in the state where you reside.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "gsmd-silver",
+      "claim_text": "The Silver Books document at least five generations from many Mayflower passengers.",
+      "source_url": "https://themayflowersociety.org/wp-content/uploads/2026/02/Mayflower-Research-Guide-updated-2-17-26.pdf",
+      "source_title": "General Society of Mayflower Descendants — Mayflower Research Guide (Feb 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "document at least the first five generations of descent from many of the Mayflower passengers",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "gsmd-match-75",
+      "claim_text": "The Mayflower Society's Lineage Match costs $75.",
+      "source_url": "https://themayflowersociety.org/wp-content/uploads/2026/02/Mayflower-Research-Guide-updated-2-17-26.pdf",
+      "source_title": "General Society of Mayflower Descendants — Mayflower Research Guide (Feb 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "For $75, our team will compare your proposed lineage to our previously approved lineages",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "md-mayflower-200",
+      "claim_text": "Maryland's Mayflower society charges $200 for a standard first application.",
+      "source_url": "https://marylandmayflower.org/membership/application",
+      "source_title": "Maryland Mayflower Society — The Application Process",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$200 — standard initial application (age 18+)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "md-mayflower-150",
+      "claim_text": "The national Mayflower review fee is $150, due after Maryland approves.",
+      "source_url": "https://marylandmayflower.org/membership/application",
+      "source_title": "Maryland Mayflower Society — The Application Process",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$150 — GSMD review fee, due after Maryland approval",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "md-mayflower-months",
+      "claim_text": "Maryland's Mayflower society says to plan on four to twelve months.",
+      "source_url": "https://marylandmayflower.org/membership/application",
+      "source_title": "Maryland Mayflower Society — The Application Process",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Plan on four to twelve months",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "md-mayflower-dues",
+      "claim_text": "Maryland's Mayflower dues are $75 a year.",
+      "source_url": "https://marylandmayflower.org/membership/fees",
+      "source_title": "Maryland Mayflower Society — Fees and Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Annual dues, members in good standing",
+      "page_ref": "$75 standard rate",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "md-mayflower-1900",
+      "claim_text": "After January 1, 1900 the national Mayflower Society requires birth, marriage or divorce, and death certificates.",
+      "source_url": "https://marylandmayflower.org/membership/documentation",
+      "source_title": "Maryland Mayflower Society — Documentation",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the General Society requires certificates of birth, marriage or divorce, and death to establish parentage connections",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "mi-mayflower-212",
+      "claim_text": "Michigan's $212 covers a $150 national fee, a $10 state fee and $52 in prepaid dues.",
+      "source_url": "https://michiganmayflower.org/membership/application-overview/",
+      "source_title": "Society of Mayflower Descendants in Michigan — Application Overview",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "This fee covers: $150 General Society application fee + $10 Michigan application fee, $52 prepaid dues.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-dc-women",
+      "claim_text": "NSCDA's constitution limits membership to women descended from someone who served an American colony.",
+      "source_url": "https://www.nscdadc.org/membership",
+      "source_title": "NSCDA in the District of Columbia — Membership Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The Corporate Societies shall be composed entirely of women who are descended in their own right from some ancestor of worthy life who, residing in an American colony, rendered efficient service to his country during the Colonial period",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-dc-date",
+      "claim_text": "NSCDA's constitution counts service before July 5, 1776.",
+      "source_url": "https://www.nscdadc.org/membership",
+      "source_title": "NSCDA in the District of Columbia — Membership Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "All services which constitute a claim to membership must have been rendered before July 5, 1776",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-dc-signers",
+      "claim_text": "NSCDA's date includes all signers of the Declaration of Independence.",
+      "source_url": "https://www.nscdadc.org/membership",
+      "source_title": "NSCDA in the District of Columbia — Membership Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "this date shall be held to include all signers of the Declaration of Independence",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-dc-invited",
+      "claim_text": "NSCDA candidates must be invited and proposed by one member and seconded by another.",
+      "source_url": "https://www.nscdadc.org/membership",
+      "source_title": "NSCDA in the District of Columbia — Membership Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "no person shall be a candidate for admission unless invited and proposed by one member and seconded by another member of the Society",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-ri-letters",
+      "claim_text": "Rhode Island's Colonial Dames ask for a letter from the proposer and one from the seconder.",
+      "source_url": "https://nscdari.org/membership/",
+      "source_title": "NSCDA in Rhode Island — Prospective Members",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "You will need a letter from your proposer and one from your seconder",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-ny-375",
+      "claim_text": "New York's Colonial Dames resident dues are $375, including $60 for NSCDA.",
+      "source_url": "https://www.nscdny.org/pay-my-bill",
+      "source_title": "NSCDA in the State of New York — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$375 (includes $60 per capita dues paid to NSCDA)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-ny-270",
+      "claim_text": "New York's Colonial Dames non-resident dues are $270, including $60 for NSCDA.",
+      "source_url": "https://www.nscdny.org/pay-my-bill",
+      "source_title": "NSCDA in the State of New York — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$270 (includes $60 per capita dues paid to NSCDA)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-ny-220",
+      "claim_text": "New York's Colonial Dames junior dues are $220, including $60 for NSCDA.",
+      "source_url": "https://www.nscdny.org/pay-my-bill",
+      "source_title": "NSCDA in the State of New York — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$220 (includes $60 per capita dues paid to NSCDA)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nscda-state-level",
+      "claim_text": "NSCDA membership is managed at the state level.",
+      "source_url": "https://nscda.org/about/membership/",
+      "source_title": "The National Society of the Colonial Dames of America — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Membership is managed at the state level.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-who",
+      "claim_text": "Cincinnati members are qualified male descendants of Continental or French officers.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Hereditary members of the Society of the Cincinnati are qualified male descendants of commissioned officers who served in the Continental Army or Navy, or of officers of the French royal forces who served in America during the Revolutionary War.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-served",
+      "claim_text": "The Cincinnati admits officers who served to the war's end or resigned with honor after at least three years.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "commissioned officers in Continental service who had served to the end of the war and those who had resigned with honor after a minimum of three years' service as a commissioned officer",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-derangement",
+      "claim_text": "The Cincinnati admits officers separated in a reorganization.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "commissioned officers who had been separated from the army in a reorganization involving the merging of two or more units",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-died",
+      "claim_text": "The Cincinnati covers officers who died in service.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "officers who had died in service on the same basis as the children of members",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-one-per-officer",
+      "claim_text": "Most Cincinnati societies allow one current member per officer.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Most constituent societies limit hereditary membership to one current member for each eligible officer.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-no-national",
+      "claim_text": "Each of the 14 Cincinnati societies sets its own admission rules.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "each of the fourteen constituent societies regulates admission according to local and historical circumstances",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-1854",
+      "claim_text": "The Rule of 1854 admits representatives of qualified officers who never joined.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "which allows for the admission of hereditary representatives of officers who did not join the Society at its founding, but who would have been qualified by rank and length of service",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "cinc-contact",
+      "claim_text": "The Cincinnati tells applicants to contact the constituent society tied to their ancestor.",
+      "source_url": "https://www.societyofthecincinnati.org/applying-for-membership/",
+      "source_title": "Society of the Cincinnati — Applying for Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "should contact the constituent society to which they may have eligibility through their qualifying ancestor",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "pa-cinc-primogeniture",
+      "claim_text": "Pennsylvania's Cincinnati society prefers the eldest male line.",
+      "source_url": "https://pasocietyofthecincinnati.org/membership-criteria/",
+      "source_title": "State Society of the Cincinnati of Pennsylvania — Membership Criteria",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Following the principles of primogeniture, the Society will give preference for membership to the line of the eldest male descendant.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-cinc-militia",
+      "claim_text": "Pennsylvania says militia officers did not qualify for the Cincinnati.",
+      "source_url": "https://pasocietyofthecincinnati.org/membership-criteria/",
+      "source_title": "State Society of the Cincinnati of Pennsylvania — Membership Criteria",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Service as an officer in a state militia did not qualify for admission to the Society of the Cincinnati.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-cinc-open",
+      "claim_text": "Pennsylvania's Cincinnati society takes applications only for open lines.",
+      "source_url": "https://pasocietyofthecincinnati.org/genealogical-requirements/",
+      "source_title": "State Society of the Cincinnati of Pennsylvania — Genealogical Requirements",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Application can only be made to open lines of descent.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "pa-cinc-adopted",
+      "claim_text": "Pennsylvania's Cincinnati society does not accept adopted children and their descendants.",
+      "source_url": "https://pasocietyofthecincinnati.org/genealogical-requirements/",
+      "source_title": "State Society of the Cincinnati of Pennsylvania — Genealogical Requirements",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Adopted children and their descendants are not eligible for membership.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "ma-cinc-successor",
+      "claim_text": "Massachusetts allows one hereditary member and possibly one successor.",
+      "source_url": "https://ma-soc.org/Membership",
+      "source_title": "Massachusetts Society of the Cincinnati — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "only one person may represent an eligible officer as an Hereditary Member at any given time. In Massachusetts, there may also be one Successor Member on a line.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "ma-cinc-cousins",
+      "claim_text": "Massachusetts accepts descendants of the officer or a sibling, not cousins.",
+      "source_url": "https://ma-soc.org/Membership",
+      "source_title": "Massachusetts Society of the Cincinnati — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "You must have a direct line of descent from the officer or one of his siblings. We do not accept cousins",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nj-cinc-three",
+      "claim_text": "New Jersey allows up to three members per officer.",
+      "source_url": "https://njcincinnati.org/eligibility/",
+      "source_title": "Society of the Cincinnati in the State of New Jersey — Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "no propositus may be represented by more than three (3) members, meaning one Hereditary Member, one Successor Member, and one Life Member, at any time",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nj-cinc-endowment",
+      "claim_text": "New Jersey's Cincinnati society requires an endowment contribution and gives no amount.",
+      "source_url": "https://njcincinnati.org/eligibility/",
+      "source_title": "Society of the Cincinnati in the State of New Jersey — Eligibility",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "paying a contribution to the Society's endowment, in such amount as shall be determined by the members from time to time",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "va-cinc-one",
+      "claim_text": "Virginia allows one member per officer, though a son or grandson may join during his lifetime.",
+      "source_url": "https://www.vasocietycincinnati.org/membership-1",
+      "source_title": "Society of the Cincinnati in the State of Virginia — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Only one member may represent an officer, although a son or grandson may join a father in membership during his lifetime.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "va-cinc-21",
+      "claim_text": "Virginia's Cincinnati members must be 21 or older.",
+      "source_url": "https://www.vasocietycincinnati.org/membership-1",
+      "source_title": "Society of the Cincinnati in the State of Virginia — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Membership is limited to gentlemen aged twenty-one and older.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "nc-cinc-militia",
+      "claim_text": "North Carolina accepts some militia officers who served under Continental command.",
+      "source_url": "https://ncsocietycincinnati.org/membership/",
+      "source_title": "North Carolina Society of the Cincinnati — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a militia officer may become a Propositus if he meets exactly the same criteria as the Continental Line officer while actually serving under Continental command",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "car-under-22",
+      "claim_text": "C.A.R. is open to boys and girls under 22 descended from someone who gave material aid to independence.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/Join/Membership.aspx",
+      "source_title": "C.A.R. — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Any boy or girl under the age of twenty-two is eligible for membership in the National Society of the Children of the American Revolution who is lineally descended from a man or woman who, with unfailing loyalty, rendered material aid to the cause of American Independence",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-acceptable",
+      "claim_text": "C.A.R. applicants must be personally acceptable to the society.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/Join/Membership.aspx",
+      "source_title": "C.A.R. — Membership",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "provided that the applicant is personally acceptable to the Society",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-weeks",
+      "claim_text": "C.A.R. applications take six to eight weeks on average.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/AboutCAR/FAQs.aspx",
+      "source_title": "C.A.R. — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The average time is six to eight weeks.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-ages-out",
+      "claim_text": "C.A.R. members age out on their 22nd birthday.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/AboutCAR/FAQs.aspx",
+      "source_title": "C.A.R. — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "upon his/her 22nd birthday and is no longer a member of C.A.R.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-number-later",
+      "claim_text": "A C.A.R. number can be used with a DAR or SAR application.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/AboutCAR/FAQs.aspx",
+      "source_title": "C.A.R. — FAQs",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Your C.A.R. membership number can be used with an application to join DAR or SAR.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-fee-35",
+      "claim_text": "C.A.R. costs $35 for the first applicant.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/Join/Genealogy_Guidance.aspx?hkey=032148d9-b953-4a24-8081-ba0843594670",
+      "source_title": "C.A.R. — Application and Guidance",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$35 for 1st applicant [$15.00 application fee + $20.00 yearly membership fee]",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-fee-30",
+      "claim_text": "C.A.R. costs $30 for each additional child on the same line applying together.",
+      "source_url": "https://www.nscar.org/CAR/NSCAR/Join/Genealogy_Guidance.aspx?hkey=032148d9-b953-4a24-8081-ba0843594670",
+      "source_title": "C.A.R. — Application and Guidance",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$30.00 for each additional applicant with same parents, and same patriot submitted at the same time",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-dues-20",
+      "claim_text": "C.A.R. national dues are $20 a year if paid by December 31, 2026.",
+      "source_url": "https://www.nscar.org/common/Uploaded%20files/nationalprogrampacket/2026-2027NationalPacket_v1.1.pdf",
+      "source_title": "C.A.R. — 2026–2027 National Packet",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If paid on or before December 31, 2026 -$20 per year",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-dues-30",
+      "claim_text": "C.A.R. national dues are $30 a year from January 1, 2027.",
+      "source_url": "https://www.nscar.org/common/Uploaded%20files/nationalprogrampacket/2026-2027NationalPacket_v1.1.pdf",
+      "source_title": "C.A.R. — 2026–2027 National Packet",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If paid on or after January 1, 2027 - $30 per year",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-record-copies",
+      "claim_text": "C.A.R. accepts record copies to prove lineage, though some need updating.",
+      "source_url": "https://www.nscar.org/common/Uploaded%20files/CARGuidelines2026.pdf",
+      "source_title": "C.A.R. — Application Guidelines (Aug 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "some CAR, DAR and SAR lineages require updating with additional dates and places with copies of original documents before they can be considered in verifying an application",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "car-new-patriot",
+      "claim_text": "C.A.R. needs primary proof for a patriot new to C.A.R., DAR and SAR.",
+      "source_url": "https://www.nscar.org/common/Uploaded%20files/ProvingNewPatriot2024.pdf",
+      "source_title": "C.A.R. — Proving a New Patriot",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the following must be proven with primary documentation to approve the ancestor, their service, and by virtue the C.A.R. application",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-male",
+      "claim_text": "SR is open to men of good character descended from someone in actual military or naval service.",
+      "source_url": "https://sr1776.org/become-a-member/",
+      "source_title": "General Society Sons of the Revolution — Become a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Any male person of good character, and lineal descendant of one who, as a military, naval or marine officer, soldier, sailor, or marine, in actual service",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-official",
+      "claim_text": "SR counts officials whose work made them liable to a treason charge.",
+      "source_url": "https://sr1776.org/become-a-member/",
+      "source_title": "General Society Sons of the Revolution — Become a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "becoming thereby liable to conviction of treason against the Government of Great Britain",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-junior",
+      "claim_text": "SR has junior membership for those under 18.",
+      "source_url": "https://sr1776.org/become-a-member/",
+      "source_title": "General Society Sons of the Revolution — Become a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Both Senior and Junior (the latter under the age of eighteen years) memberships are available.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-militia",
+      "claim_text": "SR requires militia ancestors to have been called into service and done garrison or field duty.",
+      "source_url": "https://sr1776.org/become-a-member/",
+      "source_title": "General Society Sons of the Revolution — Become a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "was actually called into service of the State or United States, and performed garrison or field duty",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-civil",
+      "claim_text": "SR does not count ordinary civil office unless it effectively aided the cause.",
+      "source_url": "https://sr1776.org/become-a-member/",
+      "source_title": "General Society Sons of the Revolution — Become a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Service in the ordinary duties of civil office, the performance of which did not particularly and effectively aid the American Cause shall not constitute eligibility.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-stricter",
+      "claim_text": "SR says its standards are stricter than SAR's and DAR's.",
+      "source_url": "https://sr1776.org/wp-content/uploads/2025/10/GSSR-Application-Instructions-revised-2025.pdf",
+      "source_title": "General Society Sons of the Revolution — Application Instructions (2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The SR standards, as mentioned in Paragraph D, are stricter than the SAR/DAR.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-databases",
+      "claim_text": "SR does not accept a reference to the DAR or SAR databases.",
+      "source_url": "https://sr1776.org/wp-content/uploads/2025/10/GSSR-Application-Instructions-revised-2025.pdf",
+      "source_title": "General Society Sons of the Revolution — Application Instructions (2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Reference to the DAR or SAR genealogical databases is not acceptable",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-dates",
+      "claim_text": "SR counts service from April 19, 1775 to April 19, 1783.",
+      "source_url": "https://sr1776.org/wp-content/uploads/2025/10/GSSR-Application-Instructions-revised-2025.pdf",
+      "source_title": "General Society Sons of the Revolution — Application Instructions (2025)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "19 April 1775 to 19 April 1783",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sr-pa-250",
+      "claim_text": "Pennsylvania's SR society lists a $250 application deposit.",
+      "source_url": "https://amrev.org/becoming-a-member/",
+      "source_title": "Pennsylvania Society of Sons of the Revolution — Becoming a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$250 Application Deposit",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-pa-100",
+      "claim_text": "Pennsylvania's SR society lists a $100 initiation fee.",
+      "source_url": "https://amrev.org/becoming-a-member/",
+      "source_title": "Pennsylvania Society of Sons of the Revolution — Becoming a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$100 one-time Initiation Fee",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-pa-25",
+      "claim_text": "Pennsylvania's SR society lists a $25 national processing fee.",
+      "source_url": "https://amrev.org/becoming-a-member/",
+      "source_title": "Pennsylvania Society of Sons of the Revolution — Becoming a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$25 one-time GSSR Application Processing Fee",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-pa-105",
+      "claim_text": "Pennsylvania's SR dues are $105 or $77 a year.",
+      "source_url": "https://amrev.org/becoming-a-member/",
+      "source_title": "Pennsylvania Society of Sons of the Revolution — Becoming a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Annual Dues, $105 for members residing within 50 miles of City Hall, Philadelphia, PA Annual Dues, $77 for members residing beyond 50 miles",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-pa-200",
+      "claim_text": "The same Pennsylvania page mentions a $200 check for application fees.",
+      "source_url": "https://amrev.org/becoming-a-member/",
+      "source_title": "Pennsylvania Society of Sons of the Revolution — Becoming a Member",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "together with the $200 check for the Application fees",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-va-100",
+      "claim_text": "Virginia's SR society lists a $100 initiation fee.",
+      "source_url": "https://srvirginia.org/dues/",
+      "source_title": "Sons of the Revolution in the State of Virginia — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$100.00: A one-time initiation fee for all new members for initial application.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-va-125",
+      "claim_text": "Virginia's SR in-state dues are $125 a year, new for 2022.",
+      "source_url": "https://srvirginia.org/dues/",
+      "source_title": "Sons of the Revolution in the State of Virginia — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$125.00: Annual dues for active members living in the state (new for 2022 calendar year)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "sr-va-85",
+      "claim_text": "Virginia's SR out-of-state dues are $85 a year, new for 2022.",
+      "source_url": "https://srvirginia.org/dues/",
+      "source_title": "Sons of the Revolution in the State of Virginia — Dues",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "$85.00: Annual dues for active members living out of the state (new for 2022 calendar year)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "dar-car-waiver",
+      "claim_text": "DAR says C.A.R. members with a certificate of good standing who apply before their 22nd birthday can have the application fee waived.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx",
+      "source_title": "DAR Electronic Application — Terminology",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Members of the C.A.R. who can produce a certificate of good standing and who submit their application to the DAR prior to the applicant's twenty-second birthday can have the DAR application fee waived.",
+      "page_ref": "C.A.R.",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "faq",
+        "lineage-proof-roadmap",
+        "other-lineage-societies"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-air",
+      "claim_text": "A DAR AIR asks for more documentation or clarification.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx",
+      "source_title": "DAR Electronic Application — Terminology",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "requesting additional documentation and/or clarification of the names, dates, places, relationships, and/or Revolutionary War service listed on the application form",
+      "page_ref": "AIR",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-registrar-assist",
+      "claim_text": "DAR says the chapter registrar assists the applicant in finding needed documentation.",
+      "source_url": "https://membership.dar.org/NSDAR/AppFormz/App_Help_Terminology.aspx",
+      "source_title": "DAR Electronic Application — Terminology",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "it is the responsibility of the registrar to assist the applicant with research to locate whatever documentation is needed",
+      "page_ref": "Chapter Registrar",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-52001",
+      "claim_text": "SAR ordinarily needs the parent-child link proved between each pair of generations.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Ordinarily the parent-child relationship must be proven between each successive pair of generations in the lineage.",
+      "page_ref": "§5.2001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-35007",
+      "claim_text": "SAR: evidence can be admissible yet not strong enough.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Evidence can be admissible yet not accepted as credible or of sufficient strength.",
+      "page_ref": "§3.5007",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-35008",
+      "claim_text": "SAR's standard is clear and convincing or stronger, not beyond a reasonable doubt.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Conclusions must be clear and convincing or stronger, not merely probable or more likely than not. However, they do not need to be beyond a reasonable doubt.",
+      "page_ref": "§3.5008",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-39001",
+      "claim_text": "SAR prefers images to transcripts, and transcripts to abstracts.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "They are preferable to transcripts, and transcripts are preferable to abstracts.",
+      "page_ref": "§3.9001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-39002",
+      "claim_text": "SAR requires copies of entire pages.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Copies of entire pages are required.",
+      "page_ref": "§3.9002",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-39003",
+      "claim_text": "SAR requires a book's title page and publication date.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Copies of the title page of published books must be provided, and the date of publication provided.",
+      "page_ref": "§3.9003",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-39004",
+      "claim_text": "SAR asks applicants to underline key facts in red ink.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Applicants should underline in red ink the information in a document that provides evidence for what is being proven.",
+      "page_ref": "§3.9004",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-37000",
+      "claim_text": "SAR says to avoid duplicate documentation.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Unnecessary Duplication of Documentation should be avoided.",
+      "page_ref": "§3.7000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-42000",
+      "claim_text": "SAR needs proof of only one service.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Proof of a Single Revolutionary Service is sufficient.",
+      "page_ref": "§4.2000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-43000",
+      "claim_text": "SAR does not accept a legal obligation as proof of service.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "It cannot be concluded that an ancestor performed service merely because there was a legal obligation to do so or most in the community did so.",
+      "page_ref": "§4.3000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-53000",
+      "claim_text": "SAR describes three forms of indirect proof, usually with an explanation.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "An explanation of how the evidence leads to the conclusion is usually necessary. The three forms are:",
+      "page_ref": "§5.3000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-53001",
+      "claim_text": "SAR's circumstantial example includes a marriage bond and an estate administration.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the ancestor was appointed administrator of the estate of the man claimed to be the father",
+      "page_ref": "§5.3001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-53002",
+      "claim_text": "SAR's elimination example: two families, one with a child of the right age and sex.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "only two families of the surname were in the county in 1840, but only one had a child the right age and gender to be the ancestor",
+      "page_ref": "§5.3002",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-53003",
+      "claim_text": "SAR's example of deduction from several documents.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "John was the father of Lon, and Lon was the brother of Ron. Therefore, John was the father of Ron.",
+      "page_ref": "§5.3003",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-gov",
+      "claim_text": "SAR admits government records such as probate and land records.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Government records, such as vital records, probate records, land records, sworn testimony.",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-church",
+      "claim_text": "SAR admits church records and asks for the pages identifying the clergy.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Pages which identify the clergy officiating at or recording the event should be included.",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-bible-knew",
+      "claim_text": "SAR admits family records if the author was in a position to know.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "provided that the author was in a position to have knowledge of the information in question",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-bible",
+      "claim_text": "SAR asks for a Bible's title page with its publication date.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "For records from Bibles or other books, the title page bearing the date of publication should be provided.",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-tomb",
+      "claim_text": "SAR accepts inscriptions from tombstones erected around the time of death, with the cemetery named.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Copies of inscriptions from tombstones erected in the time period of the death of the ancestor, with notation of the name and location of the cemetery, shall be accepted as evidence.",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-54000-ownbook",
+      "claim_text": "SAR wants the sources, not pages from a book by the applicant or close family.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "applicant must submit copies of the source material rather than pages from a book that he or a member of his immediate family authored",
+      "page_ref": "§5.4000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-24001",
+      "claim_text": "SAR does not count a militia fine by itself as service.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The payment of a fine in itself shall not be considered evidence of service.",
+      "page_ref": "§2.4001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-24002",
+      "claim_text": "SAR does not count deserters or those who missed muster unless they served afterward.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "shall not be considered to be qualifying patriot ancestors, unless evidence exists that such soldiers rendered qualifying military or patriotic service for the American cause after the date of the desertion, missed muster or absence",
+      "page_ref": "§2.4002",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-dna-element",
+      "claim_text": "SAR uses DNA only as one part of a proof argument.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "DNA evidence can only be used as one element of a genealogical proof argument that includes additional conventional proof of the lineage.",
+      "page_ref": "§5.4005",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-dna-gens",
+      "claim_text": "SAR staff review DNA proofs only for generations 1 to 2 or 2 to 3.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The Genealogy Staff will review DNA proofs that are limited to generations one to two or generations two to three only.",
+      "page_ref": "§5.4006",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-dna-pro",
+      "claim_text": "SAR needs a professional genealogist for DNA proofs of earlier generations.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "DNA proofs linking earlier generations can be used only if the DNA proof argument is prepared by a professional genealogist with expertise in DNA analysis",
+      "page_ref": "§5.4006",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-dna-cost",
+      "claim_text": "The SAR applicant pays for the DNA genealogist.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The applicant will bear the cost of the accepted genealogist.",
+      "page_ref": "§5.4006",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63000-poc",
+      "claim_text": "SAR routes replies through the state point of contact or State Genealogist.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Communication with the genealogy staff will be routed through the state point of contact (POC), or State Genealogist.",
+      "page_ref": "§6.3000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63000-argument",
+      "claim_text": "SAR needs a proof argument if the explanation is longer than two or three sentences.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If more than two or three sentences are required to explain how the documentation resolves the issue a Proof Argument must be provided",
+      "page_ref": "§6.3000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63000-exceptions",
+      "claim_text": "SAR's Genealogist General can grant exceptions on pended applications.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The Genealogist General has the authority to grant exceptions to time limits or number of submissions on pended applications.",
+      "page_ref": "§6.3000",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63001",
+      "claim_text": "SAR reviews replies received within 45 calendar days as next in line.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If documentation to address the problem(s) is received within 45 calendar days of the notification that the application has been pended, the application will be reviewed as if it were the next application in queue for that staff genealogist.",
+      "page_ref": "§6.3001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63001-three",
+      "claim_text": "SAR limits new documentation on the same issue to three additional submissions.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The subsequent introduction of new documentation to resolve the same issue is limited to three additional submissions.",
+      "page_ref": "§6.3001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-63002b",
+      "claim_text": "SAR charges a new fee to resubmit an expired or withdrawn application.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Expired or withdrawn applications cannot be resubmitted without payment of an additional application fee.",
+      "page_ref": "§6.3002b",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-66001",
+      "claim_text": "SAR appeals can be made within six months.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "decisions can be made on any approved or pended application within six months of either its approval or disapproval or the completion of the review",
+      "page_ref": "§6.6001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-66001-first",
+      "claim_text": "SAR says new evidence goes to the reviewing staff genealogist first.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Additional evidence to obtain approval should first be submitted to the reviewing staff genealogist.",
+      "page_ref": "§6.6001",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-gcp-66002",
+      "claim_text": "SAR reviews need a state officer's agreement.",
+      "source_url": "https://www.sar.org/app/uploads/2026-Oct-03-Genealogy-Policies-Manual.pdf",
+      "source_title": "SAR — Genealogy Committee Policies (NSSAR, reflects changes through 03 October 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "An applicant with the concurrence of his state's registrar, genealogist, point of contact or president has the right to request that the Genealogist General review an adverse decision",
+      "page_ref": "§6.6002",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-pre1850",
+      "claim_text": "SAR: censuses before 1850 don't prove a parent-child link without other records.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Pre-1850 census records may be useful in building a proof argument but do not prove a parent/child link without other supporting documentation.",
+      "page_ref": "p. 14",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-newstone",
+      "claim_text": "SAR does not accept new stones about old events.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "New stones containing information about events that occurred years ago do not constitute evidence.",
+      "page_ref": "p. 15",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-stone-service",
+      "claim_text": "SAR does not accept a tombstone inscription as proof of service.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Tombstone inscriptions referencing the deceased's Revolutionary War service does not constitute proof of service",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-findagrave",
+      "claim_text": "SAR accepts only what is on the tombstone, not what users typed on Find a Grave.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Only information that is actually on the tombstone is acceptable; user entered information on the memorial page is not acceptable.",
+      "page_ref": "Appendix B",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-late-deeds",
+      "claim_text": "SAR: land records made years after a death can name the children.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Useful land records may be found years after the death of an individual and provide information about his children.",
+      "page_ref": "Appendix E",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-will-abstracts",
+      "claim_text": "SAR: abstracts of wills may omit executors who were also children.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "omit the names of executors who may also be named as children",
+      "page_ref": "Appendix E",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-siblings",
+      "claim_text": "SAR: proving a sibling's parents can prove the ancestor's.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Proof of parentage may be found indirectly through proof of a sibling relationship and proof of the sibling's parentage.",
+      "page_ref": "Appendix E",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-same-person",
+      "claim_text": "SAR needs proof that the man in the line is the man who served.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The applicant must provide sufficient evidence that the person claimed as the patriot in the lineage is the same person who performed the service claimed.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-fiduciary",
+      "claim_text": "SAR does not count bondsmen, executors, guardians or witnesses as civil service.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "and those appointed to similar positions, and witnesses does not constitute a civil service that qualifies as Revolutionary service",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-court",
+      "claim_text": "SAR accepts court-ordered parentage results with a brief statement.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Court-ordered DNA results determining paternity/maternity relationships are acceptable. A brief statement from the applicant and/or a biological parent is also needed.",
+      "page_ref": "p. 20",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-1500",
+      "claim_text": "SAR allows autosomal results of 1,500 cM or higher.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "only atDNA results with 1500 centimorgans (cM) or higher are allowed",
+      "page_ref": "p. 20",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-1300",
+      "claim_text": "An appendix in SAR's guide mentions matches of over 1,300 cM.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "involving a total cM match of over 1300 cMs",
+      "page_ref": "Appendix C",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-one",
+      "claim_text": "SAR allows one DNA proof argument per application.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "only one DNA proof argument is allowed on a given application",
+      "page_ref": "p. 20",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-consent",
+      "claim_text": "SAR needs consent forms and an affidavit from each match.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Consent forms must be submitted by the applicant and any other persons whose matches are used in the proof argument to support the relationship and must include an affidavit from the match acknowledging the relationship",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-dna-raw",
+      "claim_text": "SAR does not accept raw DNA data.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "No raw DNA evidence will be accepted by SAR for an application.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-pended-why",
+      "claim_text": "SAR suspends review when the documentation doesn't prove lineage or service.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The Genealogy Staff may suspend the review of an application if the documentation submitted is not sufficient to prove the lineage and/or service.",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-pended-dates",
+      "claim_text": "SAR may pend an application over dates entered as 10/10/1900.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a serious administrative problem with the application such as dates entered in the form 10/10/1900",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-acn",
+      "claim_text": "SAR asks for a cover letter with the application's ACN number.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a cover letter providing the ACN# of the pended application",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-five-pages",
+      "claim_text": "SAR: more than five pages must be mailed.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If the additional documentation is more than five (5) pages, the Point of Contact must mail it.",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-two-changes",
+      "claim_text": "SAR's June 2026 guide allows two free changes of patriot.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a maximum of two changes of the Patriot ancestor used for an application are permitted without payment of an additional application fee",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-apg-supp-later",
+      "claim_text": "SAR lets an applicant file the first line later as a supplemental.",
+      "source_url": "https://www.sar.org/app/uploads/APG-07-June-2026.pdf",
+      "source_title": "SAR — Application Preparation Guide (NSSAR Genealogy Committee, 07 June 2026)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the applicant may submit a supplemental application as a totally separate transaction",
+      "page_ref": "p. 65",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-hard-guardian",
+      "claim_text": "SAR's guide points to court records of guardianships and estates without a will.",
+      "source_url": "https://www.sar.org/wp-content/uploads/2020/03/Documenting-Difficult-Cases-Rev1-2020-03-30.pdf",
+      "source_title": "SAR — Documenting Difficult Cases (March 30, 2020)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a minor child was orphaned and had to be assigned to a guardian",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "sar-hard-tax",
+      "claim_text": "SAR: tax records may show whether a person was living or dead.",
+      "source_url": "https://www.sar.org/wp-content/uploads/2020/03/Documenting-Difficult-Cases-Rev1-2020-03-30.pdf",
+      "source_title": "SAR — Documenting Difficult Cases (March 30, 2020)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Tax records may document whether a person was living or deceased",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-air-number-one",
+      "claim_text": "DAR's Registrar General reported in 2022 that incomplete documentation for the first three generations was the top reason for AIR letters.",
+      "source_url": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
+      "source_title": "Today's DAR — Be a Star for DAR: Genealogy Updates from the Registrar General (Nov 28, 2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "incomplete documentation for the first three generations!",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-air-warning",
+      "claim_text": "In 2022 DAR mentioned a mailed 6 month warning letter.",
+      "source_url": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
+      "source_title": "Today's DAR — Be a Star for DAR: Genealogy Updates from the Registrar General (Nov 28, 2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "the 6 month warning letter, which is mailed",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-cite-send",
+      "claim_text": "DAR's Registrar General advises citing what you send and sending what you cite.",
+      "source_url": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
+      "source_title": "Today's DAR — Be a Star for DAR: Genealogy Updates from the Registrar General (Nov 28, 2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "cite what you send and send what you cite",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-underline",
+      "claim_text": "DAR welcomes underlining but doesn't require it.",
+      "source_url": "https://blog.dar.org/2022/11/28/be-star-dar-genealogy-updates-registrar-general",
+      "source_title": "Today's DAR — Be a Star for DAR: Genealogy Updates from the Registrar General (Nov 28, 2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Not a requirement, but a welcome addition when information is underlined",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-supp-excess",
+      "claim_text": "DAR listed excess documentation as a reason to return supplemental applications in 2023.",
+      "source_url": "https://blog.dar.org/2023/05/09/new-supplemental-application-review-process",
+      "source_title": "Today's DAR — New Supplemental Application Review Process (May 9, 2023)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Excess documentation",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-paternity",
+      "claim_text": "DAR accepts court-type paternity, maternity and siblingship tests.",
+      "source_url": "https://www.dar.org/national-society/genealogy/dna-and-dar-applications",
+      "source_title": "DAR — DNA and DAR Applications",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The DAR has long accepted paternity, maternity and siblingship tests of the type used by the court system",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-y2014",
+      "claim_text": "DAR has accepted Y-DNA evidence since 2014.",
+      "source_url": "https://www.dar.org/national-society/genealogy/dna-and-dar-applications",
+      "source_title": "DAR — DNA and DAR Applications",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "The DAR has accepted Y-DNA evidence in support of new member applications and supplemental applications since 2014.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-y-alone",
+      "claim_text": "DAR does not take Y-DNA as stand-alone proof.",
+      "source_url": "https://www.dar.org/national-society/genealogy/dna-and-dar-applications",
+      "source_title": "DAR — DNA and DAR Applications",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Y-DNA will not be considered as stand-alone proof of lineage",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-atdna",
+      "claim_text": "DAR has accepted autosomal DNA since July 2020 for the first three generations when records are missing.",
+      "source_url": "https://www.dar.org/national-society/genealogy/dna-and-dar-applications",
+      "source_title": "DAR — DNA and DAR Applications",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "As of July 2020, the DAR began accepting autosomal DNA (atDNA) for proof of lineage when traditional documentation is nonexistent or unavailable within the first three (3) generations of a lineage",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-mt",
+      "claim_text": "DAR does not accept mitochondrial DNA by itself.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "we do not accept mitochondrial DNA (mtDNA) by itself as proof of lineage",
+      "page_ref": "Q1",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-thrulines",
+      "claim_text": "DAR does not accept Ancestry ThruLines or match reports.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "we do not accept Ancestry ThruLines, or any other commercial testing company match report, as proof of lineage",
+      "page_ref": "Q5",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-only-when",
+      "claim_text": "DAR allows DNA only when traditional documentation does not exist.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "DNA can only be used when traditional documentation of lineage does not exist.",
+      "page_ref": "Q1",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls",
+        "faq"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-search",
+      "claim_text": "DAR needs a documented, reasonably exhaustive search.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "a reasonably exhaustive search of traditional documentation, including that found only in physical repositories, must be documented in the analysis",
+      "page_ref": "Q1",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-needs",
+      "claim_text": "DAR needs an analysis, the match's proved lineage and the match's permission.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "requires (1) an analysis, (2) proof of the matching person's lineage, and (3) permission by the match to use his or her information",
+      "page_ref": "Q1",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-new-ancestor",
+      "claim_text": "DAR does not allow Y-DNA to establish a new ancestor.",
+      "source_url": "https://www.dar.org/sites/default/files/DNA%20and%20DAR%20Applications%20-%20Frequently%20Asked%20Questions.pdf",
+      "source_title": "DAR — DNA and DAR Applications: Frequently Asked Questions",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "it is not possible to establish descent from a New Ancestor using Y-DNA evidence",
+      "page_ref": "Q6",
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-two-men",
+      "claim_text": "DAR's 2014 guidelines need Y-DNA results from at least two men.",
+      "source_url": "https://www.dar.org/sites/default/files/GuidelinesUsingDNAEvidenceDARApplications.pdf",
+      "source_title": "DAR — Guidelines: Using DNA Evidence for DAR Applications (January 2014)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "All submissions of DNA evidence must include DNA test results for at least two males that meet very specific criteria.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-3737",
+      "claim_text": "DAR's 2014 requirements call for a 37/37 match.",
+      "source_url": "https://www.dar.org/sites/default/files/DNATestRequirements.pdf",
+      "source_title": "DAR — DNA Test Requirements (January 2014)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "MUST demonstrate a 37/37 match between the test subjects",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar-dna-form-beyond3",
+      "claim_text": "DAR posts an autosomal DNA report form for links beyond generation 3.",
+      "source_url": "https://www.dar.org/sites/default/files/Autosomal%20DNA%20Report%20-%20Beyond%20Generation%203.pdf",
+      "source_title": "DAR — Autosomal DNA Match Report, Beyond Generation 3 (form)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Beyond Generation 3",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar2006-bible",
+      "claim_text": "A 2006 DAR booklet listed Bible records as acceptable proof.",
+      "source_url": "https://isdar.org/members/ISDAR_Committee_Files/RGG-2000.pdf",
+      "source_title": "Iowa DAR copy of DAR's Application Papers: Instructions for Their Preparation (October 2006, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "Acceptable proof includes birth and death certificates, wills, probate records, Bible records, church records, court records.",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "dar2006-grave",
+      "claim_text": "A 2006 DAR booklet said a marked grave is not proof of service.",
+      "source_url": "https://isdar.org/members/ISDAR_Committee_Files/RGG-2000.pdf",
+      "source_title": "Iowa DAR copy of DAR's Application Papers: Instructions for Their Preparation (October 2006, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "A grave marked as that of a Revolutionary soldier is NOT proof of",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "dar2006-dormant",
+      "claim_text": "A 2006 DAR booklet mentions papers dormant for two years or more.",
+      "source_url": "https://isdar.org/members/ISDAR_Committee_Files/RGG-2000.pdf",
+      "source_title": "Iowa DAR copy of DAR's Application Papers: Instructions for Their Preparation (October 2006, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "if the paper is dormant for two years or more",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "state"
+    },
+    {
+      "claim_id": "dar2010-two-years",
+      "claim_text": "DAR's 2010 registrar guide mentions a two-year limit.",
+      "source_url": "https://www.dar.org/sites/default/files/members/darnet/forms/RGG-3003.pdf",
+      "source_title": "DAR — Registrar Guide (December 2010, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "If the application cannot be verified within the two year",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar2010-substitute",
+      "claim_text": "DAR's 2010 registrar guide let a new applicant substitute another ancestor at no additional fee within the two-year limit.",
+      "source_url": "https://www.dar.org/sites/default/files/members/darnet/forms/RGG-3003.pdf",
+      "source_title": "DAR — Registrar Guide (December 2010, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "ancestor at no additional fee if the original one",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar2022-lrc",
+      "claim_text": "DAR's 2022 packet says its Lineage Research Committee helps resolve AIRs.",
+      "source_url": "https://www.dar.org/sites/default/files/members/darnet/forms/NIP-2022-1001.pdf",
+      "source_title": "DAR — National Information Packet (2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "This important committee will assist State Registrars and State Lineage Research Committee Chairs to resolve Additional Information Request (AIR's).",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "dar2022-atf",
+      "claim_text": "DAR's 2022 packet gives the hardest AIRs to the Application Task Force.",
+      "source_url": "https://www.dar.org/sites/default/files/members/darnet/forms/NIP-2022-1001.pdf",
+      "source_title": "DAR — National Information Packet (2022)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "will be solely responsible for finding a solution for the very difficult AIR's",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "national"
+    },
+    {
+      "claim_id": "utdar-bibles",
+      "claim_text": "A 2017 Utah DAR newsletter listed Bibles among documents not acceptable in the first three generations.",
+      "source_url": "https://utahdar.org/members/wp-content/uploads/sites/11/2018/03/2017-State-Newsletter-Summer.pdf",
+      "source_title": "Utah DAR — State Newsletter (Summer 2017, older)",
+      "source_type": "official_secondary",
+      "archive_identifier": null,
+      "last_retrieved": "2026-12-24",
+      "quote_excerpt": "in those generations (SSDI, other indexes, Bibles)",
+      "page_ref": null,
+      "verification_status": "verified",
+      "verified_by": "bot:R3-verify — quote matched in source text fetched 2026-12-24 CT",
+      "used_on": [
+        "brick-walls"
+      ],
+      "notes": "",
+      "source_scope": "state"
     }
   ]
 }

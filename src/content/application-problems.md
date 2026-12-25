@@ -67,6 +67,8 @@ Points attributed to the 2023 Ohio Society SAR presentation come from that talk,
 
 A 2023 Ohio Society SAR presentation said a correctly prepared application can be reviewed at National in as little as 30 minutes. [[claim:ohsar-30min]]
 
+Already got the letter? [Stuck? Brick Walls, DNA And Held Applications](/guides/brick-walls/#if-your-application-is-on-hold) covers deadlines, how to reply, and when to switch patriots.
+
 Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [Patriotic Service Without a Musket](/guides/patriotic-service/).
 
 ::tool lineage-matrix

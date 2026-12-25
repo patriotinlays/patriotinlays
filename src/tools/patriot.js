@@ -3,7 +3,7 @@
 // type of service, and hands his service end date to the widow-pension checker. Pure logic; no network, no storage.
 // Every sentence lists its Source Manifest claims; every link is a manifest source_url or a page on this site (tested).
 import { checkServiceWindow, MSG } from "./tool-a.js";
-import { STATE_SERVICE, NO_STATE_SERVICE, PLACE_SOURCES, stateName } from "./places.js";
+import { STATE_SERVICE, NO_STATE_SERVICE, PLACE_SOURCES, stateName, isUsState } from "./places.js";
 
 // Types of service, using only categories the site's sources define. rule = the DAR date window that applies.
 export const SERVICE_KINDS = Object.freeze([
@@ -20,7 +20,7 @@ export const SERVICE_KINDS = Object.freeze([
 ]);
 export const kindOf = (id) => SERVICE_KINDS.find((k) => k.id === id) || null;
 export const PATRIOT_HELP = Object.freeze({
-  state: { text: "For military service, DAR records only the state that controlled the unit, not every state your patriot passed through.", claims: ["dar-unit-state"] },
+  state: { text: "For military service, DAR records only the state that controlled the unit, not every state your patriot passed through. The list shows the states and colonies of 1775 to 1783, plus Vermont.", claims: ["dar-unit-state"] },
   kind: { text: "Not sure? Pick \"Military, not sure which kind\". Some types have their own dates.", claims: [] },
 });
 const NARA = { amrev: { label: "National Archives: The American Revolution (service records, rolls and pension files)", url: "https://www.archives.gov/research/military/american-revolution" },
@@ -45,14 +45,22 @@ export function patriotDates(p) {
 export function serviceWhere(p) {
   const k = kindOf(p?.kind);
   const parts = [];
-  if (!k || k.id === "military") parts.push({ text: "First find out whether your patriot served in the Continental Line or in the state troops or militia: the National Archives holds Continental records, but not state militia records, which are at the archives of the state your patriot served.", claims: ["nara-svc-holds", "nara-svc-custody", "nara-svc-state"], links: [NARA.svc] });
-  else if (k.id === "continental") parts.push({ text: "The National Archives holds records of Continental troops, including compiled service records (M881) and the Revolutionary War rolls (M246).", claims: ["nara-svc-holds", "nara-amrev-m881", "nara-amrev-m246"], links: [NARA.amrev, NARA.svc] });
+  // "Continental / no single state", France and Spain are not states: they pick the matching advice instead of a state archive.
+  const abroad = p?.state === "FRANCE" || p?.state === "SPAIN"; const unsure = !k || k.id === "military";
+  const CONTINENTAL = { text: "The National Archives holds records of Continental troops, including compiled service records (M881) and the Revolutionary War rolls (M246).", claims: ["nara-svc-holds", "nara-amrev-m881", "nara-amrev-m246"], links: [NARA.amrev, NARA.svc] };
+  const FRENCH_SPANISH = { text: "DAR's Patriot Records Project includes some French and Spanish records. DAR says the system it's in is temporarily unavailable.", claims: ["prp-french-spanish", "dar-grs-outage"], links: [PLACE_SOURCES.darPrp] };
+  if (unsure && abroad) parts.push(FRENCH_SPANISH);
+  else if (unsure && p?.state === "CONT") parts.push(CONTINENTAL);
+  else if (unsure) parts.push({ text: "First find out whether your patriot served in the Continental Line or in the state troops or militia: the National Archives holds Continental records, but not state militia records, which are at the archives of the state your patriot served.", claims: ["nara-svc-holds", "nara-svc-custody", "nara-svc-state"], links: [NARA.svc] });
+  else if (k.id === "continental") parts.push(CONTINENTAL);
   else if (k.id === "militia") parts.push({ text: "The National Archives does not hold state militia records; check that state's archives. The 1832 pension law opened pensions to militia service of at least six months, so look for a pension file too.", claims: ["nara-svc-custody", "nara-svc-state", "nps-1832"], links: [NARA.svc, NARA.amrev] });
   else if (k.id === "navy") parts.push({ text: "Look for your patriot's pension file too: the 1848 widows' law named the naval service, and a February 1855 law covered widows of navy officers, marines and mariners of the Revolutionary War.", claims: ["stat-1848-service", "stat-1855feb-navy"], links: [NARA.amrev] });
-  else if (k.id === "galvez_troops" || k.id === "galvez_cattle") parts.push({ text: "DAR's Patriot Records Project includes some French and Spanish records. DAR says the system it's in is temporarily unavailable.", claims: ["prp-french-spanish", "dar-grs-outage"], links: [PLACE_SOURCES.darPrp] });
+  else if (k.id === "galvez_troops" || k.id === "galvez_cattle") parts.push(FRENCH_SPANISH);
   else parts.push({ text: "DAR proves this kind of service with original records such as oaths of allegiance, town meeting minutes and county court orders.", claims: ["dar-service-sources"], links: [GUIDE.service] });
   if (k?.military) parts.push({ text: "DAR also asks for original records such as pensions, muster rolls and pay vouchers.", claims: ["dar-service-sources"], links: [] });
-  if (p?.state) {
+  if (abroad) { if (!parts.includes(FRENCH_SPANISH)) parts.push(FRENCH_SPANISH); }
+  else if (p?.state === "CONT") { if (!parts.includes(CONTINENTAL)) parts.push(CONTINENTAL); }
+  else if (isUsState(p?.state)) {
     const s = STATE_SERVICE[p.state] || NO_STATE_SERVICE(stateName(p.state));
     parts.push({ text: `${stateName(p.state)}: ${s.text}`, claims: s.claims, links: [...s.links, GUIDE.byState] });
   } else parts.push({ text: "Add the state your patriot served for to see that state's records.", claims: [], links: [GUIDE.byState] });

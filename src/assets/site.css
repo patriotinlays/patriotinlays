@@ -295,15 +295,15 @@ td{border-top-color:var(--line)}
 .tool input[type=text],.tool select{border-color:#8f8577}
 footer.site{border-top-color:var(--line)}
 footer.site a{color:var(--navy)}
-/* Section labels and small headings ("What it does.", glossary terms): small caps in the sans font. */
-main .wrap>p>strong:first-child,.card p>strong:first-child,.glossary li>strong:first-child,details.defs li>strong:first-child,.term>strong,.patriot-summary dt{font-family:var(--sans);font-variant-caps:all-small-caps;letter-spacing:.06em;font-weight:700;font-size:1.05em}
+/* Run-in labels ("What it does.", glossary terms): one plain bold style everywhere (Round 5; were small caps). */
+main .wrap>p>strong:first-child,.card p>strong:first-child,.glossary li>strong:first-child,details.defs li>strong:first-child,.term>strong,.patriot-summary dt{font-family:var(--sans);font-variant-caps:normal;letter-spacing:0;font-weight:700;font-size:1em;color:var(--navy)}
 sup{line-height:0;vertical-align:baseline;position:relative;top:-.45em}
 sup a{line-height:0}
 .card>:first-child,.tool>:first-child,.plan>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
 }
-/* t123u: on phones the home page's main heading is about 25% smaller (1.5rem -> 1.125rem; 1.8rem -> 1.35rem up to 599px), so it fits in about 4 lines. Larger screens unchanged. */
-@media screen and (max-width:599px){h1.home-h1{font-size:1.35rem;line-height:1.3}}
-@media screen and (max-width:480px){h1.home-h1{font-size:1.125rem}}
+/* Phone home heading (Round 5): 1.6rem up to 599px, 1.5rem up to 480px, so it is always larger than the card titles under it. */
+@media screen and (max-width:599px){h1.home-h1{font-size:1.6rem;line-height:1.25}}
+@media screen and (max-width:480px){h1.home-h1{font-size:1.5rem}}
 /* t124u #1: each Sources entry gets a "Used for" line; the raw URL is hidden on screen (the title is the link) and printed. */
 .sources .source-use{display:block;font-size:.9em;color:var(--muted)}
 @media screen{.sources .url{display:none}}
@@ -399,3 +399,33 @@ header.site nav a[aria-current=page]{text-decoration:underline;text-underline-of
 .home-guides .small{display:inline-block;line-height:1.45}
 @media screen and (max-width:600px){.table-wrap:has(table.stack){overflow:visible;border:0}table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack thead{display:none}table.stack tr{border:1px solid var(--line);border-radius:6px;margin:.6rem 0;padding:.4rem .7rem;background:var(--card)}table.stack tr:nth-child(even) td{background:none}table.stack td{border:0;padding:.25rem 0;overflow-wrap:anywhere}table.stack td:first-child{font-weight:700}table.stack td::before{content:attr(data-label);display:block;font-weight:700;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.03em}}
 @media print{.skip-link{display:none}}
+/* ===== Round 5 (Dec 24, 2026): visual and typography polish. Screen only, so printed reports keep their tested page counts. ===== */
+@media screen{
+/* Even line breaks in headings, no one-word last lines, footnote markers and dates never split from their text. */
+h1,h2,h3,summary,footer.site p,.start-card-h,.start-card a.button-link,main .wrap>p.meta{text-wrap:balance}
+main p,main li,td,figcaption,.small{text-wrap:pretty}
+sup{white-space:nowrap}
+sup::before{content:"\2060"}
+sup a{font-size:max(.62em,10px)} /* 10px floor: in small-text boxes .62em alone came out under 8px */
+time{white-space:nowrap}
+/* The line under the home heading that says what the site is. */
+.diy{margin:.2rem 0 .7rem;font:600 17px/1.5 var(--sans);color:var(--ink)}
+/* Footer: links and disclaimer centered at every width. */
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;gap:4px 20px}
+footer.site a{margin-right:0;white-space:nowrap;padding:6px 0}
+footer.site p{flex-basis:100%;text-align:center;text-wrap:balance;margin:.4rem 0 0}
+/* Home cards: titles, text and buttons line up across the row; the row is wider than the text on desktop. */
+@media (min-width:760px){
+  .start-card{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+  .start-card .start-card-btn{display:flex;margin:0}
+  .start-card a.button-link{flex:1;display:flex;align-items:center;justify-content:center}
+}
+@media (min-width:1100px){.start-cards{margin-inline:calc((100% - min(60rem,100vw - 4rem))/2)}}
+/* FAQ: quieter question headings. */
+main.faq h2{font-size:1.2rem;border-bottom:0;margin:2rem 0 .35rem;padding-bottom:0}
+main.faq h2+p{margin-top:.3rem}
+/* Header: logo on one row, menu on the next; an even three-column menu on phones. */
+header.site .wrap{flex-direction:column;align-items:flex-start;row-gap:.35rem}
+nav.top{column-gap:1.25rem}
+@media (max-width:480px){nav.top{display:grid;grid-template-columns:repeat(3,max-content);column-gap:1rem}}
+}

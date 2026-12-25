@@ -11,7 +11,7 @@ export const TITLE_BUDGET = 60;
 // path -> description. Every built HTML page must have an entry.
 export const META_DESCRIPTIONS = {
   "/": "Plain-English guides and free browser tools for documenting descent from a Revolutionary War patriot for a DAR or SAR application.",
-  "/about/": "Who this site is for, what its 11 guides and two free tools can and cannot do, and how every fact is tied to a quoted, published source.",
+  "/about/": "Who this site is for, what its 13 guides and two free tools can and cannot do, and how every fact is tied to a quoted, published source.",
   "/ai-disclosure/": "See how this site is written with AI assistance and reviewed by its owner, and how each fact is tied to a quoted, published source.",
   "/contact/": "Email this site with a correction or a suggestion, what to include, and why it cannot review individual lineage applications or say who will be approved.",
   "/faq/": "Plain-English answers about joining DAR or SAR, what a patriot is, which records count, how this site's tools work, and where your information goes.",
@@ -20,6 +20,7 @@ export const META_DESCRIPTIONS = {
   "/walkthroughs/": "Step-by-step examples of the Widow Pension Law Checker and the Lineage Evidence Matrix, using a made-up family and the tools' real results.",
   "/guides/application-problems/": "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules.",
   "/guides/bounty-land-warrants/": "What a Revolutionary War bounty-land warrant was, how federal and state bounty-land files prove service, residence and family, and where they mislead.",
+  "/guides/brick-walls/": "What to do when your line stalls before 1850, there is no pension file, you're weighing DNA, or DAR or SAR puts your application on hold.",
   "/guides/census-bridge/": "Work across the gap between a mid-1800s named census and earlier ones that list only the household head, with a step-by-step plan.",
   "/guides/lineage-proof-roadmap/": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
   "/guides/patriot-or-loyalist/": "Test your ancestor's loyalty evidence from both sides before you apply, using SAR and DAR rules and Loyalist records to see which side they took.",
@@ -27,6 +28,7 @@ export const META_DESCRIPTIONS = {
   "/guides/read-pension-file/": "Find a Revolutionary War pension file, decode its envelope, and read declarations, affidavits and widow's papers in the right order.",
   "/guides/records-by-state/": "Work out whether an ancestor's service records sit at the National Archives or a state archive, then search the right place.",
   "/guides/hire-a-pro/": "When a paid genealogist is worth it for a DAR or SAR application, what research help costs, how to find a qualified pro, and what to bring.",
+  "/guides/other-lineage-societies/": "How the Mayflower Society, Colonial Dames, Cincinnati, C.A.R. and Sons of the Revolution work: who can join, invitations, costs and proof.",
   "/guides/same-name/": "A disambiguation checklist for proving that a Revolutionary War record belongs to your ancestor and not to someone else with the same name.",
   "/guides/substitute-evidence/": "Prove each generation without a birth certificate, using substitute records sorted by era, and see what those records can and cannot show.",
   "/tools/lineage-matrix/": "A free worksheet that organizes the records you already have for each generation of a DAR or SAR line, shows what's still missing, and prints a gap report.",

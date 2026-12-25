@@ -69,9 +69,9 @@ Two habits worth keeping: leave living people's private details out of AI tools,
 These are published examples, not standard prices. Rates vary by researcher and change over time.
 
 - About $15: copies from the SAR Library start at a $15 donation for the first 25 pages. [[claim:sarlib-copies-15]]
-- About $30–$75 an hour: research help from the societies themselves. SAR charges $30 an hour for members and $35 for non-members [[claim:sar-rc-rate]]; the DAR Library's search service charges $50 an hour for DAR members and $75 for non-members. [[claim:darlib-search-member]] [[claim:darlib-search-nonmember]]
+- About $30–$75 an hour: research help from the societies themselves. SAR is about $30–$50 an hour; confirm first, because two SAR pages list different rates. [[claim:sar-rc-rate]] [[claim:sar-grs-rate]] The DAR Library's search service charges $50 an hour for DAR members and $75 for non-members. [[claim:darlib-search-member]] [[claim:darlib-search-nonmember]]
 - About $50–$200 an hour: private professional genealogists. A genealogy accrediting body says many charge between $50 and $200 per hour. [[claim:icapgen-50-200]]
-- Thousands of dollars: full "done for you" application packages. One example from a different lineage society (not DAR or SAR): in its October 2024 price list, the Mayflower Society charged $2,500 for members and $3,250 for non-members for application preparation. [[claim:mayflower-app-prep]]
+- Thousands of dollars: full "done for you" application packages. One example from a different lineage society (not DAR or SAR): the Mayflower Society lists $5,000 for research and putting your application together. [[claim:mayflower-5000]] It also offers research by the hour, at $125 for members and $150 for non-members, with a 10-hour minimum. [[claim:mayflower-125]] [[claim:mayflower-150]] [[claim:mayflower-10-hours]]
 
 ## How To Find A Qualified Pro
 
