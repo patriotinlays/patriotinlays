@@ -2020,6 +2020,19 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   for (const w of [390, 820, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); await pg.goto(`${BASE}/guides/brick-walls/`); const ov = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     check(`Round 7 (${w}px): the new guide has no sideways scroll`, ov <= 0, String(ov)); await cx.close(); } }
 
+// ---- Dec 25, 2026: footer disclaimer on two lines, one sentence each; the three cards exactly as wide as the text column ----
+for (const w of [390, 768, 820, 1024, 1180, 1280, 1366, 1440]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); const bad = [];
+  for (const u of ["/", "/faq/", "/guides/brick-walls/"]) { await pg.goto(BASE + u);
+    const g = await pg.evaluate(() => { const lines = new Map(); const tw = document.createTreeWalker(document.querySelector("footer.site p"), NodeFilter.SHOW_TEXT);
+      while (tw.nextNode()) for (const m of tw.currentNode.data.matchAll(/\S+/g)) { const r = document.createRange(); r.setStart(tw.currentNode, m.index); r.setEnd(tw.currentNode, m.index + m[0].length); const k = Math.round(r.getBoundingClientRect().top); lines.set(k, [...(lines.get(k) || []), m[0]]); }
+      const box = (e) => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.right)]; }; const cards = [...document.querySelectorAll("[data-start-card]")].map(box);
+      return { lines: [...lines.values()].map((x) => x.join(" ")), col: box(document.querySelector("main h1")), row: cards.length ? [Math.min(...cards.map((c) => c[0])), Math.max(...cards.map((c) => c[1]))] : null }; });
+    const two = g.lines.length === 2 && g.lines[0] === "Not affiliated with DAR, SAR, NSCDA or the National Archives." && g.lines[1] === "Not legal or professional genealogical advice.";
+    const phone = g.lines.length === 3 && g.lines[1].endsWith("Archives.") && g.lines[1].split(" ").length > 1 && g.lines[2] === "Not legal or professional genealogical advice.";
+    if (!(w >= 760 ? two : phone)) bad.push(`${u} footer ${JSON.stringify(g.lines)}`);
+    if (g.row && (Math.abs(g.row[0] - g.col[0]) > 1 || Math.abs(g.row[1] - g.col[1]) > 1)) bad.push(`${u} cards ${g.row} vs text ${g.col}`); }
+  check(`Dec 25 (${w}px): the footer disclaimer breaks between its two sentences, and the card row matches the text column's edges`, bad.length === 0, bad.join(" | ")); await cx.close(); }
+
 // ---- Cache-busting: every script/CSS reference and every module import carries ?v=<hash> that matches the file ----
 const { createHash } = await import("node:crypto");
 const htmlRefs = pagesToCheck.flatMap((p) => [...readFileSync(join(DIST, p, "index.html"), "utf8").matchAll(/(?:src|href)="(\/assets\/[^"]+\.(?:js|css)[^"]*)"/g)].map((m) => m[1]));
