@@ -65,6 +65,6 @@ For each candidate man, keep one line per record: the record, the place, the dat
 
 The Lineage Evidence Matrix has a conflict flag for exactly this. A flagged cell keeps its conflict label until you clear the flag.
 
-Related guides: [How to Read a Pension File](/guides/read-pension-file/), [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/).
+Related guides: [How to Read a Pension File](/guides/read-pension-file/), [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [Bounty Land Warrants](/guides/bounty-land-warrants/).
 
 ::tool lineage-matrix

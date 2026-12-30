@@ -91,6 +91,6 @@ Virginia gave no state bounty land for militia service. [[claim:lva-militia]]
 
 The Library of Virginia's online collection consists of images of application files for military bounty land. [[claim:lva-files-online]] The certificate files and registers have not been digitized, but they are available on microfilm. [[claim:lva-not-digitized]] The federal Virginia half-pay files are a separate NARA series. [[claim:nara-m910]]
 
-Related guides: [Bounty Land Warrants](/guides/bounty-land-warrants/), [How to Read a Pension File](/guides/read-pension-file/), [Patriotic Service Without a Musket](/guides/patriotic-service/).
+Related guides: [Bounty Land Warrants](/guides/bounty-land-warrants/), [How to Read a Pension File](/guides/read-pension-file/), [Patriotic Service Without a Musket](/guides/patriotic-service/), [Patriot or Loyalist?](/guides/patriot-or-loyalist/), [Application Returned?](/guides/application-problems/).
 
 ::tool patriot

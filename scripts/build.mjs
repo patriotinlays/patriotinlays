@@ -269,7 +269,10 @@ function renderFile(dir, f) {
   if (isM) { body = body.replace(IS, ""); inShortLines = isM[1].split("\n").filter((l) => l.trim()); }
   if (fm.cornerstone && (!inShortLines || inShortLines.length !== 3)) throw new Error(`${f}: guides need an ::in-short box with three lines`);
   const ctx = { sources: [], tools: new Set(), claimCount: 0 };
-  const defs = dir === "src/content" ? `<details class="defs" data-defs><summary>${esc(DEFS_SUMMARY)}</summary>${md(DEFS_MD, ctx)}<p class="small"><a href="/#glossary">The same definitions on the home page</a></p></details>` : "";
+  const defsInner = dir === "src/content" ? `<details class="defs" data-defs><summary>${esc(DEFS_SUMMARY)}</summary>${md(DEFS_MD, ctx)}<p class="small"><a href="/#glossary">The same definitions on the home page</a></p></details>` : "";
+  // Dec 30, 2026 search improvements: keep the shared definitions block out of Google snippets on guide pages only.
+  // data-nosnippet is supported on div (not details). Readers still see the block exactly as before. Tool pages unchanged.
+  const defs = dir === "src/content" ? (fm.cornerstone ? `<div data-nosnippet>${defsInner}</div>` : defsInner) : "";
   let html = md(body, ctx);
   const IS_KEYS = { "This guide helps you": "helps", "Start by": "start", "Then": "then" };
   const inShort = inShortLines ? `<aside class="in-short" data-in-short aria-labelledby="in-short-h"><h2 class="in-short-h" id="in-short-h">In Short</h2><ul>${inShortLines.map((l) => {
@@ -301,7 +304,9 @@ function renderFile(dir, f) {
     oldest = ctx.sources.map((u) => ({ u, t: Date.parse(LAST_PASSED[u]) })).sort((a, b) => a.t - b.t)[0];
     guideChecked.push({ slug: fm.slug, date: oldest ? lastChecked(oldest.u) : null, source: oldest?.u || null, sources: ctx.sources.length });
   }
-  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}">Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted, published source (<a href="/ai-disclosure/">how this works</a>)</p>` : "";
+  // Dec 30, 2026: the shared "Guide N of 13" line is wrapped in a span with data-nosnippet (supported on span) so Google
+  // does not build snippets from it. It stays visible to readers, including the AI note and its link.
+  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}"><span data-nosnippet>Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted, published source (<a href="/ai-disclosure/">how this works</a>)</span></p>` : "";
   const path = `/${fm.slug}/`;
   write(fm.slug, page({ title: fm.title, description: fm.description, path, body: meta + html + srcList }));
   if (fm.launch_setup) console.log(`LAUNCH SETUP REQUIRED (${path}): ${fm.launch_setup}`);
@@ -330,6 +335,13 @@ function homeMission(html) {
   if (start < 0 || endP < 0 || end < 4) throw new Error("home: could not find the longer explanation to put in the expand");
   return html.slice(0, start) + `<details class="home-more" data-home-more><summary>${HOME_MORE_SUMMARY}</summary>\n` + html.slice(start, end) + "\n</details>" + html.slice(end);
 }
+// Dec 30, 2026: the home page is locked and must stay unchanged, so its guide list keeps the titles these three guides
+// had before the approved search-title changes. Only the home list uses this; each guide page shows its new title.
+const HOME_LIST_TITLES = {
+  "guides/application-problems": "Application Returned? Fixing DAR and SAR Proof Problems",
+  "guides/patriotic-service": "Patriotic Service Without a Musket: Taxes, Oaths, Petitions",
+  "guides/brick-walls": "Stuck? Brick Walls, DNA And Held Applications",
+};
 const guides = built.filter((b) => b.cornerstone).sort((a, b) => a.cornerstone - b.cornerstone);
 write("", page({ title: "Patriot, In Lay Terms: plain-English help for DAR and SAR applications", description: "Plain-English guides and free browser tools for documenting descent from a Revolutionary War patriot for a DAR or SAR application.", path: "/",
   body: `<h1 class="home-h1" data-home-h1><span class="sr-only">Patriot, In Lay Terms: </span><span class="subtitle" data-subtitle>Plain-English help with DAR and SAR applications, for the Daughters and the Sons of the American Revolution</span></h1>
@@ -338,7 +350,7 @@ write("", page({ title: "Patriot, In Lay Terms: plain-English help for DAR and S
 ${START_CARDS}
 <p class="see-how" data-see-how><a href="/walkthroughs/">See How The Tools Work</a></p>
 <section class="home-mission" data-mission>${homeMission(HOME.body).replace(/<p>Written with AI assistance/, '<p class="ai-line" data-ai-line>Written with AI assistance')}</section>
-<h2 id="guides">The guides</h2><ol class="guide-list home-guides">${guides.map((g) => `<li><a class="guide-title" href="${g.path}">${esc(titleCase(g.title))}</a><br><span class="small">${esc(g.description)}</span></li>`).join("")}</ol>
+<h2 id="guides">The guides</h2><ol class="guide-list home-guides">${guides.map((g) => `<li><a class="guide-title" href="${g.path}">${esc(titleCase(HOME_LIST_TITLES[g.slug] || g.title))}</a><br><span class="small">${esc(g.description)}</span></li>`).join("")}</ol>
 <p class="home-help">Questions? <a href="/faq/">Questions, Answered Simply</a> · New to the tools? <a href="/walkthroughs/">See them in action</a>, with a made-up family.</p>
 ${HOME.html}
 ${HOME.sources}` }));

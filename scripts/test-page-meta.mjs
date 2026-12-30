@@ -55,8 +55,8 @@ t("t158: Same Name description uses 'not to someone else with the same name' and
   /not to someone else with the same name\.$/.test(META_DESCRIPTIONS["/guides/same-name/"])
   && META_DESCRIPTIONS["/guides/same-name/"].length >= META_MIN && META_DESCRIPTIONS["/guides/same-name/"].length <= META_MAX
   && !/another man of the same name/.test(META_DESCRIPTIONS["/guides/same-name/"]));
-t("t158: Application Problems description ends exactly with \"from DAR guidance and SAR's national application rules.\" and stays 120–155",
-  META_DESCRIPTIONS["/guides/application-problems/"].endsWith("from DAR guidance and SAR's national application rules.")
+t("Dec 30, 2026 (was t158): Application Problems description is the approved AIR/pended wording and stays 120–155",
+  META_DESCRIPTIONS["/guides/application-problems/"] === "Got a DAR AIR letter, or a pended SAR application? See the usual proof problems, what each society asks for, and how to answer point by point."
   && META_DESCRIPTIONS["/guides/application-problems/"].length >= META_MIN && META_DESCRIPTIONS["/guides/application-problems/"].length <= META_MAX);
 
 t("t158: a live-check instant after 6 PM Central (2026-11-12T04:10:43Z) displays as 2026-11-11 / November 11, 2026, and is recorded with a Central offset",

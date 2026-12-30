@@ -452,7 +452,7 @@ for (const gp of ["/guides/lineage-proof-roadmap/", "/guides/substitute-evidence
   const isTool = gp.startsWith("/tools/");
   // Guides: defs sit right under the title (t146: after the "In Short" box). Tool pages: title, purpose, limits, then tool; glossary sits below the tool.
   const isEnd = h.indexOf("</aside>", h.indexOf("data-in-short")) + 8;
-  const posOk = isTool ? (d && h.indexOf(d) > h.indexOf("data-tool=")) : (d && h.indexOf("data-in-short") > h.indexOf("</h1>") && h.indexOf(d) === isEnd && h.slice(h.indexOf("</h1>") + 5, h.indexOf("data-in-short")).trim() === '<aside class="in-short"');
+  const posOk = isTool ? (d && h.indexOf(d) > h.indexOf("data-tool=")) : (d && h.indexOf("data-in-short") > h.indexOf("</h1>") && h.indexOf(d) === (h.startsWith('<div data-nosnippet>', isEnd) ? isEnd + '<div data-nosnippet>'.length : isEnd) && h.slice(h.indexOf("</h1>") + 5, h.indexOf("data-in-short")).trim() === '<aside class="in-short"');
   if (!d || !posOk || !glossTerms.every((k) => d.includes(`<strong>${k}</strong>`)) || !/<sup><a href="#src-/.test(d) || !d.includes('href="/#glossary"')) defsBad.push(gp); }
 check("Definitions box (DAR, SAR, NSCDA, lineage society, patriot, bounty land, Stat.) on all 13 guides (under title) and both tools (below the tool), sourced", defsBad.length === 0, defsBad.join(" "));
 { // Audit 3 #7: plain terms
@@ -758,9 +758,11 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
   const pagesOf = (re) => rdT(DIST, { recursive: true }).filter((f) => re.test(f)).map((f) => [f, readFileSync(join(DIST, f), "utf8")]);
   const ap = text("guides/application-problems"), apH = H("guides/application-problems");
   const BAD = /\b(?:SAR|NSCDA)(?:'s)? (?:says|wants|lists|treats|notes|states|considers|rejects|advises|asks for|cites)\b|\bSAR:(?! the National)|\bNSCDA:(?! The National)|SAR presenters|under NSCDA rules|Listed by NSCDA|SAR's guidance|NSCDA's own example|NSCDA Standards of Proof\)/;
+  // Dec 30, 2026: the moved "on hold" section brought two national-policy sentences that say "SAR wants" / "SAR says"; they cite SAR's national policies, not the Ohio talk.
+  const movedNational = (t) => t.replace("If it takes more than two or three sentences, SAR wants a written proof argument.", "").replace("SAR says to avoid duplicates,", "");
   const ohSentences = ["A 2023 Ohio Society SAR presentation put it in capitals: always complete an application from the documentation.", "A 2023 Ohio Society SAR presentation said a correctly prepared application can be reviewed at National in as little as 30 minutes."];
   check("t127u #1: Application Returned attributes the Ohio points to 'A 2023 Ohio Society SAR presentation', never 'SAR says' or 'SAR:', and none of them carries an 'As of' date",
-    ohSentences.every((x) => ap.includes(x)) && !/\bSAR says\b|SAR: (?!the National)/.test(ap) && ![...apH.matchAll(/data-asof="([a-z0-9-]+)"/g)].some((m) => m[1].startsWith("ohsar-")), ohSentences.filter((x) => !ap.includes(x)).join(" | "));
+    ohSentences.every((x) => ap.includes(x)) && !/\bSAR says\b|SAR: (?!the National)/.test(movedNational(ap)) && ![...apH.matchAll(/data-asof="([a-z0-9-]+)"/g)].some((m) => m[1].startsWith("ohsar-")), ohSentences.filter((x) => !ap.includes(x)).join(" | "));
   check("t127u #1 / t172 #6a: SAR new-member signatures come from SAR's Application Preparation Guide (Missing Signatures); that source is dated at its first mention on the page",
     new RegExp(`SAR(?:'|&#39;)s application guide lists signatures from the applicant, two sponsors, the State Registrar and the State Secretary\\.`).test(apH.replace(/&apos;/g, "&#39;"))
     && apH.includes('href="https://www.sar.org/app/uploads/APG-07-June-2026.pdf"') && !/five signatures/.test(ap) && !/application checklist asks whether the State Registrar, State Secretary and two sponsors have signed a new-member application/.test(ap));
@@ -769,7 +771,7 @@ phase("load"); await page.goto(`${BASE}/`); phase("interact");
     /<h2 id="era-by-era-substitute-matrix">Era-By-Era Substitute Matrix<\/h2>\s*<p>Many examples below come from one state society(?:'|&#39;)s standards \(NSCDA in South Carolina\)\. DAR and SAR apply their own standards, so ask your registrar\.<\/p>\s*(<div class="table-wrap[^>]*>)?\s*<table/.test(se.replace(/&apos;/g, "&#39;"))
     && se.includes("NSCDA South Carolina Society — Standards of Proof (2025)") && !/NSCDA \(South Carolina\) — Standards of Proof \(rev/.test(se));
   const affected = ["guides/application-problems", "guides/same-name", "guides/substitute-evidence", "guides/census-bridge", "tools/lineage-matrix"];
-  const bad = affected.filter((p) => BAD.test(text(p)));
+  const bad = affected.filter((p) => BAD.test(p === "guides/application-problems" ? movedNational(text(p)) : text(p)));
   check("t127u #1: Application Returned, Same Name, Substitute Evidence, Census Bridge and the Lineage Evidence Matrix never word the Ohio or South Carolina points as SAR-wide or NSCDA-wide rules", bad.length === 0, bad.join(" "));
   check("t127u #1: those pages use the honest attributions", text("guides/same-name").includes("A 2023 Ohio Society SAR presentation said") && /NSCDA's South Carolina society's standards (say|give)/.test(text("guides/same-name"))
     && /NSCDA's South Carolina society's standards say (they|the 1850–1870 censuses) do not state relationships/.test(text("guides/census-bridge")) /* t182 #2 reworded the subject */ && text("tools/lineage-matrix").includes("NSCDA's South Carolina society's standards say"));
@@ -985,7 +987,7 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   for (const g of GUIDES) { const h = readFileSync(join(DIST, "guides", g, "index.html"), "utf8");
     const box = (h.match(/<aside class="in-short"[\s\S]*?<\/aside>/g) || []); const b = box[0] || "";
     const lines = [...b.matchAll(/<li data-in-short-line="([a-z]+)"><strong>([^<]+)<\/strong>([\s\S]*?)<\/li>/g)].map((m) => ({ k: m[1], label: m[2], text: txt146(m[3]) }));
-    const ok = box.length === 1 && /<h2 class="in-short-h" id="in-short-h">In Short<\/h2>/.test(b) && h.indexOf(b) === h.indexOf("</h1>") + 5 && h.indexOf('<details class="defs"') === h.indexOf(b) + b.length
+    const ok = box.length === 1 && /<h2 class="in-short-h" id="in-short-h">In Short<\/h2>/.test(b) && h.indexOf(b) === h.indexOf("</h1>") + 5 && (h.indexOf('<details class="defs"') === h.indexOf(b) + b.length || h.slice(h.indexOf(b) + b.length, h.indexOf('<details class="defs"')) === '<div data-nosnippet>')
       && lines.map((l) => l.label).join("|") === "This guide helps you:|Start by:|Then:" && lines.every((l) => l.text.split(/\s+/).length <= 22);
     if (!ok) isBad.push(g); boxes[g] = lines.map((l) => `${l.label} ${l.text}`);
     const thenA = [...(b.match(/data-in-short-line="then">[\s\S]*?<\/li>/) || [""])[0].matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
@@ -1311,8 +1313,8 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
     && h.includes(`<meta name="twitter:description" content="${d}">`);
   check("t158: Same Name meta, og:description and twitter:description use 'not to someone else with the same name'",
     /not to someone else with the same name\.$/.test(sn) && !/another man/.test(sn) && hasAll(same, sn));
-  check("t158: Application Problems meta, og:description and twitter:description end with 'from DAR guidance and SAR's national application rules.'",
-    ap.endsWith("from DAR guidance and SAR's national application rules.") && hasAll(app, ap));
+  check("Dec 30, 2026 (was t158): Application Problems meta, og:description and twitter:description are the approved AIR/pended wording",
+    ap === "Got a DAR AIR letter, or a pended SAR application? See the usual proof problems, what each society asks for, and how to answer point by point." && hasAll(app, ap));
   const lp = JSON.parse(readFileSync(join(ROOT, "manifest/source-last-passed.json"), "utf8")).sources;
   const claimsById = new Map(JSON.parse(readFileSync(join(ROOT, "manifest/claims.json"), "utf8")).claims.map((c) => [c.claim_id, c]));
   const asofBad = [];
@@ -1343,7 +1345,8 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
   const H = (p) => readFileSync(join(DIST, p === "" ? "index.html" : join(p, "index.html")), "utf8").replace(/&#39;|&apos;/g, "'");
   const home = H(""), sn = H("guides/same-name"), ap = H("guides/application-problems"), wid = H("tools/widow-pension-checker");
   const snBlurb = META_DESCRIPTIONS["/guides/same-name/"];
-  const apBlurb = META_DESCRIPTIONS["/guides/application-problems/"];
+  // Dec 30, 2026: the home list blurb is the guide's frontmatter description, which stays as it was (home page locked).
+  const apBlurb = "Diagnose why a DAR or SAR application or a patriot's service was questioned, and how to fix it, from DAR guidance and SAR's national application rules.";
   const homeGuides = home.slice(home.indexOf('id="guides"'), home.indexOf("</ol>", home.indexOf('id="guides"')) + 5);
   check("t162 #1: home Same Name and Application Returned guide blurbs match the t158 meta descriptions exactly (old endings gone)",
     homeGuides.includes(`<span class="small">${snBlurb}</span>`)
@@ -2004,19 +2007,26 @@ for (const w of [390, 1280]) { const cx = await browser.newContext({ viewport: {
 { const raw7 = (p) => readFileSync(join(DIST, p, "index.html"), "utf8");
   const T7 = (h) => h.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<h2 id="sources">[\s\S]*$/, "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<span class="sr-only">[^<]*<\/span>/g, "").replace(/<\/(p|li|td|h\d)>/g, "\u0001").replace(/<[^>]+>/g, " ").replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").replace(/ ([.,;:?])/g, "$1");
   const bh = raw7("guides/brick-walls"), b7 = T7(bh);
+  // Dec 30, 2026: the "If Your Application Is On Hold" section moved to Application Returned (retitled); checks on its text now read both pages.
+  const ah = raw7("guides/application-problems"), both7 = b7 + " " + T7(ah), bothH = bh + ah;
   check("Round 7: the guide is built with its sections, in the guide layout (Guide 13 of 13)", ["What Counts As Proved", "Before 1850: Which Records Can Help", "When No Single Record Names The Parent", "Can DNA Prove Your Line?", "No Pension File?", "If Your Application Is On Hold", "What We Couldn't Confirm"].every((x) => b7.includes(x)) && /Guide 13 of 13/.test(b7) && bh.includes("data-in-short") && bh.includes('class="defs"'));
   const older = { "isdar.org": /2006/, "RGG-3003.pdf": /2010/, "2017-State-Newsletter-Summer.pdf": /2017/ };
-  const srcList = [...bh.slice(bh.indexOf('<h2 id="sources">')).matchAll(/<li id="src-(\d+)">([\s\S]*?)<\/li>/g)].map((m) => [m[1], m[2]]); const oldBad = []; let oldSeen = 0;
-  const body7 = bh.slice(0, bh.indexOf('<h2 id="sources">'));
-  for (const [key, yr] of Object.entries(older)) { const hit = srcList.find(([, t]) => t.includes(key)); if (!hit) { oldBad.push(`${key} not listed`); continue; } if (!/older/i.test(hit[1])) oldBad.push(`${key} not labeled older in Sources`);
+  const srcOf = (h) => [...h.slice(h.indexOf('<h2 id="sources">')).matchAll(/<li id="src-(\d+)">([\s\S]*?)<\/li>/g)].map((m) => [m[1], m[2]]); 
+  const bodyOf = (h) => h.slice(0, h.indexOf('<h2 id="sources">'));
+  const oldBad = []; let oldSeen = 0;
+  for (const pageH of [bh, ah]) { const srcList = srcOf(pageH), body7 = bodyOf(pageH);
+  for (const [key, yr] of Object.entries(older)) { const hit = srcList.find(([, t]) => t.includes(key)); if (!hit) { continue; } if (!/older/i.test(hit[1])) oldBad.push(`${key} not labeled older in Sources`);
     for (const m of body7.matchAll(/<(li|td|p)\b[^>]*>((?:(?!<\/\1>)[\s\S])*?)<\/\1>/g)) if (m[2].includes(`href="#src-${hit[0]}"`)) { oldSeen++; if (!yr.test(m[2].replace(/<sup>[\s\S]*?<\/sup>/g, ""))) oldBad.push(`${key}: no year beside its use`); } }
+  }
+  for (const key of Object.keys(older)) if (!bothH.includes(key)) oldBad.push(`${key} not listed on either page`);
   check("Round 7: every use of an older DAR document (2006, 2010, 2017) gives its year in the text and is labeled older in Sources", oldBad.length === 0 && oldSeen >= 5, oldBad.join(" | ") || `${oldSeen} uses`);
-  check("Round 7: members-only and not-posted warnings are kept", b7.includes("DAR's current Genealogy Guidelines are for members") && (b7.match(/The current rule is members-only\./g) || []).length === 2 && /The current rule isn't posted\. Documents from 2006 and 2010 mention two years/.test(b7) && (b7.match(/Not posted/g) || []).length >= 3 && b7.includes("No public process found") && b7.includes("We found no numbered ranking of record types from either society."));
-  check("Round 7: source conflicts are flagged (free patriot switch, DNA 1,500 vs 1,300 cM, DAR DNA generations, petitions and taxes, DAR's old free switch)", /June 2026 preparation guide says twice, but the October 2026 policy manual is newer, so plan on one/.test(b7) && /Plan on 1,500 cM\..*1,300 cM/.test(b7) && /limits autosomal DNA to the first three generations, yet DAR also posts a separate report form for links beyond generation 3/.test(b7) && b7.includes("The two societies differ on petitions and taxes.") && b7.includes("We couldn't confirm that it still applies"));
+  check("Round 7: members-only and not-posted warnings are kept", both7.includes("DAR's current Genealogy Guidelines are for members") && (b7.match(/The current rule is members-only\./g) || []).length === 2 && /The current rule isn't posted\. Documents from 2006 and 2010 mention two years/.test(both7) && (both7.match(/Not posted/g) || []).length >= 3 && both7.includes("No public process found") && b7.includes("We found no numbered ranking of record types from either society."));
+  check("Round 7: source conflicts are flagged (free patriot switch, DNA 1,500 vs 1,300 cM, DAR DNA generations, petitions and taxes, DAR's old free switch)", /June 2026 preparation guide says twice, but the October 2026 policy manual is newer, so plan on one/.test(both7) && /Plan on 1,500 cM\..*1,300 cM/.test(both7) && /limits autosomal DNA to the first three generations, yet DAR also posts a separate report form for links beyond generation 3/.test(both7) && b7.includes("The two societies differ on petitions and taxes.") && both7.includes("We couldn't confirm that it still applies"));
   for (const p of ["faq", "guides/lineage-proof-roadmap", "guides/other-lineage-societies"]) { const h = raw7(p), t = T7(h);
     check(`Round 7 (${p}): DAR's C.A.R. break covers only the application fee, before the 22nd birthday, and cites DAR's page; SAR's separate waiver is unchanged`, t.includes("DAR says C.A.R. members who have a certificate of good standing and apply before their 22nd birthday can have the DAR application fee waived.") && /(only the application fee, not dues|doesn't mention dues)/.test(t) && h.includes("App_Help_Terminology.aspx") && !/DAR[^.]{0,80}dues waived/.test(t) && /SAR is (also )?waiving its national application fee and dues/.test(t) && /August 1, 2026 and June 30, 2027/.test(t)); }
-  check("Round 7: the guide is wired in: home list (13), guide 12's Next guide, FAQ, Application Returned, worksheet Related guides, sitemap; section links land", (raw7("").match(/class="guide-title"/g) || []).length === 13 && /Next guide: <a href="\/guides\/brick-walls\/">/.test(raw7("guides/other-lineage-societies")) && ["faq", "guides/application-problems", "tools/lineage-matrix"].every((p) => raw7(p).includes('href="/guides/brick-walls/')) && readFileSync(join(DIST, "sitemap.xml"), "utf8").includes("<loc>https://patriotinlays.com/guides/brick-walls/</loc>")
-    && ["faq", "guides/application-problems"].every((p) => [...raw7(p).matchAll(/href="\/guides\/brick-walls\/#([^"]+)"/g)].every((m) => bh.includes(`id="${m[1]}"`))));
+  check("Round 7: the guide is wired in: home list (13), guide 12's Next guide, FAQ, Application Returned, worksheet Related guides, sitemap; section links land", (raw7("").match(/class="guide-title"/g) || []).length === 13 && /Next guide: <a href="\/guides\/brick-walls\/">/.test(raw7("guides/other-lineage-societies")) && ["faq", "tools/lineage-matrix"].every((p) => raw7(p).includes('href="/guides/brick-walls/')) && bh.includes('href="/guides/application-problems/#what-a-dar-air-letter-or-a-pended-sar-application-means"') && ah.includes('id="what-a-dar-air-letter-or-a-pended-sar-application-means"') && T7(ah).includes("What A DAR AIR Letter Or A Pended SAR Application Means") && !b7.includes("A hold means the society needs more proof") && readFileSync(join(DIST, "sitemap.xml"), "utf8").includes("<loc>https://patriotinlays.com/guides/brick-walls/</loc>")
+    && ["faq", "guides/application-problems"].every((p) => [...raw7(p).matchAll(/href="\/guides\/brick-walls\/#([^"]+)"/g)].every((m) => bh.includes(`id="${m[1]}"`)))
+    && [...raw7("faq").matchAll(/href="\/guides\/application-problems\/#([^"]+)"/g)].every((m) => ah.includes(`id="${m[1]}"`)) && raw7("faq").includes('href="/guides/application-problems/#what-a-dar-air-letter-or-a-pended-sar-application-means"'));
   for (const w of [390, 820, 1280]) { const cx = await browser.newContext({ viewport: { width: w, height: 900 } }); const pg = await cx.newPage(); await pg.goto(`${BASE}/guides/brick-walls/`); const ov = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     check(`Round 7 (${w}px): the new guide has no sideways scroll`, ov <= 0, String(ov)); await cx.close(); } }
 

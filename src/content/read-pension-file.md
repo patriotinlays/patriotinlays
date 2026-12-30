@@ -45,6 +45,8 @@ A War Department fire on November 8, 1800 apparently destroyed the applications 
 
 An R file can still hold an approved application that was granted before the last one was rejected. [[claim:m804-r-approved]]
 
+If the file is marked B. L. Wt., see [Revolutionary War bounty land and what the warrants prove](/guides/bounty-land-warrants/).
+
 ## Step 3: Read in the right order
 
 Within files, the records are unarranged. [[claim:m804-unarranged]]
@@ -96,6 +98,6 @@ Veterans themselves acknowledged that they might mix up a date or the order of e
 
 Enter each fact in the Lineage Evidence Matrix with the file number and image page as the citation. Then use the Widow Pension Law Checker to test the marriage and service dates the file gives against the widow acts.
 
-Related guides: [Bounty Land Warrants](/guides/bounty-land-warrants/), [Revolutionary War Records by State](/guides/records-by-state/), [Same Name, Different Man](/guides/same-name/).
+Related guides: [Bounty Land Warrants](/guides/bounty-land-warrants/), [Revolutionary War Records by State](/guides/records-by-state/), [Same Name, Different Man](/guides/same-name/), [Application Returned?](/guides/application-problems/).
 
 ::tool widow

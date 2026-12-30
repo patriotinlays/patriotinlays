@@ -110,6 +110,8 @@ Save your report before your meeting: the worksheet is saved only in your browse
 
 Remember what the report is: a to-do list, not proof. The worksheet's best label is "Evidence Entered — Review Required." Only the society decides whether your evidence meets its requirements. [[claim:ll-no-guarantee]]
 
+If an application has already come back, see [common reasons applications are returned](/guides/application-problems/).
+
 ## Suggestions Welcome
 
 Do you help people with lineage-society applications as a registrar, librarian or genealogist? If you know a resource that belongs on this page, please email [contact@patriotinlays.com](mailto:contact@patriotinlays.com).
