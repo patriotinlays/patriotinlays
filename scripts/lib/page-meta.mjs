@@ -20,7 +20,7 @@ export const META_DESCRIPTIONS = {
   "/walkthroughs/": "Step-by-step examples of the Widow Pension Law Checker and the Lineage Evidence Matrix, using a made-up family and the tools' real results.",
   "/guides/application-problems/": "Got a DAR AIR letter, or a pended SAR application? See the usual proof problems, what each society asks for, and how to answer point by point.",
   "/guides/bounty-land-warrants/": "A bounty-land warrant was a right to free public land, given for military service. See what a file can prove for DAR or SAR and where to look for it.",
-  "/guides/brick-walls/": "What to try when your line stalls before 1850: no pension file, no birth record, or a DNA match that seems to help, with DAR and SAR rules for each.",
+  "/guides/brick-walls/": "What to try when your line stalls before 1850: records that don't name the parents, no pension file, and DNA evidence, with DAR and SAR rules for each.",
   "/guides/census-bridge/": "Work across the gap between a mid-1800s named census and earlier ones that list only the household head, with a step-by-step plan.",
   "/guides/lineage-proof-roadmap/": "A generation-by-generation plan for documenting descent from a Revolutionary War patriot, with DAR and SAR rules side by side.",
   "/guides/patriot-or-loyalist/": "Test your ancestor's loyalty evidence from both sides before you apply, using SAR and DAR rules and Loyalist records to see which side they took.",

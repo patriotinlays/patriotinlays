@@ -335,13 +335,6 @@ function homeMission(html) {
   if (start < 0 || endP < 0 || end < 4) throw new Error("home: could not find the longer explanation to put in the expand");
   return html.slice(0, start) + `<details class="home-more" data-home-more><summary>${HOME_MORE_SUMMARY}</summary>\n` + html.slice(start, end) + "\n</details>" + html.slice(end);
 }
-// Dec 30, 2026: the home page is locked and must stay unchanged, so its guide list keeps the titles these three guides
-// had before the approved search-title changes. Only the home list uses this; each guide page shows its new title.
-const HOME_LIST_TITLES = {
-  "guides/application-problems": "Application Returned? Fixing DAR and SAR Proof Problems",
-  "guides/patriotic-service": "Patriotic Service Without a Musket: Taxes, Oaths, Petitions",
-  "guides/brick-walls": "Stuck? Brick Walls, DNA And Held Applications",
-};
 const guides = built.filter((b) => b.cornerstone).sort((a, b) => a.cornerstone - b.cornerstone);
 write("", page({ title: "Patriot, In Lay Terms: plain-English help for DAR and SAR applications", description: "Plain-English guides and free browser tools for documenting descent from a Revolutionary War patriot for a DAR or SAR application.", path: "/",
   body: `<h1 class="home-h1" data-home-h1><span class="sr-only">Patriot, In Lay Terms: </span><span class="subtitle" data-subtitle>Plain-English help with DAR and SAR applications, for the Daughters and the Sons of the American Revolution</span></h1>
@@ -350,7 +343,7 @@ write("", page({ title: "Patriot, In Lay Terms: plain-English help for DAR and S
 ${START_CARDS}
 <p class="see-how" data-see-how><a href="/walkthroughs/">See How The Tools Work</a></p>
 <section class="home-mission" data-mission>${homeMission(HOME.body).replace(/<p>Written with AI assistance/, '<p class="ai-line" data-ai-line>Written with AI assistance')}</section>
-<h2 id="guides">The guides</h2><ol class="guide-list home-guides">${guides.map((g) => `<li><a class="guide-title" href="${g.path}">${esc(titleCase(HOME_LIST_TITLES[g.slug] || g.title))}</a><br><span class="small">${esc(g.description)}</span></li>`).join("")}</ol>
+<h2 id="guides">The guides</h2><ol class="guide-list home-guides">${guides.map((g) => `<li><a class="guide-title" href="${g.path}">${esc(titleCase(g.title))}</a><br><span class="small">${esc(g.description)}</span></li>`).join("")}</ol>
 <p class="home-help">Questions? <a href="/faq/">Questions, Answered Simply</a> · New to the tools? <a href="/walkthroughs/">See them in action</a>, with a made-up family.</p>
 ${HOME.html}
 ${HOME.sources}` }));

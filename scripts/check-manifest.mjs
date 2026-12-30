@@ -47,6 +47,20 @@ function requireClaim(id, where) {
 
 // Factual-sentence heuristic: years, statute cites, full dates, quantities, requirement language.
 const FACTUAL = [/\b1[6-9]\d\d\b/, /\bStat\.\s*\d/, /\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}\b/, /\b\d{1,2}\s+(January|February|March|April|May|June|July|August|September|October|November|December)\b/, /\b\d+\s*(acres|days|months|years|percent|%)/i, /\b(must|required|requires|eligible|accepts?|prohibit\w*)\b/i];
+// A Related guides link is navigation, not a factual sentence, when its label is exactly the current title
+// of the guide it links to (for example, a guide title that contains a year). Any other wording is still checked.
+const guideTitles = new Map();
+const guideDir = join(ROOT, "src/content");
+for (const f of readdirSync(guideDir).filter((x) => x.endsWith(".md"))) {
+  const fm = readFileSync(join(guideDir, f), "utf8").match(/^---([\s\S]*?)---/);
+  if (!fm) continue;
+  const title = fm[1].match(/^title:\s*"(.*)"\s*$/m);
+  const slug = fm[1].match(/^slug:\s*(guides\/[^\s]+)\s*$/m);
+  if (title && slug) guideTitles.set("/" + slug[1] + "/", title[1]);
+}
+const withoutExactGuideTitles = (s) => s.startsWith("Related guides:")
+  ? s.replace(/\[([^\]]+)\]\((\/guides\/[^)]+)\)/g, (whole, label, href) => guideTitles.get(href) === label ? "" : whole)
+  : s;
 const MARK = /\[\[claim:([a-z0-9-]+)\]\]/g;
 const dirs = args.includes("--content") ? [contentDir] : ["src/content", "src/pages", "src/partials"];
 // ::quote / ::figure lines on the job-aid pages are verified a different way: the build only accepts output text
@@ -68,7 +82,7 @@ function checkUnit(s, where) {
   if (!s.trim()) return; sentences++; perFile[where].units++;
   const ids = [...s.matchAll(MARK)].map((m) => m[1]);
   if (ids.length) { marked++; perFile[where].marked++; ids.forEach((id) => requireClaim(id, where)); scopeCheck(s, ids, where); }
-  else if (FACTUAL.some((re) => re.test(s)) && !/^A green result reads:/.test(s.trim()) && !inExample(where, s)) { perFile[where].unmarked++; errors.push(`${where}: unmanifested factual sentence — "${s.trim().slice(0, 90)}"`); }
+  else if (FACTUAL.some((re) => re.test(withoutExactGuideTitles(s))) && !/^A green result reads:/.test(s.trim()) && !inExample(where, s)) { perFile[where].unmarked++; errors.push(`${where}: unmanifested factual sentence — "${s.trim().slice(0, 90)}"`); }
 }
 for (const [d, f] of files) {
   const where = `${d}/${f}`; perFile[where] = { units: 0, marked: 0, unmarked: 0 };

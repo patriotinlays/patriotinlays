@@ -106,6 +106,6 @@ A 2023 Ohio Society SAR presentation said a correctly prepared application can b
 
 Already got the letter? [What a DAR AIR Letter or a Pended SAR Application Means](#what-a-dar-air-letter-or-a-pended-sar-application-means), near the top of this guide, covers deadlines, how to reply, and when to switch patriots.
 
-Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [Patriotic Service Without a Musket](/guides/patriotic-service/).
+Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [DAR And SAR Patriotic Service: What Counts, How To Prove It](/guides/patriotic-service/).
 
 ::tool lineage-matrix
