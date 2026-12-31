@@ -1,13 +1,13 @@
 ---
-title: "Stuck? Brick Walls, DNA And Held Applications"
+title: "Genealogy Brick Walls Before 1850: DAR And SAR Options"
 slug: guides/brick-walls
 description: "What to do when records before 1850 don't name the parents, when you're thinking about DNA, when there's no pension file, or when DAR or SAR asks for more proof."
 cornerstone: 13
 ---
-# Stuck? Brick Walls, DNA And Held Applications
+# Genealogy Brick Walls Before 1850: DAR And SAR Options
 
 ::in-short
-This guide helps you: get moving again when your line stalls, or when DAR or SAR asks for more proof.
+This guide helps you: get moving again when your line stalls, there's no pension file, or you're thinking about DNA.
 Start by: finding your problem in the headings below. Each section stands on its own.
 Then: list what's missing in the [Lineage Evidence Matrix](/tools/lineage-matrix/), and work through it with your registrar.
 ::end
@@ -84,7 +84,7 @@ Not by itself, unless it's a court-type parentage test. DAR and SAR both take so
 
 ## No pension file?
 
-Your ancestor may still qualify. SAR needs proof of only one act of service. [[claim:sar-gcp-42000]]
+Your ancestor may still qualify. SAR needs proof of only one act of service. [[claim:sar-gcp-42000]] If you haven't searched for a file yet, start with [how to find and read a pension file](/guides/read-pension-file/).
 
 1. **Check the National Archives service records.** Search the M860 index, then the M881 records. M246 holds the original rolls. [[claim:nara-m860]] [[claim:nara-m881]] [[claim:nara-m246]] No card doesn't mean no service: a man may have served in a Continental unit with no compiled record. [[claim:nara-cmsr-missing]]
 2. **Check the state archives.** The National Archives doesn't hold state militia records. [[claim:nara-svc-custody]] Our [state-by-state guide](/guides/records-by-state/) shows where to look.
@@ -103,42 +103,7 @@ These don't prove service:
 
 ## If your application is on hold
 
-A hold means the society needs more proof. It isn't a final no.
-
-DAR's request is called an AIR. It comes from the staff genealogist, who asks for more documents or a clearer explanation. [[claim:dar-air]] SAR calls the application "pended," meaning the papers didn't yet prove the line or the service. [[claim:sar-apg-pended-why]]
-
-DAR's Registrar General wrote in 2022 that the number one reason for these letters was incomplete documentation for the first three generations. [[claim:dar-air-number-one]] At SAR, something as simple as writing a date as 10/10/1900 can get an application pended. [[claim:sar-apg-pended-dates]]
-
-| | DAR | SAR |
-|---|---|---|
-| To keep your place in line | Not posted | Reply within 45 days [[claim:sar-gcp-63001]] |
-| Final deadline | The current rule isn't posted. Documents from 2006 and 2010 mention two years, [[claim:dar2006-dormant]] [[claim:dar2010-two-years]] and in 2022 DAR mentioned a "6 month warning letter." [[claim:dar-air-warning]] | Two years from the date it was pended [[claim:sar-gcp-pended-two-years]] |
-| More time | Not posted. Ask through your registrar. | The Genealogist General can make exceptions [[claim:sar-gcp-63000-exceptions]] |
-| How many tries | Not posted | Three more submissions on the same issue [[claim:sar-gcp-63001-three]] |
-| Who sends the reply | Work with your chapter registrar, whose job includes helping you find what's missing [[claim:dar-registrar-assist]] | Your state's contact person or State Genealogist, not you [[claim:sar-gcp-63000-poc]] |
-| Appeal | No public process found | Within six months, [[claim:sar-gcp-66001]] with a state officer's agreement. [[claim:sar-gcp-66002]] Send new evidence to the staff genealogist first. [[claim:sar-gcp-66001-first]] |
-
-### Put your reply together
-
-1. Turn the letter into a checklist, one line per request, and answer what was asked.
-2. Match a document to each point. DAR's advice is to "cite what you send and send what you cite." [[claim:dar-cite-send]]
-3. Send whole pages, not clippings, plus the title page and date for any book. SAR requires both. [[claim:sar-gcp-39002]] [[claim:sar-gcp-39003]]
-4. Mark the key facts. SAR asks you to underline them in red ink. [[claim:sar-gcp-39004]] DAR welcomes underlining but doesn't require it. [[claim:dar-underline]]
-5. Explain anything indirect. If it takes more than two or three sentences, SAR wants a written proof argument. [[claim:sar-gcp-63000-argument]]
-6. Leave out the extras. SAR says to avoid duplicates, [[claim:sar-gcp-37000]] and DAR has listed excess documentation as a reason to return supplemental applications. [[claim:dar-supp-excess]]
-7. For SAR, add a cover letter with your application's ACN number. More than five pages must be mailed. [[claim:sar-apg-acn]] [[claim:sar-apg-five-pages]]
-8. Keep a full copy.
-
-### Keep going, switch patriots or stop?
-
-- **If the missing record probably exists,** keep going. At SAR, aim for the 45-day window. At DAR, ask your registrar to confirm your deadline right away.
-- **If another line is easier to prove,** you may be able to switch. SAR lets you replace the patriot once without a new fee. [[claim:sar-gcp-replace-once]] Its June 2026 preparation guide says twice, [[claim:sar-apg-two-changes]] but the October 2026 policy manual is newer, so plan on one. DAR's 2010 registrar guide allowed new members a free switch within two years. [[claim:dar2010-substitute]] We couldn't confirm that it still applies, so ask.
-- **Think twice before you withdraw from SAR.** A withdrawn or expired application needs a new fee. [[claim:sar-gcp-63002b]] Ask about a switch or more time first.
-- **If you prove the first line later,** SAR lets you file it as a supplemental application. [[claim:sar-apg-supp-later]]
-
-Still stuck at DAR? Its 2022 information packet describes a Lineage Research Committee that helps state registrars resolve these requests, and an Application Task Force for the hardest ones. [[claim:dar2022-lrc]] [[claim:dar2022-atf]] Your registrar can tell you who to contact now.
-
-For a list of common problems and fixes, see [Application Returned?](/guides/application-problems/).
+If DAR sent you an AIR letter, or SAR marked your application "pended," see [What a DAR AIR Letter or a Pended SAR Application Means](/guides/application-problems/#what-a-dar-air-letter-or-a-pended-sar-application-means) in the Application Returned guide. It covers deadlines, how to put your reply together, and when to switch patriots.
 
 ## What we couldn't confirm
 

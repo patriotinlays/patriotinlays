@@ -58,6 +58,6 @@ And family stories do not settle the question either way: SAR does not take fami
 
 Enter each pro- and anti-independence record in the Lineage Evidence Matrix against the patriot's generation and use the conflict flag where they disagree. The report page lists every flagged conflict first.
 
-Related guides: [Patriotic Service Without a Musket](/guides/patriotic-service/), [Revolutionary War Records by State](/guides/records-by-state/).
+Related guides: [DAR and SAR Patriotic Service](/guides/patriotic-service/), [Revolutionary War Records by State](/guides/records-by-state/).
 
 ::tool patriot

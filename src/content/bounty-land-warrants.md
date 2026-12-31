@@ -12,11 +12,11 @@ Start by: checking the proof-value table to see what the file can and cannot sho
 Then: if records give incompatible residences or identities, flag the conflict in the [Lineage Evidence Matrix](/tools/lineage-matrix/).
 ::end
 
-Bounty land was a promise of land in exchange for service. For a researcher, the files it created are evidence of service and, often, of family. They are weak evidence of where an ancestor lived, because many warrants were sold. This guide sorts out which is which.
+In plain terms, a bounty-land warrant was a right to free land in the public domain, granted to veterans and their heirs for their service. [[claim:m804-bl-define]] [[claim:m804-bl-who]] Bounty land was a promise of land in exchange for service. For a researcher, the files it created are evidence of service and, often, of family. They are weak evidence of where an ancestor lived, because many warrants were sold. This guide sorts out which is which.
 
 ## Federal bounty land in brief
 
-In plain terms, a bounty-land warrant was a right to free land in the public domain, granted to veterans and their heirs for their service. [[claim:m804-bl-define]] [[claim:m804-bl-who]] After the war, these grants became a form of reward. [[claim:m804-bl-reward]]
+After the war, bounty-land grants became a form of reward. [[claim:m804-bl-reward]]
 
 A Continental Congress resolution of September 16, 1776 was the basic law for federal Revolutionary War bounty-land warrants until 1855. [[claim:m804-bl-1776]]
 It gave 100 acres to each noncommissioned officer and soldier. [[claim:m804-bl-100]]
@@ -40,7 +40,7 @@ Because many holders sold instead, a land entry far from home is not, on its own
 
 ## Where the files are
 
-Many bounty-land files for Revolutionary War and War of 1812 service were combined with the pension files, so search M804 first. [[claim:nara-gen-combined]]
+Many bounty-land files for Revolutionary War and War of 1812 service were combined with the pension files, so search M804 first. [[claim:nara-gen-combined]] It helps to know [how to read a Revolutionary War pension file](/guides/read-pension-file/).
 A separate unindexed series includes disapproved applications based on Revolutionary War service. [[claim:nara-gen-unindexed]]
 
 On the envelope, B. L. Wt. marks a bounty-land file [[claim:m804-blwt]], and a trailing "55" marks a warrant under the 1855 act. [[claim:m804-55]]
@@ -68,6 +68,6 @@ Warrants later surrendered for federal scrip are held by the National Archives w
 3. Do not use the land location alone as residence. Pair it with tax, deed or census records from the same place.
 4. Don't assume the family moved to the bounty land; many veterans sold their warrants. [[claim:m804-sold]] Flag a conflict only if records give incompatible residences or identities.
 
-Related guides: [How to Read a Pension File](/guides/read-pension-file/), [Revolutionary War Records by State](/guides/records-by-state/).
+Related guides: [How to Read a Pension File](/guides/read-pension-file/), [Revolutionary War Records by State](/guides/records-by-state/), [Application Returned?](/guides/application-problems/).
 
 ::tool lineage-matrix

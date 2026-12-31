@@ -68,6 +68,6 @@ A death estimated from a probate date is marked "ante", meaning before. [[claim:
 
 If one biological parent is unknown and your line runs through the known parent, DAR lets the fields for the unknown person stay blank. [[claim:dar-unknown-parent]]
 
-Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [Census Bridge Guide](/guides/census-bridge/), [Same Name, Different Man](/guides/same-name/).
+Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [Census Bridge Guide](/guides/census-bridge/), [Same Name, Different Man](/guides/same-name/), [Application Returned?](/guides/application-problems/), [Bounty Land Warrants](/guides/bounty-land-warrants/).
 
 ::tool lineage-matrix

@@ -73,7 +73,7 @@ Not by itself, unless it's a court-type parentage test. DAR and SAR both accept 
 
 It means the genealogist needs more proof. It isn't a final no. DAR's request is called an AIR, [[claim:dar-air]] and SAR calls the application "pended." [[claim:sar-apg-pended-why]] Answer each point, send full pages and explain anything indirect.
 
-SAR moves replies to the front of the line if they arrive within 45 days, [[claim:sar-gcp-63001]] and it closes pended applications after two years. [[claim:sar-gcp-pended-two-years]] DAR doesn't publicly post its current deadline, so ask your chapter registrar right away. The [step-by-step reply](/guides/brick-walls/#if-your-application-is-on-hold) is in our guide.
+SAR moves replies to the front of the line if they arrive within 45 days, [[claim:sar-gcp-63001]] and it closes pended applications after two years. [[claim:sar-gcp-pended-two-years]] DAR doesn't publicly post its current deadline, so ask your chapter registrar right away. Our guide explains [how to answer a DAR AIR letter or a pended SAR application](/guides/application-problems/#what-a-dar-air-letter-or-a-pended-sar-application-means).
 
 ## Do I have to hire a genealogist?
 

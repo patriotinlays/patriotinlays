@@ -39,13 +39,13 @@ t("lastmod is a YYYY-MM-DD Chicago date for every sitemap page (not reports or 4
 t("lastmod dates are not in the future and are on or after the Oct 31, 2026 launch",
   sitemapPaths.every((p) => mods[p] >= "2026-10-31" && mods[p] <= chicagoDate(new Date().toISOString())));
 
-t("Same Name lastmod is 2026-11-19 (t184 named locator links) and About is 2026-11-19 (t196 content: 11 guides), not a template-only date",
-  lastmodFor("/guides/same-name/") === "2026-12-24" && lastmodFor("/about/") === "2026-12-24",
+t("Same Name lastmod is 2026-12-30 (new related-guide link) and About is 2026-12-24, not a template-only date",
+  lastmodFor("/guides/same-name/") === "2026-12-30" && lastmodFor("/about/") === "2026-12-24",
   `same-name=${mods["/guides/same-name/"]} about=${mods["/about/"]}`);
 
-t("widow-pension-checker lastmod is 2026-11-19 (t184); lineage-matrix and FAQ lastmod are 2026-12-02 (14 DAR uses restored)",
-  lastmodFor("/tools/widow-pension-checker/") === "2026-12-24" && lastmodFor("/tools/lineage-matrix/") === "2026-12-24"
-  && lastmodFor("/faq/") === "2026-12-24",
+t("widow-pension-checker lastmod is 2026-12-24; lineage-matrix and FAQ lastmod are 2026-12-30 (updated guide links)",
+  lastmodFor("/tools/widow-pension-checker/") === "2026-12-24" && lastmodFor("/tools/lineage-matrix/") === "2026-12-30"
+  && lastmodFor("/faq/") === "2026-12-30",
   `widow=${mods["/tools/widow-pension-checker/"]} matrix=${mods["/tools/lineage-matrix/"]} faq=${mods["/faq/"]}`);
 
 t("chicagoDate converts a UTC instant to the America/Chicago calendar date",
@@ -55,8 +55,8 @@ t("t158: Same Name description uses 'not to someone else with the same name' and
   /not to someone else with the same name\.$/.test(META_DESCRIPTIONS["/guides/same-name/"])
   && META_DESCRIPTIONS["/guides/same-name/"].length >= META_MIN && META_DESCRIPTIONS["/guides/same-name/"].length <= META_MAX
   && !/another man of the same name/.test(META_DESCRIPTIONS["/guides/same-name/"]));
-t("t158: Application Problems description ends exactly with \"from DAR guidance and SAR's national application rules.\" and stays 120–155",
-  META_DESCRIPTIONS["/guides/application-problems/"].endsWith("from DAR guidance and SAR's national application rules.")
+t("Dec 30, 2026 (was t158): Application Problems description is the approved AIR/pended wording and stays 120–155",
+  META_DESCRIPTIONS["/guides/application-problems/"] === "Got a DAR AIR letter, or a pended SAR application? See the usual proof problems, what each society asks for, and how to answer point by point."
   && META_DESCRIPTIONS["/guides/application-problems/"].length >= META_MIN && META_DESCRIPTIONS["/guides/application-problems/"].length <= META_MAX);
 
 t("t158: a live-check instant after 6 PM Central (2026-11-12T04:10:43Z) displays as 2026-11-11 / November 11, 2026, and is recorded with a Central offset",

@@ -269,7 +269,10 @@ function renderFile(dir, f) {
   if (isM) { body = body.replace(IS, ""); inShortLines = isM[1].split("\n").filter((l) => l.trim()); }
   if (fm.cornerstone && (!inShortLines || inShortLines.length !== 3)) throw new Error(`${f}: guides need an ::in-short box with three lines`);
   const ctx = { sources: [], tools: new Set(), claimCount: 0 };
-  const defs = dir === "src/content" ? `<details class="defs" data-defs><summary>${esc(DEFS_SUMMARY)}</summary>${md(DEFS_MD, ctx)}<p class="small"><a href="/#glossary">The same definitions on the home page</a></p></details>` : "";
+  const defsInner = dir === "src/content" ? `<details class="defs" data-defs><summary>${esc(DEFS_SUMMARY)}</summary>${md(DEFS_MD, ctx)}<p class="small"><a href="/#glossary">The same definitions on the home page</a></p></details>` : "";
+  // Dec 30, 2026 search improvements: keep the shared definitions block out of Google snippets on guide pages only.
+  // data-nosnippet is supported on div (not details). Readers still see the block exactly as before. Tool pages unchanged.
+  const defs = dir === "src/content" ? (fm.cornerstone ? `<div data-nosnippet>${defsInner}</div>` : defsInner) : "";
   let html = md(body, ctx);
   const IS_KEYS = { "This guide helps you": "helps", "Start by": "start", "Then": "then" };
   const inShort = inShortLines ? `<aside class="in-short" data-in-short aria-labelledby="in-short-h"><h2 class="in-short-h" id="in-short-h">In Short</h2><ul>${inShortLines.map((l) => {
@@ -301,7 +304,9 @@ function renderFile(dir, f) {
     oldest = ctx.sources.map((u) => ({ u, t: Date.parse(LAST_PASSED[u]) })).sort((a, b) => a.t - b.t)[0];
     guideChecked.push({ slug: fm.slug, date: oldest ? lastChecked(oldest.u) : null, source: oldest?.u || null, sources: ctx.sources.length });
   }
-  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}">Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted, published source (<a href="/ai-disclosure/">how this works</a>)</p>` : "";
+  // Dec 30, 2026: the shared "Guide N of 13" line is wrapped in a span with data-nosnippet (supported on span) so Google
+  // does not build snippets from it. It stays visible to readers, including the AI note and its link.
+  const meta = fm.cornerstone ? `<p class="meta" data-sources-checked="${oldest ? lastChecked(oldest.u) : ""}"><span data-nosnippet>Guide ${fm.cornerstone} of ${GUIDE_ORDER.length} · Sources last checked ${oldest ? lastChecked(oldest.u) : ""} · Written with AI; every fact is tied to a quoted, published source (<a href="/ai-disclosure/">how this works</a>)</span></p>` : "";
   const path = `/${fm.slug}/`;
   write(fm.slug, page({ title: fm.title, description: fm.description, path, body: meta + html + srcList }));
   if (fm.launch_setup) console.log(`LAUNCH SETUP REQUIRED (${path}): ${fm.launch_setup}`);
