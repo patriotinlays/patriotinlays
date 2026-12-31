@@ -7,12 +7,12 @@ cornerstone: 10
 # Application Returned Or Pended? DAR And SAR Proof Fixes
 
 ::in-short
-This guide helps you: find why a DAR or SAR application was questioned, and how to fix it.
+This guide helps you: find why a DAR or SAR application was questioned, fix it, and answer an AIR letter or pended notice.
 Start by: assuming the problem is in the documentation, not the ancestor.
 Then: run the [Lineage Evidence Matrix](/tools/lineage-matrix/) report and review each gap with your registrar.
 ::end
 
-Start by assuming the problem is in the documentation, not the ancestor. DAR has published what it sees most often, and a 2023 Ohio Society SAR presentation listed common SAR problems. This guide turns that guidance into a problem, cause and fix table, then a pre-submission checklist.
+Start by assuming the problem is in the documentation, not the ancestor. DAR has published what it sees most often, and a 2023 Ohio Society SAR presentation listed common SAR problems. If you already have a letter, start with the next section. After it come a problem, cause and fix table and a pre-submission checklist.
 
 ## What a DAR AIR letter or a pended SAR application means
 
@@ -106,6 +106,6 @@ A 2023 Ohio Society SAR presentation said a correctly prepared application can b
 
 Already got the letter? [What a DAR AIR Letter or a Pended SAR Application Means](#what-a-dar-air-letter-or-a-pended-sar-application-means), near the top of this guide, covers deadlines, how to reply, and when to switch patriots.
 
-Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [DAR And SAR Patriotic Service: What Counts, How To Prove It](/guides/patriotic-service/).
+Related guides: [The Patriot Lineage Proof Roadmap](/guides/lineage-proof-roadmap/), [No Birth Certificate?](/guides/substitute-evidence/), [DAR and SAR Patriotic Service](/guides/patriotic-service/).
 
 ::tool lineage-matrix

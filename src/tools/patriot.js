@@ -25,7 +25,7 @@ export const PATRIOT_HELP = Object.freeze({
 });
 const NARA = { amrev: { label: "National Archives: The American Revolution (service records, rolls and pension files)", url: "https://www.archives.gov/research/military/american-revolution" },
   svc: { label: "National Archives: Revolutionary War service records (PDF)", url: "https://www.archives.gov/files/research/military/american-revolution/service-records.pdf" } };
-const GUIDE = { service: { label: "Guide: DAR And SAR Patriotic Service: What Counts, How To Prove It", url: "/guides/patriotic-service/" },
+const GUIDE = { service: { label: "Guide: DAR And SAR Patriotic Service", url: "/guides/patriotic-service/" },
   byState: { label: "Guide: Revolutionary War Records by State", url: "/guides/records-by-state/" },
   pension: { label: "Guide: How to Read a Revolutionary War Pension File", url: "/guides/read-pension-file/" } };
 export const WIDOW_TOOL = { label: "Widow Pension Law Checker (free tool on this site)", url: "/tools/widow-pension-checker/" };

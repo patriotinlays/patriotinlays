@@ -15,7 +15,7 @@ export const SITE_LINKS = Object.freeze({
   checker: { label: "Widow Pension Law Checker (free tool on this site)", url: "/tools/widow-pension-checker/" },
   roadmap: { label: "Guide: The Patriot Lineage Proof Roadmap", url: "/guides/lineage-proof-roadmap/" },
   pension: { label: "Guide: How to Read a Revolutionary War Pension File", url: "/guides/read-pension-file/" },
-  service: { label: "Guide: DAR And SAR Patriotic Service: What Counts, How To Prove It", url: "/guides/patriotic-service/" },
+  service: { label: "Guide: DAR And SAR Patriotic Service", url: "/guides/patriotic-service/" },
   byState: { label: "Guide: Revolutionary War Records by State", url: "/guides/records-by-state/" },
   sides: { label: "Guide: Patriot or Loyalist?", url: "/guides/patriot-or-loyalist/" },
   problems: { label: "Guide: Application Returned?", url: "/guides/application-problems/" },

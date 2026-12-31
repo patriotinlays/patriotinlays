@@ -16,7 +16,7 @@ In plain terms, a bounty-land warrant was a right to free land in the public dom
 
 ## Federal bounty land in brief
 
-After the war, these grants became a form of reward. [[claim:m804-bl-reward]]
+After the war, bounty-land grants became a form of reward. [[claim:m804-bl-reward]]
 
 A Continental Congress resolution of September 16, 1776 was the basic law for federal Revolutionary War bounty-land warrants until 1855. [[claim:m804-bl-1776]]
 It gave 100 acres to each noncommissioned officer and soldier. [[claim:m804-bl-100]]

@@ -7,7 +7,7 @@ cornerstone: 13
 # Genealogy Brick Walls Before 1850: DAR And SAR Options
 
 ::in-short
-This guide helps you: get moving again when your line stalls, or when DAR or SAR asks for more proof.
+This guide helps you: get moving again when your line stalls, there's no pension file, or you're thinking about DNA.
 Start by: finding your problem in the headings below. Each section stands on its own.
 Then: list what's missing in the [Lineage Evidence Matrix](/tools/lineage-matrix/), and work through it with your registrar.
 ::end
@@ -84,9 +84,9 @@ Not by itself, unless it's a court-type parentage test. DAR and SAR both take so
 
 ## No pension file?
 
-Your ancestor may still qualify. SAR needs proof of only one act of service. [[claim:sar-gcp-42000]]
+Your ancestor may still qualify. SAR needs proof of only one act of service. [[claim:sar-gcp-42000]] If you haven't searched for a file yet, start with [how to find and read a pension file](/guides/read-pension-file/).
 
-1. **Check the National Archives service records.** Search the M860 index, then the M881 records. M246 holds the original rolls. [[claim:nara-m860]] [[claim:nara-m881]] [[claim:nara-m246]] No card doesn't mean no service: a man may have served in a Continental unit with no compiled record. [[claim:nara-cmsr-missing]] If you do find a pension file, see [how to read a pension file](/guides/read-pension-file/).
+1. **Check the National Archives service records.** Search the M860 index, then the M881 records. M246 holds the original rolls. [[claim:nara-m860]] [[claim:nara-m881]] [[claim:nara-m246]] No card doesn't mean no service: a man may have served in a Continental unit with no compiled record. [[claim:nara-cmsr-missing]]
 2. **Check the state archives.** The National Archives doesn't hold state militia records. [[claim:nara-svc-custody]] Our [state-by-state guide](/guides/records-by-state/) shows where to look.
 3. **Look beyond the battlefield.** Oaths, committees, supplies, town offices and some taxes can count. See [service without a musket](/guides/patriotic-service/).
 
